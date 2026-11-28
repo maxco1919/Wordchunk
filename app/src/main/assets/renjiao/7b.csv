@@ -1,0 +1,448 @@
+unit,word,phonetic,meaning,example
+Unit 1,fox,/fɒks/,n. 狐狸,"⟦The fox has red fur and a long tail.⟧⟦这只狐狸有红色的毛和一条长尾巴。⟧⟦There are whales, Arctic foxes and many more.⟧⟦那里有鲸、北极狐等许多动物。⟧"
+Unit 1,giraffe,/dʒəˈrɑːf/,n. 长颈鹿,⟦Many others are walking in the parks and looking at elephants and giraffes.⟧⟦许多其他动物在公园里散步，看大象和长颈鹿。⟧⟦Jina the giraffe was walking on the grass.⟧⟦长颈鹿吉娜正在草地上散步。⟧
+Unit 1,eagle,/ˈiːɡl/,n. 雕；鹰,"⟦Now, we're at the zoo to learn about different animals, from funny pandas and penguins to powerful lions and eagles.⟧⟦现在我们在动物园了解各种动物，从有趣的熊猫和企鹅到强大的狮子和老鹰。⟧⟦On the top of a tree, an old eagle raised her young.⟧⟦一只老鹰在树顶上养育她的孩子。⟧"
+Unit 1,wolf,/wʊlf/,n. 狼,⟦A baby wolf and its mother!⟧⟦一只小狼和它的妈妈！⟧⟦The wolf lives in the forest with its family.⟧⟦狼和它的家人住在森林里。⟧
+Unit 1,penguin,/ˈpeŋɡwɪn/,n. 企鹅,"⟦The penguin is my favourite animal.⟧⟦企鹅是我最喜欢的动物。⟧⟦Penguins can swim well, but they can't fly.⟧⟦企鹅游泳很好，但不会飞。⟧"
+Unit 1,care,/keə(r)/,n. 照顾；护理；v. 关心；在乎,⟦Jane cares about her mother.⟧⟦简关心她的妈妈。⟧⟦He preferred to prepare their meals because he only cared about food.⟧⟦他更愿意给他们做饭，因为他只关心食物。⟧
+Unit 1,take care of,,照顾；处理,"⟦They're dangerous, but they take good care of their babies.⟧⟦它们很危险，但它们把自己的孩子照顾得很好。⟧⟦Your mum might worry about having to take care of it.⟧⟦你妈妈可能会担心要照顾它。⟧"
+Unit 1,sandwich,/ˈsænwɪtʃ; ˈsænwɪdʒ/,n. 三明治,"⟦Sometimes I have chicken or beef, sometimes I have sandwiches, and sometimes fish and chips.⟧⟦有时我吃鸡肉或牛肉，有时吃三明治，有时吃炸鱼薯条。⟧⟦What does the man want to add to his sandwich?⟧⟦这位男士想在他的三明治里加什么？⟧"
+Unit 1,snake,/sneɪk/,n. 蛇,"⟦Why don't you like snakes?⟧⟦你为什么不喜欢蛇？⟧⟦There are lanterns in shapes of snakes, butterflies and other forest insects.⟧⟦有蛇、蝴蝶和其他森林昆虫形状的灯笼。⟧"
+Unit 1,scary,/ˈskeəri/,adj. 吓人的；恐怖的,"⟦She is quite a dog, but she is not scary at all!⟧⟦她是一只相当不错的狗，一点也不吓人！⟧⟦Sometimes, understanding more about something can make it less scary.⟧⟦有时候，对某件事了解得更多，能让它变得不那么可怕。⟧"
+Unit 1,neck,/nek/,n. 脖子,"⟦There, he saw three beautiful swans with long necks and white feathers.⟧⟦在那里，他看见三只美丽的天鹅，长着长脖子和白羽毛。⟧⟦People wear it around their neck like a scarf.⟧⟦人们像围巾一样把它围在脖子上。⟧"
+Unit 1,guess,/ɡes/,v. 猜测；估计,⟦Ask and answer questions with a partner to guess each other's animal.⟧⟦和同伴互相问答，猜猜对方的动物。⟧⟦I guess making meals is just what I can do to help.⟧⟦我想做饭正是我能帮上忙的事。⟧
+Unit 1,shark,/ʃɑːk/,n. 鲨鱼,⟦Sharks live in the sea and have sharp teeth.⟧⟦鲨鱼生活在海里，牙齿很锋利。⟧⟦Some sharks are not dangerous to people at all.⟧⟦有些鲨鱼对人一点也不危险。⟧
+Unit 1,whale,/weɪl/,n. 鲸,"⟦The whale is the biggest animal in the sea.⟧⟦鲸是海里最大的动物。⟧⟦There are whales, Arctic foxes and many more.⟧⟦那里有鲸、北极狐等许多动物。⟧"
+Unit 1,huge,/hjuːdʒ/,adj. 巨大的；极多的,⟦There is a huge storm today.⟧⟦今天有一场巨大的暴风雨。⟧⟦Sweden is starting a huge new project called Stockholm Wood City.⟧⟦瑞典正在启动一个巨大的新项目，叫“斯德哥尔摩木城”。⟧
+Unit 1,dangerous,/ˈdeɪndʒərəs/,adj. 危险的；有危害的,"⟦They're dangerous, but they take good care of their babies.⟧⟦它们很危险，但它们把自己的孩子照顾得很好。⟧⟦The box jellyfish is one of the most dangerous jellyfish.⟧⟦箱水母是最危险的水母之一。⟧"
+Unit 1,save,/seɪv/,v. 救；储蓄；保存,"⟦Let's save the forests and not buy things made of ivory.⟧⟦让我们保护森林，不买象牙制品。⟧⟦Luckily, Artificial Intelligence (AI) is now helping to save these old books.⟧⟦幸运的是，人工智能现在正在帮助拯救这些古书。⟧"
+Unit 1,luck,/lʌk/,n. 幸运；运气,"⟦They are also a symbol of good luck here.⟧⟦在这里它们也是好运的象征。⟧⟦In traditional Chinese culture, they are a symbol of wealth and good luck.⟧⟦在中国传统文化中，它们是财富和好运的象征。⟧"
+Unit 1,Thai,/taɪ/,adj. 泰国的；泰国人的；n. 泰国人；泰语,⟦Elephants are an important part of Thai life and culture.⟧⟦大象是泰国人生活和文化的重要部分。⟧⟦We had Thai food for dinner last night.⟧⟦我们昨晚吃了泰国菜。⟧
+Unit 1,trunk,/trʌŋk/,n. 象鼻,⟦They have large ears and long trunks.⟧⟦它们有大耳朵和长鼻子。⟧⟦They can pick up and carry heavy things with their trunks.⟧⟦它们能用鼻子拿起并搬运重物。⟧
+Unit 1,pick,/pɪk/,v. 捡；摘,"⟦First, we picked some strawberries.⟧⟦首先，我们摘了一些草莓。⟧⟦How often does Jane go to the forest to pick up litter?⟧⟦简多久去一次森林捡垃圾？⟧"
+Unit 1,pick up,,拿起；举起 ；接载,"⟦They can pick up and carry heavy things with their trunks.⟧⟦它们能用鼻子拿起并搬运重物。⟧⟦Peter spent the whole day following the pirates, picking up everything around.⟧⟦彼得一整天都跟着海盗，捡起周围的一切。⟧"
+Unit 1,carry,/ˈkæri/,v. 拿；提,"⟦They can pick up and carry heavy things with their trunks.⟧⟦今天带把雨伞或装件雨衣很重要。⟧⟦Through those difficult times, Dorsa always carried her badminton bag with her.⟧⟦在那些困难的日子里，多尔萨总是随身带着她的羽毛球包。⟧"
+Unit 1,playful,/ˈpleɪfl/,adj. 爱嬉戏的；爱玩的,"⟦They are very playful and love to play in the water.⟧⟦它们非常爱玩，喜欢在水里嬉戏。⟧⟦They want to show that guyue can be playful and fun, too.⟧⟦他们想表明古乐也可以活泼有趣。⟧"
+Unit 1,swimmer,/ˈswɪmə(r)/,n. 游泳者,⟦Children and swimming learners must always be with a good swimmer.⟧⟦孩子和学游泳的人必须一直和游泳好的人在一起。⟧⟦She is a good swimmer and swims every weekend.⟧⟦她游泳很好，每个周末都游泳。⟧
+Unit 1,one another,,互相,"⟦In groups, ask one another how you keep fit.⟧⟦分组互相问一问你们是怎样保持健康的。⟧⟦Your mission is to let school kids teach one another about the environment.⟧⟦你的任务是让学生们互相学习有关环境的知识。⟧"
+Unit 1,look after,,照顾,⟦They look after other elephants when they don't feel well.⟧⟦当别的大象不舒服时，它们会照顾它们。⟧⟦Will everyone in your class help look after it?⟧⟦你们班的每个人都会帮忙照顾它吗？⟧
+Unit 1,culture,/ˈkʌltʃə(r)/,n. 文化；文明,⟦Elephants are an important part of Thai life and culture.⟧⟦大象是泰国人生活和文化的重要部分。⟧⟦Henan Province in central China has a long history and rich culture.⟧⟦位于中国中部的河南省历史悠久、文化丰富。⟧
+Unit 1,however,/haʊˈevə(r)/,adv. 然而；不过,"⟦However, I have some bad eating habits too.⟧⟦然而，我也有一些不好的饮食习惯。⟧⟦However, a month passed quickly, and Ella hadn't done anything at all.⟧⟦然而，一个月很快过去了，埃拉什么也没做。⟧"
+Unit 1,danger,/ˈdeɪndʒə(r)/,n. 危险,"⟦However, they are in danger.⟧⟦然而，它们正处于危险之中。⟧⟦At that time, the city was full of danger and pain.⟧⟦那时，这座城市充满了危险和痛苦。⟧"
+Unit 1,in danger,,处于危险之中,"⟦However, they are in danger.⟧⟦然而，它们正处于危险之中。⟧⟦Just like his father, he had protected someone in danger.⟧⟦就像他父亲一样，他保护了一个身处危险的人。⟧"
+Unit 1,forest,/ˈfɒrɪst/,n. 森林,"⟦They live in forests, but people cut down too many trees.⟧⟦它们生活在森林里，但人们砍伐了太多树木。⟧⟦In recent years, micro-forests have appeared in many cities around the world.⟧⟦近年来，世界各地的许多城市出现了微型森林。⟧"
+Unit 1,cut down,,砍伐；减少,"⟦They live in forests, but people cut down too many trees.⟧⟦它们生活在森林里，但人们砍伐了太多树木。⟧⟦As people need more farmland, they keep cutting down forests every year.⟧⟦因为人们需要更多耕地，他们每年都在砍伐森林。⟧"
+Unit 1,too many,,太多,⟦There are too many rules in my life!⟧⟦我生活中的规矩太多了！⟧⟦Having too many days off can have a bad influence on grades.⟧⟦放假太多会对成绩产生不好的影响。⟧
+Unit 1,kill,/kɪl/,v. 杀死；弄死,⟦People also kill elephants for their ivory.⟧⟦人们还为了象牙杀害大象。⟧⟦Too much sun can kill the plants.⟧⟦太多阳光会让植物死掉。⟧
+Unit 1,ivory,/ˈaɪvəri/,n. 象牙,⟦People also kill elephants for their ivory.⟧⟦人们还为了象牙杀害大象。⟧⟦Let's save the forests and not buy things made of ivory.⟧⟦让我们保护森林，不买象牙制品。⟧
+Unit 1,made of,,由……制成的,⟦Let's save the forests and not buy things made of ivory.⟧⟦让我们保护森林，不买象牙制品。⟧⟦This desk is made of wood.⟧⟦这张书桌是木头做的。⟧
+Unit 1,friendly,/ˈfrendli/,adj. 友好的,"⟦Our new classmate is very friendly to everyone.⟧⟦我们的新同学对每个人都很友好。⟧⟦People here are very friendly, and there are many places of interest.⟧⟦这里的人非常友好，还有很多名胜古迹。⟧"
+Unit 1,quite,/kwaɪt/,adv. 相当；完全,"⟦I'm watching a film, but it's quite boring.⟧⟦我在看一部电影，但它相当无聊。⟧⟦Simple tasks like ordering food or taking a taxi were quite stressful.⟧⟦点餐、打车这样简单的事情都相当让人紧张。⟧"
+Unit 1,quite a,,相当；非常,"⟦She is quite a dog, but she is not scary at all!⟧⟦她是一只相当不错的狗，一点也不吓人！⟧⟦But our human view of the world misses quite a lot.⟧⟦但我们人类看世界的方式错过了相当多的东西。⟧"
+Unit 1,fur,/fɜː(r)/,n. （动物浓厚的）软毛,"⟦The cat has soft white fur.⟧⟦这只猫有柔软的白毛。⟧⟦They might have brown, red, or gray fur.⟧⟦它们的毛可能是棕色、红色或灰色的。⟧"
+Unit 1,blind,/blaɪnd/,adj. 瞎的；失明的,"⟦You see, I am blind.⟧⟦你瞧，我看不见。⟧⟦If people are blind, they might use their fingertips to read.⟧⟦如果人们失明了，他们可能会用指尖阅读。⟧"
+Unit 1,hearing,/ˈhɪərɪŋ/,n. 听力；听觉,⟦She can see and has hearing.⟧⟦她能看见，也有听力。⟧⟦My grandma's hearing is not very good now.⟧⟦我奶奶现在的听力不太好。⟧
+Unit 1,Antarctica,/ænˈtɑːktɪkə/,南极洲,⟦It says they're from Antarctica.⟧⟦上面说它们来自南极洲。⟧⟦Penguins live in Antarctica.⟧⟦企鹅生活在南极洲。⟧
+Unit 1,Africa,/ˈæfrɪkə/,非洲,⟦Many elephants and giraffes live in Africa.⟧⟦许多大象和长颈鹿生活在非洲。⟧⟦Africa is a big continent with many countries.⟧⟦非洲是一个有许多国家的大洲。⟧
+Unit 1,Thailand,/ˈtaɪlænd/,泰国,⟦Today I'm visiting my uncle in Thailand.⟧⟦今天我在泰国看望我叔叔。⟧⟦A temple in Thailand is made out of one million recycled glass bottles!⟧⟦泰国有一座寺庙是用一百万个回收的玻璃瓶建成的！⟧
+Unit 2,rule,/ruːl/,n. 规则；规章,"⟦I follow too many rules at home and at school.⟧⟦我在家里和学校要遵守太多规矩。⟧⟦If you follow these rules, you could stay safe during a storm.⟧⟦如果你遵守这些规则，暴风雨时就能保持安全。⟧"
+Unit 2,order,/ˈɔːdə(r)/,n. 秩序；命令；v. 点菜；命令,"⟦What would you like to order / eat?⟧⟦你想点什么菜？⟧⟦Once, when he tried to order his meal, he kept repeating sounds.⟧⟦有一次，他想点餐时，一直重复同样的音。⟧"
+Unit 2,follow,/ˈfɒləʊ/,v. 遵循；跟随,"⟦Follow instructions when you take part in activities.⟧⟦参加活动时要听从指示。⟧⟦If you don't follow your plan today, don't feel sad or stressed.⟧⟦如果你今天没有按计划做，不要难过或有压力。⟧"
+Unit 2,late for,,迟到,⟦You mustn't be late for class.⟧⟦上课不许迟到。⟧⟦Vicky was late for school again.⟧⟦维姬上学又迟到了。⟧
+Unit 2,arrive,/əˈraɪv/,v. 到达,⟦Arrive early or on time.⟧⟦早点到或准时到。⟧⟦We visited the Great Wall as soon as we arrived in Beijing.⟧⟦我们一到北京就去参观了长城。⟧
+Unit 2,on time,,准时,⟦Arrive early or on time.⟧⟦我们必须准时。⟧⟦He thought they would never finish the project on time.⟧⟦他以为他们永远不能按时完成这个项目。⟧
+Unit 2,hallway,/ˈhɔːlweɪ/,n. 走廊,"⟦Don't run in the hallway, please.⟧⟦请不要在走廊里跑。⟧⟦Can Mary run in the hallway?⟧⟦我们不能在走廊里跑。⟧"
+Unit 2,uniform,/ˈjuːnɪfɔːm/,n. 校服；制服,⟦We also tried on some uniforms from the past.⟧⟦你必须穿校服，因为它能培养集体精神。⟧⟦Uniform Students must wear school uniforms.⟧⟦校服：学生必须穿校服。⟧
+Unit 2,litter,/ˈlɪtə(r)/,v. 乱扔；n. 垃圾,⟦Don't litter in the park.⟧⟦不要在公园里乱扔垃圾。⟧⟦How often does Jane go to the forest to pick up litter?⟧⟦简多久去一次森林捡垃圾？⟧
+Unit 2,polite,/pəˈlaɪt/,adj. 有礼貌的,⟦Be polite and treat one another with respect.⟧⟦要有礼貌，互相尊重。⟧⟦This is polite to others.⟧⟦这样做对别人有礼貌。⟧
+Unit 2,treat,/triːt/,v. 对待；招待；治疗；n. 款待,⟦After that we sometimes have ice cream or cookies for a treat!⟧⟦之后我们有时会吃冰激凌或饼干作为款待！⟧⟦They gave one bee a surprise treat of sugar water.⟧⟦他们给了一只蜜蜂一份惊喜——糖水。⟧
+Unit 2,respect,/rɪˈspekt/,n. & v. 尊敬,"⟦And most importantly, we must be polite and treat everyone with respect.⟧⟦那表示对你的班级和老师的尊重。⟧⟦By listening, you show respect and give yourself time to understand the other person's ideas.⟧⟦通过倾听，你表示尊重，也给自己时间理解对方的想法。⟧"
+Unit 2,if,/ɪf/,conj. 如果,"⟦It promised me whatever I wanted if I set it free.⟧⟦如果我们在外面待太久，可能会情绪低落。⟧⟦If you can't get it right the first time, just try again.⟧⟦如果你第一次没做对，就再试一次。⟧"
+Unit 2,jacket,/ˈdʒækɪt/,n. 夹克衫；短上衣,⟦You can't wear that jacket here.⟧⟦你不能在这里穿那件夹克。⟧⟦Bring light clothes instead of heavy jackets.⟧⟦带轻便的衣服，不要带厚夹克。⟧
+Unit 2,have to,,不得不,"⟦Every morning, I have to make my bed before breakfast.⟧⟦每天早上，我必须在早饭前整理床铺。⟧⟦""Grandma, why do we have to get up so early?"" I asked.⟧⟦“奶奶，我们为什么要这么早起床？”我问。⟧"
+Unit 2,everything,/ˈevriθɪŋ/,pron. 每件事；一切,"⟦Everything looks grey, and you can't see much because of the heavy fog.⟧⟦一切看起来都是灰色的，因为大雾你看不清多少东西。⟧⟦Though she walked slowly, she did everything with care and purpose.⟧⟦虽然她走得很慢，但她做每件事都很用心、有目的。⟧"
+Unit 2,lend,/lend/,v. 借给；借出,"⟦Here, I can lend you my pen.⟧⟦给，我可以借给你我的钢笔。⟧⟦However, when I ask some of them for help, they are unwilling to lend a hand.⟧⟦然而，当我向他们中的一些人求助时，他们不愿意伸出援手。⟧"
+Unit 2,sweet,/swiːt/,n. 糖果；adj. 甜的,"⟦Some people also eat too many sweet things.⟧⟦有些人还吃太多甜食。⟧⟦Peonies have big, colorful flowers with a sweet smell.⟧⟦牡丹花大而色彩缤纷，香味甜美。⟧"
+Unit 2,snack,/snæk/,n. 点心；小吃,"⟦When you want a snack, why don't you have some fruit instead?⟧⟦你想吃零食时，为什么不吃些水果呢？⟧⟦On the bus, some students sang, while others talked about snacks.⟧⟦在公交车上，一些学生唱歌，另一些在谈论零食。⟧"
+Unit 2,of course,/kɔːs/,当然,"⟦Of course you can borrow my bike.⟧⟦你当然可以借我的自行车。⟧⟦Of course, I dreamed about what I would be.⟧⟦当然，我也梦想过我将来会成为什么人。⟧"
+Unit 2,mobile,/ˈməʊbaɪl/,adj. 可移动的,"⟦Oh, but we mustn't bring our mobile phones to class.⟧⟦哦，但是我们不能把手机带到课堂上。⟧⟦As we can see above, using mobile phones may cause traffic accidents.⟧⟦正如我们上面看到的，使用手机可能会引发交通事故。⟧"
+Unit 2,mobile phone,,手机,"⟦Please turn off your mobile phone in the library.⟧⟦在图书馆请关掉你的手机。⟧⟦As we can see above, using mobile phones may cause traffic accidents.⟧⟦正如我们上面看到的，使用手机可能会引发交通事故。⟧"
+Unit 2,turn off,,关掉（水、电或煤气）,"⟦We have to turn them off and put / keep them in our lockers.⟧⟦关掉手机或调成静音。⟧⟦To solve this problem, we can simply turn off some lights at night.⟧⟦为了解决这个问题，我们可以在晚上关掉一些灯。⟧"
+Unit 2,queue,/kjuː/,n. 队,"⟦Please wait in the queue.⟧⟦请排队等候。⟧⟦As we ate, I noticed a girl in a queue smiling to us.⟧⟦我们吃饭时，我注意到排队的一个女孩在对我们微笑。⟧"
+Unit 2,jump the queue,,插队,⟦Don't jump the queue. Please wait.⟧⟦不要插队，请等一等。⟧⟦It is not polite to jump the queue.⟧⟦插队是不礼貌的。⟧
+Unit 2,feed,/fiːd/,v. 喂养；饲养,⟦Do not feed the animals.⟧⟦请勿给动物喂食。⟧⟦You never know you might love driving tractors and feeding cows and horses.⟧⟦你可能会爱上开拖拉机、喂牛喂马。⟧
+Unit 2,leave,/liːv/,v. 离开；留下,"⟦Would you like to leave a message?⟧⟦你要留个口信吗？⟧⟦The head teacher, who had been about to leave, noticed Ethan.⟧⟦本来要离开的班主任注意到了伊森。⟧"
+Unit 2,absent,/ˈæbsənt/,adj. 缺席的；不在的,⟦Tom is absent today because he is ill.⟧⟦汤姆今天缺席了，因为他生病了。⟧⟦Two students were absent from the meeting.⟧⟦有两名学生没来开会。⟧
+Unit 2,absent from,,缺席；不在,⟦He was absent from school yesterday.⟧⟦他昨天没来上学。⟧⟦Don't be absent from class without a good reason.⟧⟦没有正当理由不要缺课。⟧
+Unit 2,shh,/ʃ/,interj. 嘘（用以让别人安静下来）,⟦Shh! The baby is sleeping.⟧⟦嘘！宝宝在睡觉。⟧⟦Shh! Please be quiet in the library.⟧⟦嘘！在图书馆请保持安静。⟧
+Unit 2,quietly,/ˈkwaɪətli/,adv. 轻声地；安静地,⟦Please read quietly in the classroom.⟧⟦请在教室里安静地读书。⟧⟦I walked to her quietly and gave her a box of colored pens.⟧⟦我悄悄走到她身边，给了她一盒彩笔。⟧
+Unit 2,put on,,戴上；穿上；增加,⟦That makes us put on weight.⟧⟦那会让我们体重增加。⟧⟦She put on her new shoes and was ready to go.⟧⟦她穿上新鞋，准备出发了。⟧
+Unit 2,belt,/belt/,n. 安全带；腰带；皮带,⟦Please put on your seat belt in the car.⟧⟦在车里请系好安全带。⟧⟦He wears a black belt with his jeans.⟧⟦他牛仔裤上系着一条黑色皮带。⟧
+Unit 2,noise,/nɔɪz/,n. 声音；噪声,"⟦Do not shout or make loud noises.⟧⟦不要大喊大叫或发出很大的噪声。⟧⟦On a sunny Saturday, while cleaning the yard, Billy heard strange noises.⟧⟦一个晴朗的星期六，比利在打扫院子时听到了奇怪的声音。⟧"
+Unit 2,unhappy,/ʌnˈhæpi/,adj. 不快乐的,"⟦She looks unhappy today.⟧⟦她今天看起来不开心。⟧⟦Its name was Tony, and he often felt lonely and unhappy about this.⟧⟦它的名字叫托尼，它常常为此感到孤独、不快乐。⟧"
+Unit 2,Dr,,博士；医生,⟦Does Dr Know think Alice is right?⟧⟦亲爱的“知道博士”，你能帮帮我吗？⟧⟦Read Alice's letter to Dr Know and Dr Know's reply.⟧⟦读一读艾丽斯写给“知道博士”的信和“知道博士”的回信。⟧
+Unit 2,either,/ˈaɪðə(r); ˈiːðə(r)/,adv. 也（用于否定词组后）,"⟦When I'm at school, I mustn't use my phone in class either.⟧⟦在学校时，我上课也不能用手机。⟧⟦The next day, and the day after that, the cat didn't show up either.⟧⟦第二天，再过一天，那只猫也没有出现。⟧"
+Unit 2,practise,/ˈpræktɪs/,v. 训练；练习,⟦We usually practise three times a week after school.⟧⟦我们通常每周放学后练习三次。⟧⟦For weeks my mother had helped me practise my words.⟧⟦好几个星期，妈妈一直帮我练习台词。⟧
+Unit 2,hang,/hæŋ/,v. 悬挂,"⟦Hang your coat on the wall, please.⟧⟦请把你的外套挂在墙上。⟧⟦Every family should prepare tangyuan, hang red lanterns and set off fireworks.⟧⟦每家都要准备汤圆、挂红灯笼、放烟花。⟧"
+Unit 2,hang out,,闲逛；常去某处,⟦I can't hang out with my friends on weekdays.⟧⟦而且你周末可以和朋友出去玩！⟧⟦There's also an area for hanging out with friends in summer.⟧⟦那里还有一个夏天和朋友一起玩的区域。⟧
+Unit 2,weekday,/ˈwiːkdeɪ/,n. 工作日（星期一至星期五的任何一天）,⟦I can't hang out with my friends on weekdays.⟧⟦工作日我不能和朋友出去玩。⟧⟦I get up at six on weekdays.⟧⟦工作日我六点起床。⟧
+Unit 2,awful,/ˈɔːfl/,adj. 糟糕的；讨厌的,"⟦I know some rules are important, but this is awful!⟧⟦我知道有些规矩很重要，但这太糟糕了！⟧⟦The weather was awful last weekend.⟧⟦上周末天气糟透了。⟧"
+Unit 2,become,/bɪˈkʌm/,v. 变成；成为,⟦But they can help you to become a better person.⟧⟦但它们能帮你成为一个更好的人。⟧⟦Studies show that outdoor learning helps children become more confident and independent.⟧⟦研究表明，户外学习能帮助孩子变得更自信、更独立。⟧
+Unit 2,better,/ˈbetə(r)/,adj. 较好的；adv. 较好地,⟦Feeling fit can also make us feel better and more confident about ourselves.⟧⟦感觉健康也能让我们感觉更好，对自己更有信心。⟧⟦Being polite to AI isn't for AI—it's for making us better people.⟧⟦对人工智能有礼貌不是为了它，而是为了让我们成为更好的人。⟧
+Unit 2,person,/ˈpɜːsn/,n. 人,⟦But they can help you to become a better person.⟧⟦但它们能帮你成为一个更好的人。⟧⟦The plants give fresh air to the person who wears the helmet.⟧⟦植物给戴头盔的人提供新鲜空气。⟧
+Unit 2,focus,/ˈfəʊkəs/,v. 集中（注意力、精力等）；聚焦,"⟦You can't use your phone in class because you need to focus on learning.⟧⟦你上课不能用手机，因为你需要专心学习。⟧⟦So focus on what makes you special, not what makes others special!⟧⟦所以要关注让你与众不同的地方，而不是让别人与众不同的地方！⟧"
+Unit 2,focus on,,集中（注意力、精力等）于,"⟦It is also hard to focus on our work or studies.⟧⟦我们也很难专注于工作或学习。⟧⟦From then on, during every class, she focuses on her own dance.⟧⟦从那以后，每节课她都专注于自己的舞蹈。⟧"
+Unit 2,build,/bɪld/,v. 创建；建造,"⟦Well, we usually stay in when it snows, but now we're building a snowman outside.⟧⟦棒球还能培养团队精神。⟧⟦Like building muscles through exercise, you can strengthen your brain by learning.⟧⟦就像通过锻炼增强肌肉一样，你可以通过学习增强大脑。⟧"
+Unit 2,spirit,/ˈspɪrɪt/,n. 精神；情绪,"⟦Although the weather is bad, many people here are still in high spirits.⟧⟦虽然天气不好，这里的许多人依然兴致很高。⟧⟦In the past, the spirit supported Chinese people through the hard times.⟧⟦过去，这种精神支撑着中国人度过了艰难时期。⟧"
+Unit 2,think about,,思考；考虑,⟦I'm thinking about playing volleyball at the sports park.⟧⟦我在考虑去运动公园打排球。⟧⟦It made me think about the art camp and my own roots.⟧⟦它让我想起了美术营和我自己的根。⟧
+Unit 2,relax,/rɪˈlæks/,v. 放松；休息,⟦You can relax after you finish your homework.⟧⟦做完作业后你可以放松一下。⟧⟦Hobbies can help you relax and cut down stress after long study.⟧⟦爱好能帮你在长时间学习后放松、减轻压力。⟧
+Unit 2,advice,/ədˈvaɪs/,n. 建议；意见,⟦Can you give these characters any advice?⟧⟦你能给这些人物一些建议吗？⟧⟦Our teachers will give you advice on how to improve your acting skills.⟧⟦我们的老师会给你提些如何提高表演技巧的建议。⟧
+Unit 2,understand,/ˌʌndəˈstænd/,v. 理解；领会,"⟦I can understand how different people think and feel about rules.⟧⟦我能理解不同的人对规则有怎样的想法和感受。⟧⟦Second, find the parts you don't understand and go back to study.⟧⟦第二，找出你不懂的部分，回去学习。⟧"
+Unit 2,untidy,/ʌnˈtaɪdi/,adj. 不整洁的,"⟦My room is untidy, so I need to clean it.⟧⟦我的房间很乱，所以我需要打扫一下。⟧⟦Don't leave your desk untidy.⟧⟦不要让你的书桌乱糟糟的。⟧"
+Unit 3,fit,/fɪt/,adj. 健康的；健壮的；v. 适合,"⟦How teenagers keep fit Kate My favourite sport is swimming.⟧⟦珍妮：今年我的目标是变得很健康。⟧⟦As a result, you will fit in very well and enjoy your new life.⟧⟦这样一来，你就会很好地融入，享受新生活。⟧"
+Unit 3,baseball,/ˈbeɪsbɔːl/,n. 棒球（运动）,"⟦Baseball also builds team spirit.⟧⟦这个棒球手套是你的吗？⟧⟦The sun was very warm, and Tiegan took off her baseball cap.⟧⟦阳光很暖和，蒂根摘下了她的棒球帽。⟧"
+Unit 3,glove,/ɡlʌv/,n. （手指分开的）手套,⟦Is this baseball glove yours?⟧⟦这个棒球手套是你的吗？⟧⟦Gloves and tools are provided.⟧⟦提供手套和工具。⟧
+Unit 3,mat,/mæt/,n. 垫子,"⟦Mr Zhang is watching TV, and his wife is exercising on a mat!⟧⟦张先生在看电视，他的妻子在垫子上锻炼！⟧⟦Please put the yoga mat on the floor.⟧⟦请把瑜伽垫放在地板上。⟧"
+Unit 3,rope,/rəʊp/,n. 绳子；粗绳,⟦I jump rope for ten minutes every day.⟧⟦我每天跳绳十分钟。⟧⟦The children are holding a long rope.⟧⟦孩子们拿着一根长绳。⟧
+Unit 3,jump rope,,跳绳用的绳子；跳绳（运动）,⟦We jump rope after class.⟧⟦我们课后跳绳。⟧⟦How do we jump rope by using the interval rope-skipping method?⟧⟦我们怎样用间歇跳绳法跳绳？⟧
+Unit 3,racket,/ˈrækɪt/,n. （网球、羽毛球等的）球拍,"⟦Whose badminton racket is that?⟧⟦这是谁的羽毛球拍？⟧⟦Every weekend, her father would take her there, patiently teaching her how to hold the racket and hit the shuttlecock.⟧⟦每个周末，她父亲都会带她去那里，耐心地教她怎样握拍、击球。⟧"
+Unit 3,hardly,/ˈhɑːdli/,adv. 几乎不；几乎没有,⟦I seldom / hardly ever play it.⟧⟦我很少玩它。⟧⟦But he noticed that hardly anyone came back to look for them.⟧⟦但他注意到几乎没有人回来找它们。⟧
+Unit 3,ever,/ˈevə(r)/,adv. 在任何时候；从来；曾经,⟦But no one ever came.⟧⟦但从来没有人来过。⟧⟦Have you ever thought about how we use sunlight to make electricity?⟧⟦你有没有想过我们是怎样利用阳光发电的？⟧
+Unit 3,hardly ever,,几乎从不,"⟦I seldom / hardly ever play it.⟧⟦我很少玩它。⟧⟦In order to make ends meet, she hardly ever rested.⟧⟦为了维持生计，她几乎从不休息。⟧"
+Unit 3,once,/wʌns/,adv. 一次；曾经；conj. 一旦,"⟦Some tricks are difficult, but once you succeed, you feel great!⟧⟦有些技巧很难，但一旦你成功了，你会感觉很棒！⟧⟦She once helped her friend who hurt his hand with broken glass.⟧⟦她曾经帮助过一个被碎玻璃划伤手的朋友。⟧"
+Unit 3,twice,/twaɪs/,adv. 两次；两倍,"⟦Yes, I play once / twice / three times a week.⟧⟦我一周打两次，通常在周末。⟧⟦Besides, Tongtong attends three-hour dance classes twice a week.⟧⟦此外，童童每周上两次三小时的舞蹈课。⟧"
+Unit 3,mine,/maɪn/,pron. 我的（所有物）,⟦The blue pen is mine.⟧⟦那支蓝色的钢笔是我的。⟧⟦A friend of mine had just recovered from his leg injury.⟧⟦我的一个朋友腿伤刚刚痊愈。⟧
+Unit 3,hers,/hɜːz; ɜːz/,pron. 她的（所有物）,"⟦No, hers is at home.⟧⟦不，她的在家里。⟧⟦After painting for a long time, she rested and looked at the painting next to hers.⟧⟦画了很久之后，她休息了一下，看了看她旁边的那幅画。⟧"
+Unit 3,maybe,/ˈmeɪbi/,adv. 也许；大概,"⟦Maybe they don't feel hungry in the morning, or they are too busy to eat anything.⟧⟦也许他们早上不觉得饿，或者太忙而没吃东西。⟧⟦Maybe that's why I told her about my personal life.⟧⟦也许这就是我跟她讲我私人生活的原因。⟧"
+Unit 3,well-used,/ˌwelˈjuːzd/,adj. 使用得多的,⟦This is a well-used basketball.⟧⟦这是一个用了很久的篮球。⟧⟦My grandpa has a well-used old bike.⟧⟦我爷爷有一辆用了很多年的旧自行车。⟧
+Unit 3,practice,/ˈpræktɪs/,n. 练习；实践,⟦Practice makes perfect.⟧⟦熟能生巧。⟧⟦We have basketball practice after school.⟧⟦我们放学后有篮球训练。⟧
+Unit 3,perfect,/ˈpɜːfɪkt/,adj. 完美的；极好的,⟦Practice makes perfect.⟧⟦熟能生巧。⟧⟦Don't be afraid of not being perfect and just take the first step.⟧⟦不要害怕不完美，迈出第一步就好。⟧
+Unit 3,seldom,/ˈseldəm/,adv. 很少；不常,"⟦I seldom do, but I often play badminton.⟧⟦我很少打，但我经常打羽毛球。⟧⟦The videos let teenagers see funny and exciting things they seldom see.⟧⟦这些视频让青少年看到他们很少看到的有趣、激动人心的事情。⟧"
+Unit 3,badminton,/ˈbædmɪntən/,n. 羽毛球运动,⟦I sometimes play badminton with Ella.⟧⟦我有时和埃拉打羽毛球。⟧⟦Dorsa's badminton journey started in a small park in Tehran.⟧⟦多尔萨的羽毛球之路始于德黑兰的一个小公园。⟧
+Unit 3,double,/ˈdʌbl/,n. 双打（doubles）；两倍；adj. 成双的；两倍的,"⟦We should all play doubles sometime!⟧⟦我们哪天都应该打一场双打！⟧⟦She was away for nearly two hours, about double her usual time for a trip.⟧⟦她离开了将近两个小时，大约是她平时一趟的两倍时间。⟧"
+Unit 3,sometime,/ˈsʌmtaɪm/,adv. 在某个时候,"⟦I play it three times a week, and sometimes more!⟧⟦我们哪天都应该打一场双打！⟧⟦Let's go to the zoo sometime next week.⟧⟦我们下周找个时间去动物园吧。⟧"
+Unit 3,volleyball,/ˈvɒlibɔːl/,n. 排球（运动）,⟦Do you want to play volleyball at the sports park?⟧⟦你想去运动公园打排球吗？⟧⟦Volleyball is a team sport.⟧⟦排球是一项团体运动。⟧
+Unit 3,theirs,/ðeəz/,pron. 他们的，她们的，它们的（所有物）,"⟦My skateboard is really cool, and so are theirs.⟧⟦我的滑板很酷，他们的也是。⟧⟦Sometimes, they would give me a piece of theirs back.⟧⟦有时，他们会把他们的分一块给我。⟧"
+Unit 3,ours,/ˈaʊəz; ɑːz/,pron. 我们的（所有物）,"⟦The other teams are great, but I think ours is the best!⟧⟦其他队都很棒，但我认为我们队是最好的！⟧⟦Their classroom is big, but ours is bigger.⟧⟦他们的教室很大，但我们的更大。⟧"
+Unit 3,jog,/dʒɒɡ/,v. 慢跑,"⟦Some people are jogging, walking, and riding bikes in Central Park.⟧⟦我早上在家附近的公园慢跑。⟧⟦My dad jogs for half an hour every morning.⟧⟦我爸爸每天早上慢跑半小时。⟧"
+Unit 3,few,/fjuː/,adj. （表示否定的）很少的；几乎没有的,"⟦Few students were late today.⟧⟦今天几乎没有学生迟到。⟧⟦He has few friends here, so he feels lonely.⟧⟦他在这里几乎没有朋友，所以感到孤独。⟧"
+Unit 3,a few,,少数；几个,"⟦It takes a few more steps after that before the water becomes clean again.⟧⟦还有几个人在外面。⟧⟦Towards the end of the day, I only had a few fish.⟧⟦到了傍晚，我只钓到了几条鱼。⟧"
+Unit 3,excuse,/ɪkˈskjuːz/,v. 原谅；宽恕,⟦Please excuse me for being late.⟧⟦请原谅我迟到了。⟧⟦He always has an excuse for not doing his homework.⟧⟦他总是有不做作业的借口。⟧
+Unit 3,excuse me,,劳驾；请原谅,"⟦Excuse me, is this your pen?⟧⟦打扰一下，这是你的钢笔吗？⟧⟦Excuse me, where is the library?⟧⟦请问，图书馆在哪里？⟧"
+Unit 3,over there,,在那边,"⟦The monkeys are over there.⟧⟦猴子在那边。⟧⟦Your bag is over there, on the chair.⟧⟦你的包在那边的椅子上。⟧"
+Unit 3,just,/dʒʌst/,adv. 只是；正好,"⟦It looks just like mine!⟧⟦它看起来和我的一模一样！⟧⟦If you can't get it right the first time, just try again.⟧⟦如果你第一次没做对，就再试一次。⟧"
+Unit 3,T-shirt,/ˈtiː ʃɜːt/,n. T恤衫,⟦Who does this T-shirt belong to?⟧⟦这件T恤衫是谁的？⟧⟦Whose T-shirts are on the sofa?⟧⟦谁的T恤衫在沙发上？⟧
+Unit 3,belong,/bɪˈlɒŋ/,v. 应在（某处）,"⟦Who does this T-shirt belong to?⟧⟦这件T恤衫是谁的？⟧⟦Knowing that soon my room would truly belong to me, I felt better.⟧⟦知道很快这个房间就真正属于我了，我感觉好多了。⟧"
+Unit 3,belong to,,属于（某人）,"⟦Who does this T-shirt belong to?⟧⟦这件T恤衫是谁的？⟧⟦Knowing that soon my room would truly belong to me, I felt better.⟧⟦知道很快这个房间就真正属于我了，我感觉好多了。⟧"
+Unit 3,working,/ˈwɜːkɪŋ/,adj. 工作的,"⟦I jog in the afternoon on working days because I'm busy then.⟧⟦工作日下午我慢跑，因为那时我很忙。⟧⟦Besides working, computers have changed how we communicate, play, and even learn.⟧⟦除了工作，电脑还改变了我们交流、娱乐甚至学习的方式。⟧"
+Unit 3,working day,,工作日,⟦I jog in the afternoon on working days because I'm busy then.⟧⟦工作日下午我慢跑，因为那时我很忙。⟧⟦Most people go to work on working days.⟧⟦大多数人在工作日上班。⟧
+Unit 3,full of,,有许多；充满,⟦I'm full of energy after jogging.⟧⟦慢跑后我精力充沛。⟧⟦He bought a big house with a garden full of fruit trees.⟧⟦他买了一座大房子，花园里种满了果树。⟧
+Unit 3,energy,/ˈenədʒi/,n. 精力；能量,⟦I'm full of energy after jogging.⟧⟦我们锻炼时会消耗能量。⟧⟦Putting all your energy into something makes you proud of your achievements.⟧⟦全身心投入一件事，会让你为自己的成就感到骄傲。⟧
+Unit 3,group,/ɡruːp/,n. 组；群,"⟦In our group, three students' favourite sport is basketball.⟧⟦在我们组里，三个同学最喜欢的运动是篮球。⟧⟦A group of experienced coaches will share their best skills with you.⟧⟦一群有经验的教练会和你分享他们最好的技巧。⟧"
+Unit 3,skateboard,/ˈskeɪtbɔːd/,n. 滑板,"⟦My skateboard is really cool, and so are theirs.⟧⟦我的滑板很酷，他们的也是。⟧⟦He goes to school by skateboard.⟧⟦他踩着滑板去上学。⟧"
+Unit 3,encourage,/ɪnˈkʌrɪdʒ/,v. 鼓励；激励,⟦We encourage one another to do tricks.⟧⟦我们互相鼓励做技巧动作。⟧⟦It also encourages young people to take more exercise and love sports.⟧⟦它还鼓励年轻人多锻炼、热爱运动。⟧
+Unit 3,trick,/trɪk/,n. 技巧；戏法,"⟦Some tricks are difficult, but once you succeed, you feel great!⟧⟦有些技巧很难，但一旦你成功了，你会感觉很棒！⟧⟦In China, magicians were good at moving things around and doing tricks with objects.⟧⟦在中国，魔术师擅长移动东西、用物品变戏法。⟧"
+Unit 3,succeed,/səkˈsiːd/,v. 成功；达到目标,"⟦Some tricks are difficult, but once you succeed, you feel great!⟧⟦有些技巧很难，但一旦你成功了，你会感觉很棒！⟧⟦This may help us succeed in the future.⟧⟦这可能帮助我们将来取得成功。⟧"
+Unit 3,skateboarding,/ˈskeɪtbɔːdɪŋ/,n. 滑板运动,⟦I like skateboarding because it keeps me fit.⟧⟦我喜欢玩滑板，因为它让我保持健康。⟧⟦Skateboarding is popular among teenagers.⟧⟦滑板运动很受青少年欢迎。⟧
+Unit 3,goal,/ɡəʊl/,n. 目标；目的,"⟦Jenny This year, my goal is to be really fit.⟧⟦珍妮：今年我的目标是变得很健康。⟧⟦However, it is not easy for everyone to find their own life goals.⟧⟦然而，找到自己的人生目标对每个人来说都不容易。⟧"
+Unit 3,sit-up,/ˈsɪtʌp/,n. 仰卧起坐,"⟦I jog, swim, and do sit-ups.⟧⟦我慢跑、游泳，还做仰卧起坐。⟧⟦She does 30 sit-ups every morning.⟧⟦她每天早上做30个仰卧起坐。⟧"
+Unit 3,work out,,锻炼,⟦But my favourite way of keeping fit is to to work out.⟧⟦但我最喜欢的健身方式是锻炼。⟧⟦I work out in the gym twice a week.⟧⟦我每周去健身房锻炼两次。⟧
+Unit 3,app,/æp/,n. 应用程序,⟦The app gives me exercises to do every day.⟧⟦这个应用程序每天给我安排要做的练习。⟧⟦Many people create and share short videos on the popular video apps.⟧⟦许多人在热门的视频应用上制作和分享短视频。⟧
+Unit 3,progress,/ˈprəʊɡres/,n. 进步；进展,"⟦Climbing is hard, but we're making good progress.⟧⟦爬山很难，但我们进展很顺利。⟧⟦Even if progress is slow, try not to be worried.⟧⟦即使进步很慢，也尽量不要着急。⟧"
+Unit 3,match,/mætʃ/,n. 比赛；竞赛,"⟦Our class won the basketball match.⟧⟦我们班赢了篮球比赛。⟧⟦As soon as the match began, the boy was knocked down hard.⟧⟦比赛一开始，这个男孩就被重重地撞倒了。⟧"
+Unit 3,team,/tiːm/,n. 队；组,⟦Where's my phone? work as a team play with my friends Give her a book.⟧⟦棒球还能培养团队精神。⟧⟦And their team could do a lot more than people might think.⟧⟦他们的团队能做的比人们想象的多得多。⟧
+Unit 3,lose,/luːz/,v. 输掉；丢失,"⟦Usually, people feel / felt sad when they lose / lost something.⟧⟦人们丢了东西通常会难过。⟧⟦When we lose, think about what we did and how we can improve.⟧⟦输了的时候，想想我们做了什么、可以怎样改进。⟧"
+Unit 3,teenager,/ˈtiːneɪdʒə(r)/,n. 青少年,⟦A website wants to learn more about how teenagers keep fit.⟧⟦一个网站想更多地了解青少年是怎样保持健康的。⟧⟦About one out of ten teenagers weighs more than they should.⟧⟦大约每十个青少年中就有一个超重。⟧
+Unit 4,watermelon,/ˈwɔːtəˌmelən/,n. 西瓜,"⟦There isn't any tea, but there's watermelon juice!⟧⟦没有茶，但有西瓜汁！⟧⟦Watermelon is my favourite fruit in summer.⟧⟦西瓜是我夏天最喜欢的水果。⟧"
+Unit 4,cabbage,/ˈkæbɪdʒ/,n. 卷心菜,⟦I'd like noodles with beef and cabbage.⟧⟦我想要牛肉卷心菜面条。⟧⟦How about a chicken and cabbage salad?⟧⟦来一份鸡肉卷心菜沙拉怎么样？⟧
+Unit 4,mutton,/ˈmʌtn/,n. 羊肉,"⟦Which would you like, beef or mutton?⟧⟦你想要哪个，牛肉还是羊肉？⟧⟦Meat, especially mutton, is often cut as thin as paper, so it should not be cooked too long.⟧⟦肉，尤其是羊肉，常常切得像纸一样薄，所以不应煮太久。⟧"
+Unit 4,cookie,/ˈkʊki/,n. 曲奇饼,⟦After that we sometimes have ice cream or cookies for a treat!⟧⟦之后我们有时会吃冰激凌或饼干作为款待！⟧⟦Larson's dog Bowser finished a cookie quickly and was looking around for more.⟧⟦拉森的狗鲍泽很快吃完了一块饼干，四处找还有没有。⟧
+Unit 4,onion,/ˈʌnjən/,n. 洋葱；葱头,"⟦Well, there's beef and carrot, and mutton and onion.⟧⟦嗯，有牛肉胡萝卜，还有羊肉洋葱。⟧⟦Add the onion and bell peppers.⟧⟦加入洋葱和甜椒。⟧"
+Unit 4,dumpling,/ˈdʌmplɪŋ/,n. 饺子,"⟦Do you want dumplings too?⟧⟦你也想要饺子吗？⟧⟦In China, people eat dumplings on special days.⟧⟦在中国，人们在特别的日子吃饺子。⟧"
+Unit 4,coffee,/ˈkɒfi/,n. 咖啡,"⟦Would you like juice or coffee?⟧⟦你想喝果汁还是咖啡？⟧⟦There are also many coffee shops around, so you can have a cup of coffee while reading.⟧⟦周围还有很多咖啡馆，你可以边看书边喝杯咖啡。⟧"
+Unit 4,bean,/biːn/,n. 豆,⟦Sometimes I have eggs and beans.⟧⟦有时我吃鸡蛋和豆子。⟧⟦Each student was going to grow a pot of bean plants.⟧⟦每个学生都要种一盆豆苗。⟧
+Unit 4,chip,/tʃɪp/,n. 炸薯条,⟦I'd like some chips with my chicken.⟧⟦我想要些薯条配鸡肉。⟧⟦Fish and chips is a popular dish in the UK.⟧⟦炸鱼薯条是英国很受欢迎的一道菜。⟧
+Unit 4,fish and chips,,炸鱼薯条,"⟦Sometimes I have chicken or beef, sometimes I have sandwiches, and sometimes fish and chips.⟧⟦有时我吃鸡肉或牛肉，有时吃三明治，有时吃炸鱼薯条。⟧⟦Fish and chips is a popular dish in the UK.⟧⟦炸鱼薯条是英国很受欢迎的一道菜。⟧"
+Unit 4,salad,/ˈsæləd/,n. 沙拉；色拉,"⟦We should also order some vegetables / a salad.⟧⟦我家晚饭很喜欢吃比萨和沙拉。⟧⟦We eat soup, fresh salad and fruit every day!⟧⟦我们每天都吃汤、新鲜沙拉和水果！⟧"
+Unit 4,porridge,/ˈpɒrɪdʒ/,n. 粥；麦片粥,⟦I have porridge and an egg for breakfast.⟧⟦我早饭吃粥和一个鸡蛋。⟧⟦People in some places have porridge cooked with dihuang to resist cold and wet weather.⟧⟦有些地方的人喝用地黄煮的粥来抵御寒冷潮湿的天气。⟧
+Unit 4,waiter,/ˈweɪtə(r)/,n. （男）服务员,"⟦The waiter brought us the menu.⟧⟦服务员给我们拿来了菜单。⟧⟦In the past, you could simply talk to the waiter to place an order.⟧⟦过去，你只要跟服务员说一声就能点餐。⟧"
+Unit 4,taste,/teɪst/,v. 有……味道；尝；n. 味道,⟦They certainly taste better when you work for them!⟧⟦我喜欢软饮料，因为它们太好喝了！⟧⟦We tried many times before we got the taste just right.⟧⟦我们试了很多次，才把味道调得正好。⟧
+Unit 4,anything,/ˈeniθɪŋ/,pron. 某事物；任何事物,"⟦If anyone set me free, I would kill them instead of giving them anything.⟧⟦你们有豆腐做的菜吗？⟧⟦However, a month passed quickly, and Ella hadn't done anything at all.⟧⟦然而，一个月很快过去了，埃拉什么也没做。⟧"
+Unit 4,dish,/dɪʃ/,n. 一道菜；盘子,⟦Would you like a hot tofu dish or a cold one?⟧⟦你想要热的豆腐菜还是凉的？⟧⟦This special dish dates back to ancient China around the Tang Dynasty.⟧⟦这道特色菜可以追溯到唐朝时期的中国古代。⟧
+Unit 4,choice,/tʃɔɪs/,n. 选择,"⟦I can make good food choices and develop healthy eating habits.⟧⟦我能做出好的食物选择，养成健康的饮食习惯。⟧⟦Among all kinds of drinks, tea is one of the top two choices.⟧⟦在所有饮料中，茶是最受欢迎的两种之一。⟧"
+Unit 4,meal,/miːl/,n. 一餐所吃的食物；一餐,"⟦I eat three meals a day, and I have them on time.⟧⟦我一天吃三顿饭，而且按时吃。⟧⟦Once, when he tried to order his meal, he kept repeating sounds.⟧⟦有一次，他想点餐时，一直重复同样的音。⟧"
+Unit 4,pork,/pɔːk/,n. 猪肉,⟦I like pork dumplings very much.⟧⟦我非常喜欢猪肉饺子。⟧⟦It is often filled with fresh pork and dried vegetables.⟧⟦它里面常常包着新鲜猪肉和干菜。⟧
+Unit 4,strawberry,/ˈstrɔːbəri/,n. 草莓,"⟦First, we picked some strawberries.⟧⟦首先，我们摘了一些草莓。⟧⟦The four of us were eating strawberries in their yard.⟧⟦我们四个在他们的院子里吃草莓。⟧"
+Unit 4,menu,/ˈmenjuː/,n. 菜单,"⟦Here is a menu for you.⟧⟦给您菜单。⟧⟦Can I see the menu, please?⟧⟦请给我看看菜单好吗？⟧"
+Unit 4,customer,/ˈkʌstəmə(r)/,n. 顾客,"⟦The waiter smiled at the customer.⟧⟦服务员对顾客微笑。⟧⟦Every day after school, she sat in her yard, waiting for customers.⟧⟦每天放学后，她坐在院子里等顾客。⟧"
+Unit 4,serve,/sɜːv/,v. 提供；服务,"⟦The restaurant serves noodles and dumplings.⟧⟦这家餐馆供应面条和饺子。⟧⟦Well, in different places, the ways of serving tea are different.⟧⟦嗯，在不同的地方，上茶的方式也不同。⟧"
+Unit 4,waitress,/ˈweɪtrəs/,n. 女服务员,⟦The waitress brought us two cups of tea.⟧⟦女服务员给我们端来两杯茶。⟧⟦She works as a waitress in a small restaurant.⟧⟦她在一家小餐馆当女服务员。⟧
+Unit 4,sir,/sɜː(r)/,n. 先生,"⟦Can I help you, sir?⟧⟦先生，我能帮您吗？⟧⟦Here is your bill, sir.⟧⟦先生，这是您的账单。⟧"
+Unit 4,bill,/bɪl/,n. 账单；钞票,"⟦Would you like the (bill) now?⟧⟦您现在要结账吗？⟧⟦Can I have the bill, please?⟧⟦请给我账单好吗？⟧"
+Unit 4,go with,,搭配；相配,⟦Would you like some rice to go with your fish?⟧⟦你想要点米饭配鱼吗？⟧⟦This T-shirt goes well with your jeans.⟧⟦这件T恤衫和你的牛仔裤很配。⟧
+Unit 4,instead,/ɪnˈsted/,adv. 反而；代替,"⟦Can't you see we need a new house instead?⟧⟦你想改去运动公园打排球吗？⟧⟦Instead, we can use their laughter to push us to improve ourselves.⟧⟦相反，我们可以把他们的笑声当作推动自己进步的动力。⟧"
+Unit 4,pear,/peə(r)/,n. 梨,"⟦Instead, I have a pear, a banana, or some (strawberry)!⟧⟦相反，我吃一个梨、一根香蕉或一些草莓！⟧⟦I'd like a pear, please.⟧⟦我想要一个梨。⟧"
+Unit 4,too much,,太多,⟦Getting no fresh air or sunlight and spending too much time inside can make us feel down.⟧⟦我喜欢果汁，但妈妈说喝太多不好。⟧⟦It usually takes teachers too much time to answer the questions.⟧⟦老师们通常要花太多时间来回答这些问题。⟧
+Unit 4,sugar,/ˈʃʊɡə(r)/,n. 糖,⟦But soft drinks usually have a lot of sugar.⟧⟦但是软饮料通常含有很多糖。⟧⟦People there like to drink tea with sugar or milk in it.⟧⟦那里的人喜欢喝加糖或加奶的茶。⟧
+Unit 4,newsletter,/ˈnjuːzletə(r)/,n. 内部通讯；简讯,⟦Read the article from a clinic's newsletter.⟧⟦读一读诊所简讯上的这篇文章。⟧⟦Our school sends a newsletter to parents every month.⟧⟦我们学校每月给家长发一份简讯。⟧
+Unit 4,improve,/ɪmˈpruːv/,v. 改进；改善,"⟦What can you do to improve your eating habits?⟧⟦你能做些什么来改善你的饮食习惯？⟧⟦So, you see, AI is a technology we still need to improve.⟧⟦所以，你瞧，人工智能是一项我们仍需改进的技术。⟧"
+Unit 4,habit,/ˈhæbɪt/,n. 习惯,"⟦Brainstorm other beliefs about healthy food and eating habits.⟧⟦我能做出好的食物选择，养成健康的饮食习惯。⟧⟦What's more, reading helps me develop a good habit of learning English.⟧⟦而且，阅读帮助我养成了学习英语的好习惯。⟧"
+Unit 4,fast food,,快餐,"⟦For example, some people have fast food every week.⟧⟦例如，有些人每周都吃快餐。⟧⟦I made a new year's resolution to eat less fast food.⟧⟦我新年的决心是少吃快餐。⟧"
+Unit 4,salt,/sɔːlt; sɒlt/,n. 盐,"⟦But it often has lots of salt, fat, and sugar.⟧⟦但它常常含有很多盐、脂肪和糖。⟧⟦Beat the eggs with salt.⟧⟦把鸡蛋加盐打散。⟧"
+Unit 4,fat,/fæt/,n. 脂肪；adj. 肥胖的,⟦Some fat can even encourage our body to lose weight.⟧⟦有些脂肪甚至能促进我们的身体减肥。⟧⟦It's able to stay alive during this long sleep because of its fat.⟧⟦它能在长时间的睡眠中活下来，是因为它的脂肪。⟧
+Unit 4,weight,/weɪt/,n. 体重；重量,"⟦Not all fat makes us gain weight.⟧⟦并不是所有脂肪都会让我们长胖。⟧⟦Remember, less weight means more energy for walking and traveling around.⟧⟦记住，负重越少，走路和到处旅行的精力就越多。⟧"
+Unit 4,hamburger,/ˈhæmbɜːɡə(r)/,n. 汉堡包,⟦Eating fast food like pizza and hamburgers too often may cause heart problems later.⟧⟦太常吃比萨和汉堡这样的快餐，以后可能会导致心脏问题。⟧⟦He had a hamburger and a glass of milk for lunch.⟧⟦他午饭吃了一个汉堡、喝了一杯牛奶。⟧
+Unit 4,cause,/kɔːz/,v. 造成；导致,"⟦This can cause tooth problems.⟧⟦这会导致牙齿问题。⟧⟦In ancient China, floods broke out year after year, causing great problems.⟧⟦在中国古代，洪水年年发生，造成了巨大的问题。⟧"
+Unit 4,heart,/hɑːt/,n. 心脏；中心,"⟦During exercise, our heart beats faster and we breathe harder.⟧⟦运动时，我们的心跳加快，呼吸加重。⟧⟦He watched the world with a clear mind and a kind heart.⟧⟦他用清醒的头脑和善良的心看待世界。⟧"
+Unit 4,balanced,/ˈbælənst/,adj. 均衡的；平衡的,"⟦Eating balanced meals is very important when we are young.⟧⟦我们年轻时吃均衡的饭菜非常重要。⟧⟦First, keep a balanced diet and avoid junk food.⟧⟦首先，保持均衡饮食，避免吃垃圾食品。⟧"
+Unit 4,sleepy,/ˈsliːpi/,adj. 困倦的；想睡的,"⟦If we don't eat breakfast, it is easy to feel sleepy.⟧⟦如果我们不吃早饭，很容易犯困。⟧⟦Now you can understand why you're sleepy on rainy days.⟧⟦现在你能明白为什么下雨天你会犯困了。⟧"
+Unit 4,after all,,毕竟；终归,"⟦After all, an apple a day keeps the doctor away.⟧⟦毕竟，一天一苹果，医生远离我。⟧⟦After all, she was only three and learning about the world in her own way.⟧⟦毕竟，她才三岁，正在用自己的方式认识世界。⟧"
+Unit 4,away,/əˈweɪ/,adv. 离开；在别处,"⟦After all, an apple a day keeps the doctor away.⟧⟦毕竟，一天一苹果，医生远离我。⟧⟦Before Tiegan could say anything, the man walked away with his dogs.⟧⟦蒂根还没来得及说什么，那个人就带着他的狗走开了。⟧"
+Unit 4,poor,/pɔː(r); pʊə(r)/,adj. 不好的；贫穷的；可怜的,"⟦It made the poor duckling very sad, so he decided to search for a new home.⟧⟦这让可怜的小鸭非常难过，所以他决定去寻找一个新家。⟧⟦A little boy worked hard all day for his poor farming family.⟧⟦一个小男孩为他贫穷的农民家庭整天辛苦劳作。⟧"
+Unit 4,result,/rɪˈzʌlt/,n. 后果；结果,"⟦As a result, he was late for school.⟧⟦结果，他上学迟到了。⟧⟦You don't need to run a long way to get the result.⟧⟦你不需要跑很远就能得到效果。⟧"
+Unit 4,article,/ˈɑːtɪkl/,n. 文章；冠词,⟦Read the article from a clinic's newsletter.⟧⟦读一读诊所简讯上的这篇文章。⟧⟦Winners will get their articles printed in the school magazine English World.⟧⟦获奖者的文章将刊登在校刊《英语世界》上。⟧
+Unit 4,common,/ˈkɒmən/,adj. 共同的；普遍的,"⟦Do you think the poor eating habits in the article are common among young people?⟧⟦你认为文章中提到的不良饮食习惯在年轻人中普遍吗？⟧⟦As we all know, it is common to sleep on a bed.⟧⟦众所周知，睡在床上是很普遍的。⟧"
+Unit 4,among,/əˈmʌŋ/,prep. 在……中； ……之一,⟦Do you think the poor eating habits in the article are common among young people?⟧⟦你认为文章中提到的不良饮食习惯在年轻人中普遍吗？⟧⟦So we did a survey among the students in our school.⟧⟦所以我们在全校学生中做了一个调查。⟧
+Unit 4,soft,/sɒft/,adj. 柔和的；柔软的,"⟦I love soft drinks because they taste so good!⟧⟦我喜欢软饮料，因为它们太好喝了！⟧⟦She lay down on her warm, soft bed, ready to sleep.⟧⟦她躺在温暖柔软的床上，准备睡觉。⟧"
+Unit 4,soft drink,,软饮料（不含酒精）,"⟦First, I drink too many soft drinks.⟧⟦首先，我喝太多软饮料。⟧⟦Water is better for you than soft drinks.⟧⟦水比软饮料对你更好。⟧"
+Unit 4,enough,/ɪˈnʌf/,adj. 足够的；充足的；adv. 足够地；充分地；pron. 足够；充分,"⟦Second, I don't drink enough water.⟧⟦其次，我喝水不够。⟧⟦Do you ever feel like there's not enough time in the day?⟧⟦你是否曾觉得一天的时间不够用？⟧"
+Unit 4,thirsty,/ˈθɜːsti/,adj. 渴的,"⟦I drink water when I am thirsty, but it's better to drink before I get thirsty.⟧⟦我渴的时候喝水，但最好在口渴之前就喝。⟧⟦You are thirsty after playing basketball or riding home from school.⟧⟦打完篮球或骑车放学回家后，你会口渴。⟧"
+Unit 4,Gongbao chicken,,宫保鸡丁,"⟦I'd like Gongbao chicken and rice, please.⟧⟦我想要宫保鸡丁和米饭。⟧⟦Gongbao chicken is a famous Sichuan dish.⟧⟦宫保鸡丁是一道有名的川菜。⟧"
+Unit 4,America,/əˈmerɪkə/,美国；美洲,"⟦We often have it in America, but it may taste different here.⟧⟦我们在美国常吃这个，但在这里味道可能不一样。⟧⟦Many people in America like eating hamburgers.⟧⟦美国的许多人喜欢吃汉堡。⟧"
+Unit 4,Dongpo pork,,东坡肉,"⟦Dongpo pork is a famous dish from Hangzhou.⟧⟦东坡肉是杭州的一道名菜。⟧⟦If you visit Zhejiang, you must taste Dongpo Pork.⟧⟦如果你去浙江，一定要尝尝东坡肉。⟧"
+Unit 5,right now,,现在；立刻,"⟦""Our family are taking part in a boat tour right now.⟧⟦现在我和家人正在加拿大拜访朋友。⟧⟦I must take action right now,"" Li Ming told himself.⟧⟦“我必须马上行动。”李明对自己说。⟧"
+Unit 5,ride,/raɪd/,v. 骑；n. 旅程,"⟦Some people are jogging, walking, and riding bikes in Central Park.⟧⟦有些人正在中央公园里慢跑、散步、骑自行车。⟧⟦On other days, I'd like to ride a bike along a quiet lake.⟧⟦在其他日子，我想沿着安静的湖边骑自行车。⟧"
+Unit 5,moment,/ˈməʊmənt/,n. 某个时刻；片刻；瞬间,"⟦Many people (visit) this special place at the moment.⟧⟦简的妈妈此刻身体不太舒服。⟧⟦At that moment, I realized that in life, we all face difficulties.⟧⟦就在那一刻，我意识到生活中我们都会遇到困难。⟧"
+Unit 5,at the moment,,现在；此刻,"⟦Sorry, he / she is out at the moment.⟧⟦对不起，他/她现在出去了。⟧⟦The way to do that is not to do the task at the moment.⟧⟦做到这一点的办法就是不要马上去做这项任务。⟧"
+Unit 5,work on,,做；从事,"⟦I'm working on my English homework.⟧⟦我正在做英语作业。⟧⟦As they worked on the project, Frank started to feel happy.⟧⟦在做这个项目的过程中，弗兰克开始感到开心。⟧"
+Unit 5,dragon,/ˈdræɡən/,n. 龙,"⟦Are you making them for the Dragon Boat Festival?⟧⟦你在为端午节包粽子吗？⟧⟦Wang Jingqi, Dalian I think the dragon is the symbol of China.⟧⟦大连的王静琪：我认为龙是中国的象征。⟧"
+Unit 5,festival,/ˈfestɪvl/,n. 节日,"⟦Jane's parents are preparing for the Dragon Boat Festival now.⟧⟦简的父母现在正在为端午节做准备。⟧⟦Outside of China, people in some other countries also enjoy Spring Festival.⟧⟦在中国以外，其他一些国家的人们也过春节。⟧"
+Unit 5,hold,/həʊld/,v. 拿着；抓住,"⟦Please hold my bag for a moment.⟧⟦请帮我拿一下包。⟧⟦Warmer air holds more water, leading to heavier rain and stronger storms.⟧⟦更暖的空气含有更多水分，导致更大的雨和更强的风暴。⟧"
+Unit 5,hold on,,别挂断电话；等一等,"⟦Hold on, please. I'll get my mum.⟧⟦请稍等，我去叫我妈妈。⟧⟦But to her surprise, one leaf was still there, holding on bravely in the wind and rain.⟧⟦但让她惊讶的是，有一片叶子还在，在风雨中勇敢地坚持着。⟧"
+Unit 5,voice,/vɔɪs/,n. 嗓音；声音,⟦It's great to hear your voice!⟧⟦听到你的声音真好！⟧⟦Scientists find that people usually don't like their recorded voices at first.⟧⟦科学家发现，人们起初通常不喜欢自己录下的声音。⟧
+Unit 5,race,/reɪs/,n. 比赛；竞赛,⟦Hao Yi and I are making zongzi and watching dragon boat races on TV.⟧⟦郝毅和我正在包粽子，看电视上的龙舟赛。⟧⟦This was the first time a Chinese motorcycle won such an important world race.⟧⟦这是中国摩托车第一次赢得这样重要的世界比赛。⟧
+Unit 5,darling,/ˈdɑːlɪŋ/,n. 亲爱的；宝贝,"⟦Good night, darling.⟧⟦晚安，宝贝。⟧⟦Darling, dinner is ready.⟧⟦亲爱的，晚饭做好了。⟧"
+Unit 5,somebody,/ˈsʌmbədi/,pron. 某人；有人,"⟦Somebody is knocking at the door.⟧⟦有人在敲门。⟧⟦""I'm really glad I can do something nice for somebody."" Mr.⟧⟦“我真高兴能为别人做点好事。”⟧"
+Unit 5,could,/kʊd; kəd/,modal v. 能；可以,"⟦Could you ask him to call me back, please?⟧⟦请你让他给我回个电话好吗？⟧⟦My grandma lives alone and a robot could help her with housework.⟧⟦我奶奶一个人住，机器人可以帮她做家务。⟧"
+Unit 5,message,/ˈmesɪdʒ/,n. 消息；信息,"⟦Can I take a message?⟧⟦我可以帮你捎个口信吗？⟧⟦Help your kids send letters, e-mails or text messages to their friends.⟧⟦帮孩子给朋友寄信、发电子邮件或短信。⟧"
+Unit 5,take a message,,捎个口信,⟦Can I take a message?⟧⟦我可以帮你捎个口信吗？⟧⟦He is not at home. Can I take a message?⟧⟦他不在家。我可以帮你捎个口信吗？⟧
+Unit 5,leave a message,,留个口信,⟦Would you like to leave a message?⟧⟦你要留个口信吗？⟧⟦She isn't here. Would you like to leave a message?⟧⟦她不在这儿。你要留个口信吗？⟧
+Unit 5,call back,,回电话,"⟦Could you ask him to call me back, please?⟧⟦请你让他给我回个电话好吗？⟧⟦You finally called me back.⟧⟦你终于给我回电话了。⟧"
+Unit 5,kick,/kɪk/,v. 踢；踹,⟦He kicked the ball into the goal.⟧⟦他把球踢进了球门。⟧⟦Don't kick the door!⟧⟦不要踢门！⟧
+Unit 5,wow,/waʊ/,interj. 哇；呀,"⟦Wow, you're full of energy!⟧⟦哇，你精力真充沛！⟧⟦Carrie said, ""Wow, those smell good, Grandma!⟧⟦卡丽说：“哇，奶奶，这些闻起来真香！”⟧"
+Unit 5,online,/ˌɒnˈlaɪn/,adj. 在线的,⟦I often have online classes at home.⟧⟦我经常在家上网课。⟧⟦Remember that people online are not always who they say they are.⟧⟦记住，网上的人并不总是他们自称的那样。⟧
+Unit 5,shuttlecock,/ˈʃʌtlkɒk/,n. 羽毛球,"⟦He hit the shuttlecock over the net.⟧⟦他把羽毛球打过了网。⟧⟦Every weekend, her father would take her there, patiently teaching her how to hold the racket and hit the shuttlecock.⟧⟦每个周末，她父亲都会带她去那里，耐心地教她怎样握拍、击球。⟧"
+Unit 5,sight,/saɪt/,n. 名胜；风景；视力,⟦The Great Wall is a famous sight in China.⟧⟦长城是中国一处著名的景点。⟧⟦It was a beautiful sight when the kite flew high in the sky.⟧⟦风筝在高空飞翔时，景色很美。⟧
+Unit 5,exam,/ɪɡˈzæm/,n. 考试,"⟦We have a maths exam tomorrow.⟧⟦我们明天有数学考试。⟧⟦""They teach me to stay relaxed during exams,"" says Yuki from Osaka.⟧⟦“它们教我在考试时保持放松。”来自大阪的由纪说。⟧"
+Unit 5,hope,/həʊp/,v. & n. 希望,⟦I hope you have a good time.⟧⟦希望你玩得开心。⟧⟦He told them that people with a stammer had many hopes and ideas.⟧⟦他告诉他们，口吃的人有许多希望和想法。⟧
+Unit 5,forward,/ˈfɔːwəd/,adv. 向前,"⟦Take two steps forward, please.⟧⟦请向前走两步。⟧⟦The embarrassment disappeared, and I felt I was moving forward.⟧⟦尴尬消失了，我觉得自己在向前进步。⟧"
+Unit 5,look forward to,,盼望,⟦I look forward to seeing you soon!⟧⟦我盼望很快见到你！⟧⟦I am looking forward to your early reply.⟧⟦我盼望您早日回复。⟧
+Unit 5,skate,/skeɪt/,v. 滑冰,"⟦We skate on the ice in winter.⟧⟦冬天我们在冰上滑冰。⟧⟦Summer is for riding horses and trips, while winter is for skating and hot baths.⟧⟦夏天适合骑马和旅行，冬天适合滑冰和泡热水澡。⟧"
+Unit 5,happen,/ˈhæpən/,v. 发生,"⟦An amazing thing happened when I went fishing today!⟧⟦今天我去钓鱼时发生了一件神奇的事！⟧⟦Whatever happens, if we think positively, it can be useful and helpful.⟧⟦无论发生什么，如果我们积极思考，它就可能是有用的。⟧"
+Unit 5,zone,/zəʊn/,n. 地区；地带；区域,⟦What is happening in different time zones around the world right now?⟧⟦此刻世界各地不同的时区正在发生什么？⟧⟦Beijing and Nairobi are in different time zones.⟧⟦北京和内罗毕在不同的时区。⟧
+Unit 5,time zone,,时区,⟦What is happening in different time zones around the world right now?⟧⟦此刻世界各地不同的时区正在发生什么？⟧⟦Beijing and Nairobi are in different time zones.⟧⟦北京和内罗毕在不同的时区。⟧
+Unit 5,around the world,,世界各地,⟦I can understand how people around the world can be doing different activities at the same time.⟧⟦我能理解世界各地的人们可以在同一时间做不同的活动。⟧⟦Now people around the world are using solar power in smart ways.⟧⟦现在世界各地的人们正在巧妙地利用太阳能。⟧
+Unit 5,rush,/rʌʃ/,v. & n. 冲；奔,"⟦Many people are rushing to the subway.⟧⟦许多人正赶往地铁。⟧⟦One afternoon, a young woman rushed in with a digital watch.⟧⟦一天下午，一位年轻女子拿着一块电子表冲了进来。⟧"
+Unit 5,in a hurry,,匆忙,⟦But others are not in a hurry!⟧⟦但是其他人并不着急！⟧⟦She was angry and continued in a hurry.⟧⟦她很生气，匆匆地继续往前走。⟧
+Unit 5,shine,/ʃaɪn/,v. 发光；照耀；n. 光亮,"⟦Look, the sun is shining!⟧⟦看，太阳出来了！⟧⟦In this way, we can find our own ways to shine.⟧⟦这样，我们就能找到自己发光的方式。⟧"
+Unit 5,brightly,/ˈbraɪtli/,adv. 明亮地,"⟦Lights are shining brightly across the city, and colourful boats are moving slowly down the river.⟧⟦灯光照亮了整座城市，彩色的船在河上缓缓驶过。⟧⟦The sun was shining, and we were both smiling brightly.⟧⟦阳光灿烂，我们俩都笑得很开心。⟧"
+Unit 5,colourful,/ˈkʌləfl/,adj. 色彩鲜艳的,⟦Here they can see lots of special ice works of art like large and colourful buildings.⟧⟦在这里，他们能看到许多特别的冰雕艺术品，比如巨大而色彩缤纷的建筑。⟧⟦She had a colourful life.⟧⟦她有着丰富多彩的一生。⟧
+Unit 5,slowly,/ˈsləʊli/,adv. 缓慢地,"⟦The ground is very wet, so we have to climb slowly.⟧⟦地面很湿，所以我们只能慢慢地爬。⟧⟦If you feel worried, close your eyes for a moment and breathe slowly.⟧⟦如果你感到担心，就闭上眼睛一会儿，慢慢地呼吸。⟧"
+Unit 5,such,/sʌtʃ/,adj. 这样的；那样的；pron. 这样（那样）的人或事物,"⟦I never thought that we had such special ""chocolate"" in our lives.⟧⟦我从没想到我们生活中有这么特别的“巧克力”。⟧⟦There are also famous stories, such as ""Old Horses Know the Way"".⟧⟦还有一些有名的故事，比如“老马识途”。⟧"
+Unit 5,such as,,例如,"⟦People are eating delicious food, such as Chongqing hot pot and noodles.⟧⟦人们在吃美食，比如重庆火锅和面条。⟧⟦It makes us have fun activities such as movies, video games, and TV.⟧⟦它让我们有了有趣的活动，比如看电影、玩电子游戏和看电视。⟧"
+Unit 5,painting,/ˈpeɪntɪŋ/,n. 绘画作品；绘画；油画,⟦There were paintings of horses all over!⟧⟦到处都是马的画！⟧⟦He studied many styles and created his own way of painting.⟧⟦他研究了很多风格，创造了自己的绘画方式。⟧
+Unit 5,market,/ˈmɑːkɪt/,n. 市场,"⟦Some people are shopping for gifts, such as paintings and bags, in the markets.⟧⟦有些人正在市场上买礼物，比如画和包。⟧⟦At our market, you can sell or exchange your second-hand things.⟧⟦在我们的集市上，你可以卖或交换你的二手物品。⟧"
+Unit 5,side,/saɪd/,n. 边；侧,"⟦In this city, people live side by side with many wonderful animals!⟧⟦在这座城市，人们和许多奇妙的动物和谐共处！⟧⟦She finally fell asleep on her bed with Toto by her side.⟧⟦她终于在床上睡着了，托托在她身边。⟧"
+Unit 5,side by side,,并排；并肩地,"⟦In this city, people live side by side with many wonderful animals!⟧⟦在这座城市，人们和许多奇妙的动物和谐共处！⟧⟦They walked side by side in the river.⟧⟦他们在河里并肩走着。⟧"
+Unit 5,rush hour,,（上下班时的）交通高峰期,"⟦It's rush hour, and the city is busy!⟧⟦现在是交通高峰期，城市很繁忙！⟧⟦There are many cars on the road at rush hour.⟧⟦交通高峰期路上有很多车。⟧"
+Unit 5,subway,/ˈsʌbweɪ/,n. 地铁,⟦Many people are rushing to the subway.⟧⟦许多人正赶往地铁。⟧⟦How far is it to the nearest subway station?⟧⟦到最近的地铁站有多远？⟧
+Unit 5,bright,/braɪt/,adj. 鲜艳的；明亮的；聪明的,⟦Bright yellow taxis are picking up and dropping off passengers.⟧⟦亮黄色的出租车正在接送乘客。⟧⟦His face turned bright red and he knew he'd made a mistake.⟧⟦他的脸涨得通红，他知道自己犯了错。⟧
+Unit 5,drop,/drɒp/,v. 运送；落下；n. 滴；下降,"⟦Be careful! Don't drop the eggs.⟧⟦小心！别把鸡蛋掉了。⟧⟦This time, a tube dropped on the floor because of her carelessness.⟧⟦这一次，因为她的粗心，一根试管掉在了地上。⟧"
+Unit 5,drop off,,（开车）把某人送到某处,⟦Bright yellow taxis are picking up and dropping off passengers.⟧⟦亮黄色的出租车正在接送乘客。⟧⟦My dad drops me off at school every morning.⟧⟦我爸爸每天早上开车送我到学校。⟧
+Unit 5,passenger,/ˈpæsɪndʒə(r)/,n. 乘客,⟦Bright yellow taxis are picking up and dropping off passengers.⟧⟦亮黄色的出租车正在接送乘客。⟧⟦The other passengers looked at one another.⟧⟦其他乘客面面相觑。⟧
+Unit 5,central,/ˈsentrəl/,adj. 中心的；中央的,"⟦Some people are jogging, walking, and riding bikes in Central Park.⟧⟦有些人正在中央公园里慢跑、散步、骑自行车。⟧⟦Henan Province in central China has a long history and rich culture.⟧⟦位于中国中部的河南省历史悠久、文化丰富。⟧"
+Unit 5,explain,/ɪkˈspleɪn/,v. 解释；说明,⟦I can explain the importance of doing sport and exercise.⟧⟦我能解释我喜欢或不喜欢动物的哪些方面。⟧⟦Can you explain this word to me?⟧⟦你能给我解释一下这个词吗？⟧
+Unit 5,take part in,,参加,"⟦Follow instructions when you take part in activities.⟧⟦参加活动时要听从指示。⟧⟦As she grew older, she began to take part in local competitions.⟧⟦随着年龄增长，她开始参加当地的比赛。⟧"
+Unit 5,tour,/tʊə(r)/,n. & v. 旅行；旅游,⟦We're all on a tour of the Niagara Falls.⟧⟦我们都在游览尼亚加拉瀑布。⟧⟦The tour teacher also told us something about the history of it.⟧⟦导游老师还给我们讲了一些它的历史。⟧
+Unit 5,sunshine,/ˈsʌnʃaɪn/,n. 阳光,"⟦The children are playing in the sunshine.⟧⟦孩子们在阳光下玩耍。⟧⟦Feel the sunshine, go for a walk, stretch a little, or listen to music you like.⟧⟦感受阳光，散散步，伸伸腰，或听听你喜欢的音乐。⟧"
+Unit 5,drive,/draɪv/,v. 开车；驾驶,"⟦""I'm driving to work today, but it's taking a long time because it's rush hour.⟧⟦“我今天开车上班，但花了很长时间，因为是高峰期。⟧⟦What made the writer start to smile during the drive home?⟧⟦是什么让作者在开车回家的路上开始微笑？⟧"
+Unit 5,Dragon Boat Festival,,端午节,⟦Jane's parents are preparing for the Dragon Boat Festival now.⟧⟦简的父母现在正在为端午节做准备。⟧⟦The zongzi is an important food for the Dragon Boat Festival.⟧⟦粽子是端午节的一种重要食物。⟧
+Unit 5,Nairobi,/naɪˈrəʊbi/,内罗毕（肯尼亚首都）,⟦Nairobi is the capital of Kenya.⟧⟦内罗毕是肯尼亚的首都。⟧⟦It's sunny and warm in Nairobi today.⟧⟦内罗毕今天晴朗温暖。⟧
+Unit 5,New York,/ˌnjuːˈjɔːk/,纽约,⟦It's eight in the morning in New York.⟧⟦纽约现在是早上八点。⟧⟦We met in New York and communicate in English.⟧⟦我们在纽约相识，用英语交流。⟧
+Unit 5,Kenya,/ˈkenjə/,肯尼亚,⟦Many wild animals live in Kenya.⟧⟦肯尼亚生活着许多野生动物。⟧⟦Kenya could become green and beautiful again.⟧⟦肯尼亚可能会再次变得绿意盎然、美丽动人。⟧
+Unit 5,USA,/ˌjuːesˈeɪ/,美国,"⟦New York is a big city in the USA.⟧⟦纽约是美国的一座大城市。⟧⟦This is the traditional adult age in Australia, the USA and the UK.⟧⟦这是澳大利亚、美国和英国传统的成年年龄。⟧"
+Unit 5,Central Park,,中央公园,"⟦Some people are jogging, walking, and riding bikes in Central Park.⟧⟦有些人正在中央公园里慢跑、散步、骑自行车。⟧⟦Central Park is a big park in New York.⟧⟦中央公园是纽约的一个大公园。⟧"
+Unit 6,rain or shine,,不论是雨或是晴；不管发生什么事,"⟦I'm always happy, rain or shine!⟧⟦无论晴雨，我总是很开心！⟧⟦We play football every Saturday, rain or shine.⟧⟦无论晴雨，我们每个星期六都踢足球。⟧"
+Unit 6,affect,/əˈfekt/,v. 影响,"⟦Well, it affects where we go, what we do, and what we wear.⟧⟦嗯，它影响我们去哪里、做什么、穿什么。⟧⟦Have you ever noticed how colors can affect your feelings?⟧⟦你有没有注意到颜色能怎样影响你的心情？⟧"
+Unit 6,dry,/draɪ/,adj. 干的；干旱的,"⟦It's dry and sunny today.⟧⟦今天干燥晴朗。⟧⟦Last year, it suffered from a long period of dry weather.⟧⟦去年，那里遭遇了长时间的干旱天气。⟧"
+Unit 6,lightning,/ˈlaɪtnɪŋ/,n. 闪电,"⟦We heard thunder and saw lightning flash across the sky.⟧⟦我们听到雷声，看到闪电划过天空。⟧⟦Lightning goes through storm clouds, making a very bright light.⟧⟦闪电穿过雷雨云，发出非常明亮的光。⟧"
+Unit 6,stormy,/ˈstɔːmi/,adj. 有暴风雨（或暴风雪）的,"⟦In the north, it's stormy.⟧⟦北方有暴风雨。⟧⟦That stormy night, when the last real leaf fell, he went outside and painted a new leaf on the wall.⟧⟦那个暴风雨之夜，当最后一片真叶子落下时，他走到外面，在墙上画了一片新叶子。⟧"
+Unit 6,north,/nɔːθ/,n. 北部；北；北方,"⟦In the north, it's stormy.⟧⟦北方有暴风雨。⟧⟦The Old Town of York York is a city in the north of England.⟧⟦约克古城：约克是英格兰北部的一座城市。⟧"
+Unit 6,west,/west/,n. 西部；西；西方,"⟦The sun goes down in the west.⟧⟦太阳在西边落下。⟧⟦Weather usually moves from west to east, so the rain is coming your way.⟧⟦天气通常从西向东移动，所以雨正朝你们那边来。⟧"
+Unit 6,south,/saʊθ/,n. 南部；南；南方,"⟦In the south and east, the sun is shining and it's very hot.⟧⟦南方和东方阳光明媚，非常炎热。⟧⟦Most of China's bamboo forests grow in the south of the Yangtze River.⟧⟦中国的竹林大多生长在长江以南。⟧"
+Unit 6,east,/iːst/,n. 东部；东；东方,"⟦In the south and east, the sun is shining and it's very hot.⟧⟦南方和东方阳光明媚，非常炎热。⟧⟦Weather usually moves from west to east, so the rain is coming your way.⟧⟦天气通常从西向东移动，所以雨正朝你们那边来。⟧"
+Unit 6,stay in,,待在家里；没有外出,"⟦Many people are staying in today.⟧⟦今天很多人待在家里。⟧⟦It's raining, so let's stay in and read books.⟧⟦下雨了，我们待在家里看书吧。⟧"
+Unit 6,lucky,/ˈlʌki/,adj. 运气好的；带来好运的,"⟦You won the game. You're so lucky!⟧⟦你赢了比赛，你真幸运！⟧⟦Red is a symbol of being lucky, peaceful and wealthy.⟧⟦红色象征着幸运、平安和富足。⟧"
+Unit 6,lucky you,,你真幸运,⟦—I'm going to Sanya for my holiday. —Lucky you!⟧⟦——我要去三亚度假。——你真幸运！⟧⟦—It's sunny and warm here. —Lucky you!⟧⟦——这里阳光明媚，很暖和。——你真幸运！⟧
+Unit 6,sunbathe,/ˈsʌnbeɪð/,v. 沐日光浴；晒太阳,"⟦I'm sunbathing at the moment!⟧⟦我这会儿正在晒太阳！⟧⟦Some people are swimming and playing in the water, and others are sunbathing or playing games on the beach.⟧⟦有些人在水里游泳玩耍，有些人在沙滩上晒太阳或玩游戏。⟧"
+Unit 6,some day,,将来；有朝一日,"⟦Hey, come and visit us some day!⟧⟦嘿，哪天来看看我们吧！⟧⟦Some day we may understand these mysteries.⟧⟦有朝一日我们也许能弄明白这些奥秘。⟧"
+Unit 6,temperature,/ˈtemprətʃə(r)/,n. 温度,⟦The temperature is 35°C today.⟧⟦今天气温35摄氏度。⟧⟦Having cold water or a cold drink makes your body's temperature lower.⟧⟦喝冷水或冷饮能让你的体温降低。⟧
+Unit 6,snowman,/ˈsnəʊmæn/,n. 雪人,"⟦Well, we usually stay in when it snows, but now we're building a snowman outside.⟧⟦嗯，下雪时我们通常待在家里，但现在我们在外面堆雪人。⟧⟦The children made a big snowman in the park.⟧⟦孩子们在公园里堆了一个大雪人。⟧"
+Unit 6,heavily,/ˈhevɪli/,adv. 大量地；沉重地,"⟦It's raining / … heavily.⟧⟦雨下得很大。⟧⟦When the two met, it rained heavily.⟧⟦他们俩见面时，雨下得很大。⟧"
+Unit 6,snowy,/ˈsnəʊi/,adj. 下雪的；雪白的,"⟦Well, it's cold and snowy.⟧⟦嗯，天气寒冷，还下着雪。⟧⟦""How can you travel so far on such a snowy day?"" she asked.⟧⟦“这么大雪的天，你怎么能走这么远？”她问。⟧"
+Unit 6,beach volleyball,,沙滩排球,"⟦He's playing beach volleyball right now.⟧⟦他此刻正在打沙滩排球。⟧⟦I like playing beach volleyball, too.⟧⟦我也喜欢打沙滩排球。⟧"
+Unit 6,high,/haɪ/,adv. & adj. 高,⟦The tree is very high.⟧⟦这棵树非常高。⟧⟦He crossed high mountains and built ties with faraway lands like Dayuan.⟧⟦他翻越高山，与大宛等遥远的地方建立了联系。⟧
+Unit 6,freezing,/ˈfriːzɪŋ/,adj. 极冷的；冰冻的,"⟦It's freezing outside. Put on your coat.⟧⟦外面冷极了，穿上你的外套。⟧⟦That day was freezing, with strong cold wind blowing outside.⟧⟦那天冷极了，外面刮着凛冽的寒风。⟧"
+Unit 6,tourist,/ˈtʊərɪst/,n. 旅行者；观光客,⟦Did Teng Fei give the tourists the right directions last weekend?⟧⟦一些游客也正在乘船游览塞纳河！⟧⟦Glacier National Park is a popular tourist attraction that attracts many tourists.⟧⟦冰川国家公园是一个吸引众多游客的热门景点。⟧
+Unit 6,mount,/maʊnt/,n. （在现代英语里仅用于地名）山；山峰,⟦Mount Huangshan is beautiful in the sunlight.⟧⟦黄山在阳光下很美。⟧⟦They can still enjoy the beautiful views of Mount Tai and feel like they're climbing.⟧⟦他们仍然能欣赏泰山的美景，感觉像在登山一样。⟧
+Unit 6,cloud,/klaʊd/,n. 云；云彩,"⟦When he opened it, a great cloud came out and became a genie!⟧⟦他一打开，一大团云冒了出来，变成了一个精灵！⟧⟦Then, the clouds turn into tiny water drops and fall to the ground.⟧⟦接着，云变成小水滴落到地上。⟧"
+Unit 6,feel like,,感觉像,⟦It feels like a magical place.⟧⟦这里感觉像一个神奇的地方。⟧⟦You might even start to feel like the new place is your home.⟧⟦你甚至可能开始觉得这个新地方就是你的家。⟧
+Unit 6,magical,/ˈmædʒɪkl/,adj. 魔法的；神奇的,⟦It feels like a magical place.⟧⟦这里感觉像一个神奇的地方。⟧⟦Have you noticed its magical effect on your thinking?⟧⟦你注意到它对你思维的神奇作用了吗？⟧
+Unit 6,rock,/rɒk/,n. 岩石,"⟦The trees and rocks look like a part of a painting.⟧⟦树木和岩石看起来像一幅画的一部分。⟧⟦He reached into his bag and pulled out a small, shiny rock.⟧⟦他把手伸进包里，掏出一块闪亮的小石头。⟧"
+Unit 6,rest,/rest/,n. 休息；剩余部分,⟦We're at a rest area now.⟧⟦我们现在在休息区。⟧⟦They seem to look ahead far into the sea while they rest.⟧⟦它们休息时似乎在远眺大海。⟧
+Unit 6,area,/ˈeəriə/,n. 场地；地区,⟦Do not bring food or drink to the pool area.⟧⟦不要把食物或饮料带到泳池区。⟧⟦The fruits tend to grow a lot in just one specific area.⟧⟦这种水果往往在某一个特定地区大量生长。⟧
+Unit 6,rest area,,休息区,"⟦There are many other tourists at this rest area, but they don't seem tired at all.⟧⟦这个休息区还有很多其他游客，但他们看起来一点也不累。⟧⟦Let's have some water at the rest area.⟧⟦我们在休息区喝点水吧。⟧"
+Unit 6,make progress,,取得进展,"⟦It's tricky, but I think I'm making good progress.⟧⟦这很难，但我认为我进步很大。⟧⟦After we solve problems one after another, we can make more progress and become stronger.⟧⟦我们一个接一个地解决问题后，就能取得更大的进步，变得更强大。⟧"
+Unit 6,although,/ɔːlˈðəʊ/,conj. 虽然；尽管,"⟦Although the weather is bad, many people here are still in high spirits.⟧⟦虽然天气不好，这里的许多人依然兴致很高。⟧⟦Although ticket prices are not low,the tickets always sell out very quickly.⟧⟦虽然票价不低，但票总是很快就卖光了。⟧"
+Unit 6,still,/stɪl/,adv. 还；仍然,"⟦We're wearing raincoats but are still getting very wet!⟧⟦我们穿着雨衣，但还是被淋得很湿！⟧⟦I tried my best, but I still failed most of the questions.⟧⟦我尽了最大努力，但大部分题还是做错了。⟧"
+Unit 6,in high spirits,,情绪高涨；兴高采烈,"⟦My sister Helen is also in high spirits.⟧⟦我姐姐海伦也兴高采烈的。⟧⟦Although the weather is bad, many people here are still in high spirits.⟧⟦虽然天气不好，这里的许多人依然兴致很高。⟧"
+Unit 6,experience,/ɪkˈspɪəriəns/,n. 经历；经验；v. 经历,"⟦I can share what I learnt from past experiences.⟧⟦我能分享我从过去的经历中学到的东西。⟧⟦By the end of the project, Alia felt thankful for the experience.⟧⟦项目结束时，阿莉娅很感激这段经历。⟧"
+Unit 6,through,/θruː/,prep. 穿过；凭借,"⟦He bit through the net and set the lion free!⟧⟦他咬破了网，放走了狮子！⟧⟦Through those difficult times, Dorsa always carried her badminton bag with her.⟧⟦在那些困难的日子里，多尔萨总是随身带着她的羽毛球包。⟧"
+Unit 6,glad,/ɡlæd/,adj. 高兴的,"⟦I'm so glad we're here at Bright Peak.⟧⟦我真高兴我们来到了光明顶。⟧⟦""I'm really glad I can do something nice for somebody."" Mr.⟧⟦“我真高兴能为别人做点好事。”⟧"
+Unit 6,peak,/piːk/,n. 山顶；顶点,⟦I'm so glad we're here at Bright Peak.⟧⟦我真高兴我们来到了光明顶。⟧⟦We climbed to the peak of the mountain.⟧⟦我们爬到了山顶。⟧
+Unit 6,grey,/ɡreɪ/,adj. 灰色的,"⟦You're big and grey, but we're small and yellow.⟧⟦你又大又灰，但我们又小又黄。⟧⟦Boys—a white shirt, a grey suit, a blue and white tie, dark grey socks and black shoes.⟧⟦男生：白衬衫、灰西装、蓝白相间的领带、深灰色袜子和黑皮鞋。⟧"
+Unit 6,because of,,因为,"⟦Everything looks grey, and you can't see much because of the heavy fog.⟧⟦因为大雾，一切看起来都是灰色的，你看不清多少东西。⟧⟦Frank and Betty lost all their work because of a computer problem.⟧⟦因为电脑出了问题，弗兰克和贝蒂丢失了所有的作业。⟧"
+Unit 6,fog,/fɒɡ/,n. 雾,"⟦Everything looks grey, and you can't see much because of the heavy fog.⟧⟦因为大雾，一切看起来都是灰色的，你看不清多少东西。⟧⟦There is a heavy fog this morning.⟧⟦今天早上有大雾。⟧"
+Unit 6,ground,/ɡraʊnd/,n. 地面,"⟦The ground is very wet, so we have to climb slowly.⟧⟦地面很湿，所以我们只能慢慢地爬。⟧⟦So I just sat on the ground, tears in my eyes.⟧⟦所以我只是坐在地上，眼里含着泪水。⟧"
+Unit 6,wet,/wet/,adj. 湿的,⟦My shoes are all wet and dirty too.⟧⟦我的鞋也全湿了，还很脏。⟧⟦He was all wet and didn't seem to know where to go.⟧⟦他浑身湿透了，好像不知道该去哪里。⟧
+Unit 6,tiring,/ˈtaɪərɪŋ/,adj. 令人疲倦的；累人的,⟦It was tiring but great fun!⟧⟦很累，但非常有趣！⟧⟦Trying to be perfect all the time is tiring.⟧⟦总是力求完美是很累的。⟧
+Unit 6,seem,/siːm/,v. 似乎；好像,"⟦The work seemed easy, but it took time to get it right.⟧⟦这活儿看起来很容易，但要做好需要时间。⟧⟦The activity seems to be easy and may calm them to sleep.⟧⟦这项活动似乎很简单，可能会让他们平静下来入睡。⟧"
+Unit 6,sunlight,/ˈsʌnlaɪt/,n. 阳光；日光,⟦Mount Huangshan is beautiful in the sunlight.⟧⟦黄山在阳光下很美。⟧⟦Life without your friends is just like a day without sunlight.⟧⟦没有朋友的生活就像没有阳光的日子。⟧
+Unit 6,at the top,,在顶部；在顶端,"⟦I'm tired and hungry, but it feels good to be at the top!⟧⟦我又累又饿，但到达山顶感觉真好！⟧⟦And when I sit at the top of the hill, I'll wave at clouds passing by.⟧⟦当我坐在山顶上时，我会向飘过的白云挥手。⟧"
+Unit 6,description,/dɪˈskrɪpʃn/,n. 描述；说明,⟦Write a description of their actions.⟧⟦写一写对他们动作的描述。⟧⟦Read the description and guess the animal.⟧⟦读一读描述，猜猜是什么动物。⟧
+Unit 6,mountain,/ˈmaʊntən/,n. 山；高山,⟦We were on holiday in the mountains.⟧⟦我们当时在山里度假。⟧⟦He crossed high mountains and built ties with faraway lands like Dayuan.⟧⟦他翻越高山，与大宛等遥远的地方建立了联系。⟧
+Unit 6,at the start,,开始；起初,"⟦At the start, I was a little nervous.⟧⟦一开始，我有点紧张。⟧⟦The race was slow at the start, but fast at the end.⟧⟦比赛开始时很慢，结尾时很快。⟧"
+Unit 6,end,/end/,n. 末尾；结束,"⟦If so, how? ● What would happen in the end?⟧⟦你认为最后大家为什么都笑了？⟧⟦By the end of the project, Alia felt thankful for the experience.⟧⟦项目结束时，阿莉娅很感激这段经历。⟧"
+Unit 6,at the end,,最后；在末尾,"⟦Clap only at the end of the performance.⟧⟦只在表演结束时鼓掌。⟧⟦At the end of the semester, Miss Margaret held a reading test.⟧⟦学期末，玛格丽特老师举行了一次阅读测试。⟧"
+Unit 6,storm,/stɔːm/,n. 暴风雨；暴风雪,"⟦There is a huge storm today.⟧⟦今天有一场巨大的暴风雨。⟧⟦If you follow these rules, you could stay safe during a storm.⟧⟦如果你遵守这些规则，暴风雨时就能保持安全。⟧"
+Unit 6,pour,/pɔː(r)/,v. 倾倒；倒出,⟦The rain is pouring down.⟧⟦大雨倾盆。⟧⟦Pour some milk into the cup.⟧⟦往杯子里倒些牛奶。⟧
+Unit 6,wind,/wɪnd/,n. 风,⟦It's raining and the wind is blowing hard.⟧⟦在下雨，风刮得很猛。⟧⟦Then a gentle autumn wind blew some more off the tree.⟧⟦接着，一阵轻柔的秋风又从树上吹落了一些叶子。⟧
+Unit 6,shout,/ʃaʊt/,v. & n. 喊叫；呼唤,"⟦Suddenly, a boy cried / shouted, ""Look!⟧⟦不要大喊大叫或发出很大的噪声。⟧⟦Gabriel suddenly shouted, ""I see her!"" The girl was strolling towards us!⟧⟦加布里埃尔突然喊道：“我看见她了！”那个女孩正朝我们慢慢走来！⟧"
+Unit 6,run after,,追逐,"⟦The dog is running after a ball.⟧⟦狗在追一个球。⟧⟦When the butterfly is run after by a bird, it closes its wings and seems to have disappeared completely.⟧⟦当蝴蝶被鸟追赶时，它合上翅膀，好像完全消失了。⟧"
+Unit 6,Stockholm,/ˈstɒkhəʊm/,斯德哥尔摩（瑞典首都）,⟦How's the weather in Stockholm?⟧⟦斯德哥尔摩天气怎么样？⟧⟦Sweden is starting a huge new project called Stockholm Wood City.⟧⟦瑞典正在启动一个巨大的新项目，叫“斯德哥尔摩木城”。⟧
+Unit 6,Mount Huangshan,,黄山,⟦We're here at Mount Huangshan!⟧⟦我们到黄山了！⟧⟦Mount Huangshan is beautiful in the sunlight.⟧⟦黄山在阳光下很美。⟧
+Unit 6,Bright Peak,,光明顶,⟦I'm so glad we're here at Bright Peak.⟧⟦我真高兴我们来到了光明顶。⟧⟦Bright Peak is one of the highest peaks of Mount Huangshan.⟧⟦光明顶是黄山最高的山峰之一。⟧
+Unit 7,meet up,,碰头；相聚,⟦Let's meet up at the school gate at 9 o'clock.⟧⟦我们九点在校门口碰头吧。⟧⟦I often meet up with my friends at weekends.⟧⟦我周末常和朋友们聚一聚。⟧
+Unit 7,museum,/mjuˈziːəm/,n. 博物馆,⟦Did you see anything interesting at the science museum yesterday?⟧⟦你昨天在科学博物馆看到什么有趣的东西了吗？⟧⟦There is even a Silk Route Museum in Jiuquan in China.⟧⟦中国酒泉甚至有一座丝绸之路博物馆。⟧
+Unit 7,exhibition,/ˌeksɪˈbɪʃn/,n. 展览,"⟦There was a space exhibition.⟧⟦有一个太空展览。⟧⟦Every Friday afternoon, they hold small shows and exhibitions in the school hall.⟧⟦每周五下午，他们在学校礼堂举办小型演出和展览。⟧"
+Unit 7,direction,/dɪˈrekʃn; daɪˈrekʃn/,n. 方向,"⟦I didn't mean to, but I gave them the wrong directions.⟧⟦我不是故意的，但我给他们指错了路。⟧⟦Move around and try taking it from different directions, above, or below.⟧⟦四处走动，试着从不同的方向、上面或下面拍摄。⟧"
+Unit 7,trip,/trɪp/,n. 旅行,⟦How was your school trip to the wastewater plant?⟧⟦你们学校去污水处理厂的游学怎么样？⟧⟦Our class was very excited to go there on a field trip.⟧⟦我们班要去那里进行实地考察，大家都非常兴奋。⟧
+Unit 7,wastewater,/ˈweɪstwɔːtə(r)/,n. 废水,⟦We went to a wastewater plant.⟧⟦我们去了一家污水处理厂。⟧⟦This new system separates wastewater into three streams to be reused locally.⟧⟦这个新系统把废水分成三股，在当地重新利用。⟧
+Unit 7,plant,/plɑːnt/,n. 工厂,⟦Helen used to think E. into the plant.⟧⟦这个工厂把脏水变成了干净的水。⟧⟦There is a big car plant in our city.⟧⟦我们市有一家大型汽车厂。⟧
+Unit 7,into,/ˈɪntuː; ˈɪntə/,prep. 到……里面；进入,"⟦The plant turned dirty water into clean water.⟧⟦金鱼答应了，然后回到了水里。⟧⟦That evening, I went into my room and cried my eyes out.⟧⟦那天晚上，我走进房间，哭得稀里哗啦。⟧"
+Unit 7,screen,/skriːn/,n. 滤网；隔板；屏障,"⟦Then, special screens remove large pieces of waste from the water.⟧⟦然后，特殊的滤网把大块的废弃物从水中除去。⟧⟦The worker cleans the screens every day.⟧⟦工人每天清洗滤网。⟧"
+Unit 7,remove,/rɪˈmuːv/,v. 移开；拿走,"⟦Then, special screens remove large pieces of waste from the water.⟧⟦然后，特殊的滤网把大块的废弃物从水中除去。⟧⟦Why did the student remove the ping-pong table in the end?⟧⟦最后那个学生为什么把乒乓球桌搬走了？⟧"
+Unit 7,piece,/piːs/,n. 片；块,"⟦Then, special screens remove large pieces of waste from the water.⟧⟦然后，特殊的滤网把大块的废弃物从水中除去。⟧⟦Cut the meat into small pieces and mix it with soy sauce.⟧⟦把肉切成小块，拌上酱油。⟧"
+Unit 7,waste,/weɪst/,n. 废弃物；v. 浪费,"⟦Then, special screens remove large pieces of waste from the water.⟧⟦然后，特殊的滤网把大块的废弃物从水中除去。⟧⟦Many people have enough food and don't realize how much they waste.⟧⟦许多人有足够的食物，却没有意识到自己浪费了多少。⟧"
+Unit 7,machine,/məˈʃiːn/,n. 机器,"⟦This machine can wash and dry clothes.⟧⟦这台机器能洗衣服、烘干衣服。⟧⟦After that, press the start button and the machine begins to work.⟧⟦之后，按下启动键，机器就开始工作了。⟧"
+Unit 7,germ,/dʒɜːm/,n. 微生物；细菌,⟦Wash your hands to remove germs.⟧⟦洗手可以去除细菌。⟧⟦Some germs can make us ill.⟧⟦有些细菌会让我们生病。⟧
+Unit 7,step,/step/,n. 步骤；脚步,⟦It takes a few more steps after that before the water becomes clean again.⟧⟦那之后还要经过好几个步骤，水才会重新变干净。⟧⟦Start with small steps like reviewing basic ideas or solving easy problems.⟧⟦从小处着手，比如复习基本概念或做简单的题。⟧
+Unit 7,used to,,过去常常（做）,⟦I used to think it was easy to get clean water.⟧⟦我过去认为得到干净的水很容易。⟧⟦I used to be afraid of dogs.⟧⟦我过去怕狗。⟧
+Unit 7,realize,/ˈrɪəlaɪz/,v. 认识到；实现,"⟦I didn't realize it was so .⟧⟦我没意识到这么难。⟧⟦At that moment, I realized that in life, we all face difficulties.⟧⟦就在那一刻，我意识到生活中我们都会遇到困难。⟧"
+Unit 7,inside,/ˌɪnˈsaɪd/,prep. 在……里面；adv. 在里面,"⟦You could go inside them and see how astronauts live and work!⟧⟦你可以走进去，看看航天员是怎样生活和工作的！⟧⟦As he stepped inside, he bowed and said sorry for being late.⟧⟦他一走进来，就鞠了一躬，为迟到道歉。⟧"
+Unit 7,go on a trip,,去旅行,⟦Did you go on a school trip a week ago?⟧⟦你们一周前去学校组织的游学了吗？⟧⟦We will go on a trip to Luoyang next week.⟧⟦我们下周要去洛阳旅行。⟧
+Unit 7,process,/ˈprəʊses/,n. 过程,"⟦Making bread is a slow process.⟧⟦做面包是一个缓慢的过程。⟧⟦If you haven't seen this process yet, try this simple science experiment.⟧⟦如果你还没看过这个过程，试试这个简单的科学实验吧。⟧"
+Unit 7,theatre,/ˈθɪətə(r)/,n. 戏院；剧场；电影院,⟦We watched a play at the theatre last night.⟧⟦我们昨晚在剧院看了一场戏。⟧⟦There is a new theatre near my home.⟧⟦我家附近有一家新剧院。⟧
+Unit 7,factory,/ˈfæktri; ˈfæktəri/,n. 工厂,⟦My uncle works in a car factory.⟧⟦我叔叔在一家汽车厂工作。⟧⟦People also drink tea during breaks at offices or factories.⟧⟦人们在办公室或工厂休息时也喝茶。⟧
+Unit 7,terrible,/ˈterəbl/,adj. 糟糕的,"⟦I had a terrible cold last week.⟧⟦我上周得了重感冒。⟧⟦I forgot again!"" He sat quietly at his desk, feeling terrible.⟧⟦“我又忘了！”他静静地坐在桌前，感觉糟透了。⟧"
+Unit 7,actor,/ˈæktə(r)/,n. 演员,⟦He wants to be an actor when he grows up.⟧⟦他长大后想当演员。⟧⟦Drama Club Do you dream of being an actor or actress?⟧⟦戏剧社：你梦想成为一名男演员或女演员吗？⟧
+Unit 7,gun,/ɡʌn/,n. 枪,"⟦There were many old guns in the museum.⟧⟦博物馆里有许多旧枪。⟧⟦It helped create new weapons such as guns and cannons, which changed how wars were fought.⟧⟦它帮助制造出枪和大炮等新武器，改变了战争的方式。⟧"
+Unit 7,try on,,试穿,⟦We also tried on some uniforms from the past.⟧⟦我们还试穿了一些过去的校服。⟧⟦Can I try on this jacket?⟧⟦我可以试穿这件夹克吗？⟧
+Unit 7,along,/əˈlɒŋ/,prep. 沿着；顺着,⟦We along the mountain roads and about the past.⟧⟦一些游客也正在乘船游览塞纳河！⟧⟦Just go along this road and turn right at the second crossing.⟧⟦沿着这条路走，在第二个路口右转。⟧
+Unit 7,road,/rəʊd/,n. 道路,⟦Be careful when you cross the road.⟧⟦过马路时要小心。⟧⟦Headlights on our cars allow us to see the road at night.⟧⟦车上的前灯让我们在夜里能看清道路。⟧
+Unit 7,create,/kriˈeɪt/,v. 创造,"⟦The students created a short play.⟧⟦学生们创作了一部短剧。⟧⟦Wu Qin Xi was created by Hua Tuo, a well-known Chinese doctor.⟧⟦五禽戏是由中国名医华佗创编的。⟧"
+Unit 7,record,/rɪˈkɔːd/,v. 记录 /ˈrekɔːd/；n. 记录,⟦I record my heights on the wall every year.⟧⟦我每年在墙上记下我的身高。⟧⟦She keeps a record of the weather every day.⟧⟦她每天记录天气情况。⟧
+Unit 7,thought,/θɔːt/,n. 想法,"⟦I can express my thoughts and feelings about a story.⟧⟦我能表达我对一个故事的想法和感受。⟧⟦Similar to blogs, vlogs allow people to share their lives and thoughts.⟧⟦和博客一样，视频博客让人们分享自己的生活和想法。⟧"
+Unit 7,skill,/skɪl/,n. 技能,"⟦The cat and the hen We only like animals with special skills.⟧⟦猫和母鸡：我们只喜欢有特殊本领的动物。⟧⟦Luckily, people have saved and developed this special skill in recent years.⟧⟦幸运的是，近年来人们保护并发展了这项特殊技艺。⟧"
+Unit 7,write down,,写下；记下,"⟦Write down the new words in your notebook.⟧⟦把生词写在你的笔记本上。⟧⟦Every time you get angry, write down why you are angry.⟧⟦每次你生气时，写下你生气的原因。⟧"
+Unit 7,explore,/ɪkˈsplɔː(r)/,v. 探索,"⟦In the morning, we explored the farm.⟧⟦上午，我们参观了农场。⟧⟦Leo was excited to explore it until he noticed some rubbish.⟧⟦利奥本来很兴奋地想去探索它，直到他注意到了一些垃圾。⟧"
+Unit 7,tent,/tent/,n. 帐篷,"⟦There were large tents with tomatoes, cucumbers, and many other fruits and vegetables.⟧⟦那里有大棚，里面种着西红柿、黄瓜和许多其他蔬菜水果。⟧⟦We put up a tent by the lake.⟧⟦我们在湖边搭了一顶帐篷。⟧"
+Unit 7,cucumber,/ˈkjuːkʌmbə(r)/,n. 黄瓜,"⟦There were large tents with tomatoes, cucumbers, and many other fruits and vegetables.⟧⟦那里有大棚，里面种着西红柿、黄瓜和许多其他蔬菜水果。⟧⟦I'd like some cucumber in my salad.⟧⟦我想在沙拉里加点黄瓜。⟧"
+Unit 7,straight,/streɪt/,adv. 直接；立即；笔直地；adj. 直的,"⟦Then we got straight to work!⟧⟦然后我们就直接开始干活了！⟧⟦I went straight to the reception desk, but no one was there.⟧⟦我径直走到接待处，但那里没有人。⟧"
+Unit 7,fill,/fɪl/,v. 装满；盛满,"⟦Slowly, we filled many baskets.⟧⟦慢慢地，我们装满了好多篮子。⟧⟦It was a gift from his grandfather, filled with hundreds of songs.⟧⟦那是他爷爷送的礼物，里面存了几百首歌。⟧"
+Unit 7,basket,/ˈbɑːskɪt/,n. 篮子；筐,"⟦Slowly, we filled many baskets.⟧⟦慢慢地，我们装满了好多篮子。⟧⟦There are baskets, flower pots, and cloth bags—all made from recycled materials.⟧⟦有篮子、花盆和布袋——都是用回收材料做的。⟧"
+Unit 7,teach,/tiːtʃ/,v. 教,"⟦My uncle is teaching me how to surf.⟧⟦我叔叔正在教我冲浪。⟧⟦""They teach me to stay relaxed during exams,"" says Yuki from Osaka.⟧⟦“它们教我在考试时保持放松。”来自大阪的由纪说。⟧"
+Unit 7,branch,/brɑːntʃ/,n. 分支；树枝,"⟦In the afternoon, the farmer taught us how to cut branches and leaves from tomato plants.⟧⟦下午，农民教我们怎样从西红柿秧上剪掉枝叶。⟧⟦The raindrops had formed little waterfalls on the branches of a willow tree.⟧⟦雨滴在柳树枝上形成了小小的瀑布。⟧"
+Unit 7,leaf,/liːf/,n. 叶；叶子,"⟦In the afternoon, the farmer taught us how to cut branches and leaves from tomato plants.⟧⟦下午，农民教我们怎样从西红柿秧上剪掉枝叶。⟧⟦When its wings are closed, it looks exactly like a dead leaf.⟧⟦它合上翅膀时，看起来就像一片枯叶。⟧"
+Unit 7,finally,/ˈfaɪnəli/,adv. 终于,"⟦Finally, we watered the plants.⟧⟦最后，我们给植物浇了水。⟧⟦By doing this over and over, he will finally learn to walk.⟧⟦这样一遍又一遍地练，他终于会学会走路。⟧"
+Unit 7,think of,,考虑；想起,⟦Think of a fun name for your flats.⟧⟦给你们的公寓想一个有趣的名字。⟧⟦What did the writer think of his past problems under the huge sky?⟧⟦在辽阔的天空下，作者是怎样看待自己过去的烦恼的？⟧
+Unit 7,grain,/ɡreɪn/,n. 谷物；谷粒,"⟦What do you think ""Every grain comes from hard work"" means?⟧⟦你认为“粒粒皆辛苦”是什么意思？⟧⟦Rice is a kind of grain.⟧⟦大米是一种谷物。⟧"
+Unit 7,fresh,/freʃ/,adj. 新鲜的,"⟦My mum cooked some for dinner, and they were fresh and delicious!⟧⟦妈妈做了一些当晚饭，它们又新鲜又好吃！⟧⟦He learned that eating fresh vegetables can be good for people's health.⟧⟦他了解到吃新鲜蔬菜对人的健康有好处。⟧"
+Unit 7,certainly,/ˈsɜːtnli/,adv. 肯定；当然,⟦They certainly taste better when you work for them!⟧⟦你自己动手劳动得来的东西，吃起来肯定更香！⟧⟦You certainly don't have to break a bed to start your fitness journey.⟧⟦你当然不必为了开始健身而把床压坏。⟧
+Unit 7,diary,/ˈdaɪəri/,n. 日记；日记本,"⟦Write a diary entry about the school trip.⟧⟦你认为写日记是个好主意吗？⟧⟦It's your diary, so whatever you like can be put in it.⟧⟦这是你的日记，所以你喜欢的任何东西都可以写进去。⟧"
+Unit 7,entry,/ˈentri/,n. （日记的）一则；入口,⟦Write a diary entry about the school trip.⟧⟦写一则关于学校游学的日记。⟧⟦I write a diary entry every evening.⟧⟦我每天晚上写一则日记。⟧
+Unit 7,agree,/əˈɡriː/,v. 赞成；同意,⟦Do you agree with the ideas in the text?⟧⟦你同意文中的观点吗？⟧⟦And now I totally agree that it should be taught at school.⟧⟦现在我完全同意学校应该教这个。⟧
+Unit 7,agree with,,赞成；同意,⟦Do you agree with Sam that food tastes better when you work for it?⟧⟦你同意萨姆说的，自己劳动得来的食物更好吃吗？⟧⟦I agree with you.⟧⟦我同意你的看法。⟧
+Unit 8,upon,/əˈpɒn/,prep. 在……上,"⟦Once upon a time, an emperor liked clothes very much.⟧⟦从前，有个皇帝非常喜欢衣服。⟧⟦Upon entering his new home, Winston's mom greeted him from the kitchen.⟧⟦一走进新家，温斯顿的妈妈就在厨房里跟他打招呼。⟧"
+Unit 8,once upon a time,,从前；很久以前,"⟦Once upon a time, an emperor liked clothes very much.⟧⟦从前，有个皇帝非常喜欢衣服。⟧⟦Once upon a time, in a quiet small town, there lived a boy named Frank.⟧⟦从前，在一个安静的小镇上，住着一个叫弗兰克的男孩。⟧"
+Unit 8,bite,/baɪt/,v. 咬；咬伤,"⟦Be careful! The dog may bite you.⟧⟦小心！那只狗可能会咬你。⟧⟦This is the best snack!"" he picked one up and took a bite.⟧⟦“这是最好吃的零食！”他拿起一块，咬了一口。⟧"
+Unit 8,bite through,,咬穿,⟦He bit through the net and set the lion free!⟧⟦他咬破了网，放走了狮子！⟧⟦The mouse bit through the rope.⟧⟦老鼠咬断了绳子。⟧
+Unit 8,net,/net/,n. 网；网状物,"⟦Later, a hunter caught the lion in a net.⟧⟦后来，一个猎人用网抓住了狮子。⟧⟦Pieces of fishing net may also trap birds, and it's impossible for them to get out by themselves.⟧⟦渔网碎片也可能困住鸟儿，它们自己根本出不来。⟧"
+Unit 8,hunter,/ˈhʌntə(r)/,n. 猎人；搜寻者,⟦The hunter caught the lion.⟧⟦猎人抓住了狮子。⟧⟦A hunter will be able to climb up the vine and kill us.⟧⟦猎人能顺着藤爬上来，杀死我们。⟧
+Unit 8,promise,/ˈprɒmɪs/,v. 承诺；保证；n. 承诺；诺言,"⟦""A long time ago, I made a promise.⟧⟦“很久以前，我许下过一个承诺。⟧⟦She promised to put a special lock on my door.⟧⟦她答应在我的门上装一把特别的锁。⟧"
+Unit 8,long ago,,很久以前,"⟦""A long time ago, I made a promise.⟧⟦“很久以前，我许下过一个承诺。⟧⟦Long ago, people lived happily under the rule of a king.⟧⟦很久以前，人们在一位国王的统治下幸福地生活着。⟧"
+Unit 8,war,/wɔː(r)/,n. 战争,"⟦Many people lost their homes in the war.⟧⟦许多人在战争中失去了家园。⟧⟦Many years ago, China was in the middle of a great war.⟧⟦许多年前，中国正处在一场伟大的战争之中。⟧"
+Unit 8,neighbour,/ˈneɪbə(r)/,n. 邻居,"⟦His neighbours said, ""How unlucky!"" But the farmer just said, ""Maybe."" Later, his horse came back with seven other horses.⟧⟦他的邻居们说：“真倒霉！”但农夫只是说：“也许吧。”后来，他的马带着另外七匹马回来了。⟧⟦Last week, I found myself in a difficult situation with my new neighbour.⟧⟦上周，我和新邻居之间遇到了一件难办的事。⟧"
+Unit 8,wise,/waɪz/,adj. 明智的；高明的,⟦My grandpa is a wise old man.⟧⟦我爷爷是一位睿智的老人。⟧⟦He was not only a great thinker but also a wise teacher.⟧⟦他不仅是一位伟大的思想家，还是一位睿智的老师。⟧
+Unit 8,emperor,/ˈempərə(r)/,n. 皇帝,⟦The emperor decided to show everyone his new clothes.⟧⟦皇帝决定向大家展示他的新衣服。⟧⟦She picked up her sword and went to join the Emperor's army.⟧⟦她拿起剑，去参加了皇帝的军队。⟧
+Unit 8,lie,/laɪ/,v. 撒谎；n. 谎言,"⟦Two brothers came and lied to him, ""We can make wonderful clothes!⟧⟦两兄弟来了，对他撒谎说：“我们能做出很棒的衣服！⟧⟦""I'll return it soon,"" Hector lied nervously, pushing it into his backpack.⟧⟦“我很快就还。”赫克托紧张地撒谎道，把它塞进了背包。⟧"
+Unit 8,pretend,/prɪˈtend/,v. 假装；伪装,"⟦But only clever people can see them!"" They pretended to make the clothes.⟧⟦可是只有聪明的人才能看见它们！”他们假装在做衣服。⟧⟦I wanted to get up and pretend nothing happened.⟧⟦我想站起来，假装什么也没发生。⟧"
+Unit 8,official,/əˈfɪʃl/,n. 官员；高级职员,⟦The emperor and his officials walked in the street.⟧⟦皇帝和他的大臣们走在街上。⟧⟦The official said the bridge was safe.⟧⟦那位官员说这座桥很安全。⟧
+Unit 8,silly,/ˈsɪli/,adj. 愚蠢的；傻的,⟦They were afraid to look silly too!⟧⟦他们也害怕显得愚蠢！⟧⟦The young people thought the fisherman was silly.⟧⟦年轻人觉得那个渔夫很傻。⟧
+Unit 8,decide,/dɪˈsaɪd/,v. 决定,"⟦The emperor decided to show everyone his new clothes.⟧⟦皇帝决定向大家展示他的新衣服。⟧⟦I have always loved animals, so I decided to give a hand.⟧⟦我一直喜欢动物，所以我决定去帮一把。⟧"
+Unit 8,praise,/preɪz/,v. & n. 赞美；表扬,"⟦But everyone in the street is praising the clothes!⟧⟦但是街上每个人都在称赞这些衣服！⟧⟦When they showed it to the class, everyone clapped and praised their work.⟧⟦他们把它展示给全班时，大家都鼓掌称赞他们的作品。⟧"
+Unit 8,afraid,/əˈfreɪd/,adj. 害怕的；担心的,"⟦They were afraid to look silly too!⟧⟦他们也害怕显得愚蠢！⟧⟦From then on, he was no longer afraid to speak out his mind.⟧⟦从那以后，他不再害怕说出自己的想法。⟧"
+Unit 8,suddenly,/ˈsʌdənli/,adv. 突然地；出乎意料地,"⟦Suddenly, a boy shouted, ""Look!⟧⟦突然，一个男孩喊道：“看！⟧⟦Gabriel suddenly shouted, ""I see her!"" The girl was strolling towards us!⟧⟦加布里埃尔突然喊道：“我看见她了！”那个女孩正朝我们慢慢走来！⟧"
+Unit 8,at first,,起初；最初,"⟦At first it was a nice day, but then the weather changed.⟧⟦起初天气很好，但后来天气变了。⟧⟦Scientists find that people usually don't like their recorded voices at first.⟧⟦科学家发现，人们起初通常不喜欢自己录下的声音。⟧"
+Unit 8,truth,/truːθ/,n. 真相；事实,"⟦The boy told the truth.⟧⟦那个男孩说出了真相。⟧⟦After a deep breath, I forced myself to tell her the truth.⟧⟦深吸一口气后，我逼着自己告诉了她真相。⟧"
+Unit 8,tell the truth,,说实话,"⟦Always tell the truth.⟧⟦永远要说实话。⟧⟦""Thank you for telling me the truth,"" she said softly.⟧⟦“谢谢你跟我说实话。”她轻声说。⟧"
+Unit 8,make money,,赚钱,"⟦He makes money by selling fruit.⟧⟦他靠卖水果挣钱。⟧⟦I was finally doing something I loved, and I was making money doing it.⟧⟦我终于在做自己喜爱的事，而且靠它挣钱了。⟧"
+Unit 8,true,/truː/,adj. 符合事实的；真正的,"⟦Which do you think are true?⟧⟦你认为哪些是真的？⟧⟦Emma discovered that true confidence comes from within, not from others' words.⟧⟦埃玛发现，真正的自信来自内心，而不是别人的话。⟧"
+Unit 8,hate,/heɪt/,v. 不喜欢；厌恶；讨厌,⟦I hate to be different.⟧⟦我讨厌与众不同。⟧⟦Most days she hated getting up early.⟧⟦大多数日子里，她讨厌早起。⟧
+Unit 8,get out,,逃脱；离开,"⟦The lion could not get out of the net.⟧⟦狮子没法从网里出来。⟧⟦Once inside, many cannot get out and slowly die.⟧⟦一旦进去，许多就出不来，慢慢地死去。⟧"
+Unit 8,king,/kɪŋ/,n. 君主；国王,⟦The king lived in a big palace.⟧⟦国王住在一座大宫殿里。⟧⟦The king had completely no idea how she could have brought this about!⟧⟦国王完全不知道她是怎么做到的！⟧
+Unit 8,artist,/ˈɑːtɪst/,n. 美术家；艺术家,"⟦The artist painted a beautiful horse.⟧⟦这位画家画了一匹漂亮的马。⟧⟦When I was young, all I wanted to be was an artist.⟧⟦我小时候，一心只想当一名画家。⟧"
+Unit 8,quickly,/ˈkwɪkli/,adv. 快速地；很快,"⟦Take your seats quickly and do not block the aisles.⟧⟦迅速就座，不要堵塞过道。⟧⟦However, a month passed quickly, and Ella hadn't done anything at all.⟧⟦然而，一个月很快过去了，埃拉什么也没做。⟧"
+Unit 8,smile,/smaɪl/,v. 微笑；n. 微笑；笑容,⟦She smiled at me and said hello.⟧⟦她冲我笑了笑，说了声你好。⟧⟦Then she smiled widely and began to draw a picture for me.⟧⟦然后她咧嘴一笑，开始给我画一幅画。⟧
+Unit 8,all over,,到处；遍及,"⟦There were paintings of horses all over!⟧⟦到处都是马的画！⟧⟦Thanks to explorers and traders, the tomato finally spread all over the world.⟧⟦多亏了探险家和商人，西红柿最终传遍了全世界。⟧"
+Unit 8,ugly,/ˈʌɡli/,adj. 丑陋的；难看的,"⟦You cannot live with us because you're too ugly!⟧⟦你不能和我们住在一起，因为你太丑了！⟧⟦""Bear's half is so ugly compared to mine!⟧⟦“和我的比起来，熊的那一半太难看了！⟧"
+Unit 8,duckling,/ˈdʌklɪŋ/,n. 小鸭子,"⟦Some days later, the ugly duckling came to a lake.⟧⟦有一天，小鸭子遇见了一只猫和一只母鸡。⟧⟦The study team found that ducklings had less wave drag when they swam behind their mother.⟧⟦研究小组发现，小鸭子跟在妈妈后面游时受到的波浪阻力更小。⟧"
+Unit 8,real,/rɪəl/,adj. 真的；真正的,⟦Discuss the question with a partner. ● Is the ugly duckling a real duck?⟧⟦和同伴讨论这个问题：丑小鸭是一只真正的鸭子吗？⟧⟦Frank felt like he had a real friend for the first time.⟧⟦弗兰克第一次觉得自己有了一个真正的朋友。⟧
+Unit 8,laugh at,,嘲笑,⟦But the other ducklings still laughed at him and told him to go away.⟧⟦但其他小鸭子还是嘲笑他，叫他走开。⟧⟦Don't be afraid of losing face or being laughed at.⟧⟦不要害怕丢面子或被人嘲笑。⟧
+Unit 8,go away,,走开,⟦We want you to go away.⟧⟦我们要你走开。⟧⟦The strange feeling usually goes away pretty quickly.⟧⟦这种奇怪的感觉通常很快就会消失。⟧
+Unit 8,search,/sɜːtʃ/,v. 寻找；搜寻,⟦What did the ugly duckling search for?⟧⟦丑小鸭在寻找什么？⟧⟦You can search online or in a craft store for some cute stickers.⟧⟦你可以在网上或手工店里找一些可爱的贴纸。⟧
+Unit 8,search for,,寻找,"⟦It made the poor duckling very sad, so he decided to search for a new home.⟧⟦这让可怜的小鸭非常难过，所以他决定去寻找一个新家。⟧⟦She spent hours searching for her lost kite, but it was nowhere to be found.⟧⟦她花了好几个小时找她丢失的风筝，但哪儿也找不到。⟧"
+Unit 8,hen,/hen/,n. 母鸡,"⟦One day, the duckling met a cat and a hen.⟧⟦有一天，小鸭子遇见了一只猫和一只母鸡。⟧⟦The hen lays an egg every day.⟧⟦这只母鸡每天下一个蛋。⟧"
+Unit 8,hopefully,/ˈhəʊpfəli/,adv. 有希望地,"⟦""May I stay with you?"" he asked hopefully.⟧⟦“我可以和你们住在一起吗？”他满怀希望地问。⟧⟦Can I try it for a minute?"" Sam asked hopefully.⟧⟦“我能试一分钟吗？”萨姆满怀希望地问。⟧"
+Unit 8,purr,/pɜː(r)/,v. （猫）发出呼噜声,⟦They did not like him because he could not purr or lay eggs!⟧⟦他们不喜欢他，因为他不会打呼噜，也不会下蛋！⟧⟦The cat purrs when I touch it.⟧⟦我摸这只猫时，它就打呼噜。⟧
+Unit 8,lay,/leɪ/,v. 下（蛋）；放置；搁,⟦You are welcome here only if you can purr or lay eggs.⟧⟦只有你会打呼噜或会下蛋，这里才欢迎你。⟧⟦Please lay the books on the desk.⟧⟦请把书放在桌子上。⟧
+Unit 8,swan,/swɒn/,n. 天鹅,"⟦There, he saw three beautiful swans with long necks and white feathers.⟧⟦在那里，他看见三只美丽的天鹅，长着长脖子和白羽毛。⟧⟦This task is about the beautiful swans in North Longhu Lake, Zhengzhou.⟧⟦这个任务是关于郑州北龙湖美丽的天鹅的。⟧"
+Unit 8,feather,/ˈfeðə/,n. 羽毛,"⟦There, he saw three beautiful swans with long necks and white feathers.⟧⟦在那里，他看见三只美丽的天鹅，长着长脖子和白羽毛。⟧⟦The birds were very proud of their lovely new feathers!⟧⟦鸟儿们为它们漂亮的新羽毛感到非常自豪！⟧"
+Unit 8,to one's surprise,,出乎某人的意料,
+Unit 8,size,/saɪz/,n. 大小；尺寸,⟦How was the ugly duckling different from the other ducklings in size and colour?⟧⟦丑小鸭在大小和颜色上和其他小鸭子有什么不同？⟧⟦People can see many beautiful lanterns in different shapes and sizes.⟧⟦人们能看到许多形状、大小各异的漂亮灯笼。⟧
+Unit 8,only if,,只有,⟦You are welcome here only if you can purr or lay eggs.⟧⟦只有你会打呼噜或会下蛋，这里才欢迎你。⟧⟦You can watch TV only if you finish your homework.⟧⟦只有做完作业，你才能看电视。⟧
+Unit 8,fisherman,/ˈfɪʃəmən/,n. 渔夫,"⟦Back home, the fisherman found a new pot outside the house.⟧⟦回到家，渔夫发现房子外面有一口新锅。⟧⟦The young people thought the fisherman was silly.⟧⟦年轻人觉得那个渔夫很傻。⟧"
+Unit 8,fishing,/ˈfɪʃɪŋ/,n. 钓鱼；捕鱼,⟦An amazing thing happened when I went fishing today!⟧⟦今天我去钓鱼时发生了一件神奇的事！⟧⟦A group of young people often went fishing in a small deep lake.⟧⟦一群年轻人常常去一个又小又深的湖里钓鱼。⟧
+Unit 8,come out,,出现；盛开,"⟦When he opened it, a great cloud came out and became a genie!⟧⟦他一打开，一大团云冒了出来，变成了一个精灵！⟧⟦The flowers come out in spring.⟧⟦花在春天开放。⟧"
+Unit 8,genie,/ˈdʒiːni/,n. 妖怪；鬼,"⟦When he opened it, a great cloud came out and became a genie!⟧⟦他一打开，一大团云冒了出来，变成了一个精灵！⟧⟦""Prepare to die!"" shouted the genie.⟧⟦“准备受死吧！”精灵喊道。⟧"
+Unit 8,die,/daɪ/,v. 死亡；消失,"⟦""Prepare to die!"" shouted the genie.⟧⟦“准备受死吧！”精灵喊道。⟧⟦The plants die off during the winter, and there isn't enough to eat.⟧⟦这些植物在冬天枯死，没有足够的食物。⟧"
+Unit 8,make a promise,,许下诺言,"⟦""A long time ago, I made a promise.⟧⟦“很久以前，我许下过一个承诺。⟧⟦I made a promise to help my friend.⟧⟦我答应过要帮助我的朋友。⟧"
+Unit 8,someone,/ˈsʌmwʌn/,pron. 某人；有人,"⟦It looked like someone bit a hole in the sun!⟧⟦看起来好像有人在太阳上咬了个洞！⟧⟦Someone got these dogs, loved them, and then moved on without them.⟧⟦有人领养了这些狗，爱过它们，然后搬走时没有带走它们。⟧"
+Unit 8,set,/set/,v. 使处于某种状况；使开始,⟦Let's set the table for dinner.⟧⟦我们来摆好餐桌准备吃饭吧。⟧⟦We can also set a good example to others by being helpful.⟧⟦我们也可以乐于助人，给别人树立好榜样。⟧
+Unit 8,rich,/rɪtʃ/,adj. 富有的；富含……的,"⟦The house is nice, but I want to be rich too!⟧⟦房子不错，但我还想变得富有！⟧⟦Henan Province in central China has a long history and rich culture.⟧⟦位于中国中部的河南省历史悠久、文化丰富。⟧"
+Unit 8,powerful,/ˈpaʊəfl/,adj. 强大的；有影响力的,"⟦If someone set me free, I would make them rich and powerful.⟧⟦如果有人放了我，我就让他变得富有、有权势。⟧⟦Doctors use a very powerful magnet to look inside a person's body.⟧⟦医生用一块非常强的磁铁来查看人体内部。⟧"
+Unit 8,anyone,/ˈeniwʌn/,pron. 任何人；某个人,⟦Don't tell anyone about it.⟧⟦不要把这件事告诉任何人。⟧⟦But he noticed that hardly anyone came back to look for them.⟧⟦但他注意到几乎没有人回来找它们。⟧
+Unit 8,instead of,,而不是；代替,"⟦If anyone set me free, I would kill them instead of giving them anything.⟧⟦如果有人放了我，我就杀了他，而不是给他任何东西。⟧⟦Some experts advise buying actual copies of books instead of reading online.⟧⟦一些专家建议买纸质书，而不是在网上读。⟧"
+Unit 8,succeed in doing,,成功做成某事,
+Unit 8,himself,/hɪmˈself/,pron. 他自己；他本人,"⟦If so, how? ● Would the fisherman succeed in saving himself?⟧⟦如果是这样，怎么做？渔夫能成功地救自己吗？⟧⟦He compared himself with other musicians and began to question his skills.⟧⟦他拿自己和其他音乐家比较，开始怀疑自己的技艺。⟧"
+Unit 8,in the end,,最后；终究,"⟦In the end, the ugly duckling became a beautiful swan.⟧⟦最后，丑小鸭变成了一只美丽的天鹅。⟧⟦However, in the end, human rubbish may only bring more harm to birds.⟧⟦然而，到头来人类的垃圾可能只会给鸟儿带来更多伤害。⟧"

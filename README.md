@@ -1,0 +1,102 @@
+# 词块 WordChunk
+
+一个纯离线的安卓背单词应用。核心特点：**词库自己导入，背单词围绕「一元一辅切」拼读 + 例句展开，整页尽量一屏显示**。
+
+- 技术栈：Kotlin + Jetpack Compose + Room + 系统 TTS
+- 权限：**不申请任何系统敏感权限**（无 INTERNET，无存储权限；文件读取走系统文件选择器）。APK 里唯一一条 `uses-permission` 是 androidx 自动生成的 `com.wordchunk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` 内部签名权限，不涉及用户数据
+- 最低版本：Android 8.0（API 26），编译 SDK 36
+- 实测：在本机（Windows + JDK 17 + Android SDK 36）`assembleDebug` 与 `testDebugUnitTest` 均通过，产出 13MB debug APK，58 个单测全绿
+
+## 功能
+
+| 模块 | 说明 |
+| --- | --- |
+| 词库导入与管理 | CSV / TXT 导入，自动识别 UTF-8 与 GBK、自动探测分隔符与表头、列映射预览、重复词跳过或覆盖；支持「单元」列，可多词库并存、搜索、删词、删库 |
+| 内置人教版词库 | 人教版初中英语五册（七上/七下/八上/八下/九年级）按教材单元切分，共 2263 词，其中 2229 词带英中对照例句，一键导入 |
+| 背单词（合并页） | 单元 chips + 进度；单词出现即按「一元一辅切」切成 `re·mem·ber`，点音节块发音并在例句中高亮；例句可朗读/换句，中文释义直接显示；底部「上一个 / 下一个」按词表顺序循环切换；「只看待学」切到每日 20 词批次。页面按剩余高度分配卡片，去掉纵向滚动，长例句/释义自动截断 |
+| 辅助记忆 | 难词星标、认识/不认识判分、错词自动归集、待复习/错词/难词三档列表，任选一档可重复练习 |
+| 听写测试 | 默认朗读中文释义、看中文写英文；题目旁「英文读音」按钮点一次播一次；每个字母一个下划线空格且居中；底部「上一个 / 下一个」循环切题并恢复该题作答；可慢速重听、忽略大小写判定、逐字差异反馈、错词清单与一键重练；范围可选整册 / 指定单元 / 错词 / 难词 |
+| 外观 | 全局护眼浅豆绿背景，系统状态栏/导航栏同色；自适应圆角应用图标（书页 + 音节块 + 发音波形） |
+
+> 听写题干的中文朗读依赖设备已安装中文 TTS 语音包；缺失时题干文字仍会显示在屏幕上，可直接看文字作答。内置例句来自公开开源词库，来源与许可见 [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)。
+
+## 构建
+
+需要 JDK 17 与 Android SDK（`platforms;android-36`、`build-tools;36.0.0`）。
+
+```bash
+gradle assembleDebug        # 产出 app/build/outputs/apk/debug/app-debug.apk
+gradle testDebugUnitTest    # 跑核心算法单测（58 个）
+```
+
+版本矩阵固定在 `gradle/libs.versions.toml`：AGP 8.13.2 / Kotlin 2.2.21 / KSP 2.2.21-2.0.5 / Compose BOM 2025.09.00 / Room 2.8.5 / Gradle 8.14.3。
+
+> 注意：Compose BOM 2025.12 与 navigation-compose 2.10.x 的 AAR 元数据要求 **AGP 9.1+ 和 compileSdk 37**，与本项目当前的 AGP 8 线不兼容。升级这三个版本时必须同步升级 AGP 与 compileSdk，否则会在 `checkDebugAarMetadata` 阶段失败。
+
+`settings.gradle.kts` 把阿里云 Maven 镜像放在官方仓库之前：直连 `dl.google.com` / `repo1.maven.org` 时偶发下载中断（表现为构建卡在 `kspDebugKotlin`，线程栈停在 TLS read）。CI 上跑可以按需删掉这两行镜像。
+
+本仓库**不带 `gradle-wrapper.jar`**（开发机无 Gradle，无法生成该二进制）。`.github/workflows/android.yml` 用 `gradle/actions/setup-gradle` 直接调用 `gradle` 命令，不依赖 wrapper。若要用 Android Studio 打开：
+
+1. 在 Actions 页手动触发一次 workflow，会额外产出 `gradle-wrapper` artifact，下载后提交回仓库；
+2. 或任意装有 Gradle 的机器执行 `gradle wrapper --gradle-version 8.14.3`；
+3. 或在 Android Studio 里设置 Gradle 为本地安装（Settings → Build Tools → Gradle → Use Gradle from: Local installation）。
+
+## 工程结构
+
+```
+app/src/main/java/com/wordchunk/
+├─ WordChunkApp.kt          Application + 手写依赖容器（AppContainer）
+├─ MainActivity.kt          单 Activity 入口
+├─ navigation/              路由表与 NavHost
+├─ data/
+│  ├─ db/{entity,dao}/      Room 四张表与查询
+│  ├─ model/                查询投影（WordWithState / BookProgress）
+│  └─ repo/                 词书、学习、导入、示例词库灌入
+├─ core/
+│  ├─ phonics/              一元一辅切切分算法与规则表
+│  ├─ importer/             编码嗅探、分隔符探测、表头映射、解析校验
+│  ├─ review/               复习调度与听写判定
+│  ├─ audio/                系统 TTS 封装
+│  └─ settings/             DataStore 设置
+└─ ui/
+   ├─ theme/ components/    主题与复用组件
+   └─ screen/               9 个界面
+```
+
+依赖方向是单向的：`ui → data → core`，`core` 不依赖 Android（除 `audio`/`settings`），因此切分、解析、调度、判定四个核心模块都能在 JVM 上单测。
+
+## 文档
+
+- [docs/wordbank-format.md](docs/wordbank-format.md)：词库文件规范与示例
+- [docs/phonics-rules.md](docs/phonics-rules.md)：一元一辅切规则、实现细节与已知边界
+
+## 内置人教版词库
+
+词库入口：**词库 → 导入人教版词库**（首次安装且词库为空时也会自动导入）。
+
+| 册 | 词数 | 单元 |
+| --- | --- | --- |
+| 七年级上册 | 285 | Starter Unit 1–3 + Unit 1–7（共 10 个） |
+| 七年级下册 | 447 | Unit 1–8 |
+| 八年级上册 | 532 | Unit 1–8 |
+| 八年级下册 | 549 | Unit 1–8 |
+| 九年级 | 450 | Unit 1–8 |
+| 合计 | 2263 | 42 个单元 |
+
+对应 **2024 年新版人教版**（七年级带 Starter Unit）。如果你用的是 2012 版教材，单元划分与词数会不一致。
+
+原始词表共 2284 条，其中 22 条没有收录：`as … as …`、`not only … but also …`、`too … to` 这类语法句型拿去做单词卡和听写没有意义，`3D`、`Voyager 1` 含数字也不符合词条规则。其余条目的括号占位说明（`(of sth)`、`(sb)`）被去掉，`a lot of / lots of` 这类变体拆成两条各自保留。
+
+词表整理自开源项目 [cyforkk/pep-english-words](https://github.com/cyforkk/pep-english-words) 与 [wenchester8-droid/english-starry-sky](https://github.com/wenchester8-droid/english-starry-sky)，后者在数据文件里注明「课本词表与录音仅供本班学习」。**教材词表的版权归人民教育出版社**，本仓库内置这些数据仅用于个人学习，不做商业分发；如需分发请自行移除 `app/src/main/assets/renjiao/` 并让用户用自己的词表导入。
+
+## 已知边界
+
+1. **拼读切分是字母层面的辅助工具**，不保证与音标逐音节对齐。多音节词里元音弱读成 /ə/ 这种情况，只看字母是看不出来的。
+2. **分块发音是系统 TTS 对音节的近似读法**，重音与弱读以整词发音为准，界面已明确标注。
+3. **复习间隔是固定阶梯**（1/2/4/7/15/30 天），不是 SM-2/FSRS。算法集中在 `ReviewScheduler`，替换实现即可升级。
+4. **示例词库为自编释义**，仅用于跑通流程，不替代任何正式词表。
+5. 导入目前支持 CSV / TXT；XLSX 需要引入 OOXML 解析，PDF 需要额外引擎，均留在 `WordBankParser` 之外，后续按接口扩展。
+
+## License
+
+MIT

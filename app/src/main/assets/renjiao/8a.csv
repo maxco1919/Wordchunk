@@ -1,0 +1,533 @@
+unit,word,phonetic,meaning,example
+Unit 1,ancient,/ˈeɪnʃənt/,adj. 古代的；古老的,"⟦This was the ancient form of ""pizza"".⟧⟦这就是“比萨”的古老形式。⟧⟦Art, music and even language were shared along this ancient road.⟧⟦艺术、音乐甚至语言都沿着这条古老的道路传播。⟧"
+Unit 1,camp,/kæmp/,n. 度假营；营地；v. 露营；宿营,"⟦We went to a summer camp by the lake last July.⟧⟦去年七月我们去了湖边的夏令营。⟧⟦Two years later, I received another call from the camp director.⟧⟦两年后，我又接到了营地负责人的电话。⟧"
+Unit 1,landscape,/ˈlændskeɪp/,n. 风景；景色,⟦The landscape there was amazing.⟧⟦那里的风景令人惊叹。⟧⟦The landscape of Henan changes a lot from the mountains to the plains.⟧⟦河南的风景从山区到平原变化很大。⟧
+Unit 1,strange,/streɪndʒ/,adj. 奇怪的；陌生的,⟦Others believe we will learn more about strange aliens and other worlds.⟧⟦另一些人认为我们会更多地了解奇怪的外星人和其他星球。⟧⟦Some animals in the sea sleep in strange ways.⟧⟦海里的一些动物睡觉的方式很奇怪。⟧
+Unit 1,vacation,/vəˈkeɪʃn/,n. 假期；度假,⟦I'm on vacation in Hangzhou and everything is fantastic.⟧⟦我正在杭州度假，一切都棒极了。⟧⟦I am looking forward to the summer vacation.⟧⟦我盼望着暑假。⟧
+Unit 1,fantastic,/fænˈtæstɪk/,adj. 极好的；吸引人的,⟦We saw some fantastic buildings there.⟧⟦我们在那里看到了一些很棒的建筑。⟧⟦How can I know more about this fantastic place?⟧⟦我怎样才能更多地了解这个奇妙的地方？⟧
+Unit 1,town,/taʊn/,n. 镇；商业区,"⟦We stayed in the old town for a few days.⟧⟦我们在古城住了几天。⟧⟦Every year in my town, we have a fishing competition.⟧⟦我们镇每年都举办钓鱼比赛。⟧"
+Unit 1,breath,/breθ/,n. 呼吸的空气；一口气,"⟦It just took my breath away.⟧⟦它真是令我惊叹。⟧⟦He came up, took a quick breath, and went down again.⟧⟦他浮上来，快速吸了一口气，又潜了下去。⟧"
+Unit 1,take one's breath away,,令人惊叹；让人叹绝,
+Unit 1,especially,/ɪˈspeʃəli/,adv. 尤其；特别,"⟦Everything tasted good, especially the steamed chicken soup.⟧⟦每样东西都很好吃，尤其是汽锅鸡。⟧⟦Little by little, Willard became especially curious about ants.⟧⟦渐渐地，威拉德对蚂蚁变得特别好奇。⟧"
+Unit 1,steamed chicken soup,/stiːmd/,汽锅鸡,"⟦Everything tasted good, especially the steamed chicken soup.⟧⟦每样东西都很好吃，尤其是汽锅鸡。⟧⟦Steamed chicken soup is a famous dish in Yunnan.⟧⟦汽锅鸡是云南的一道名菜。⟧"
+Unit 1,anywhere,/ˈeniweə(r)/,adv. & pron. 在任何地方；随便哪个地方,⟦Did you go anywhere interesting?⟧⟦你去了什么有趣的地方吗？⟧⟦And young people can even take a plane anywhere in the world.⟧⟦年轻人甚至可以坐飞机去世界上任何地方。⟧
+Unit 1,nothing,/ˈnʌθɪŋ/,pron. 没有事；没有任何东西,⟦Nothing is worse than giving up our home.⟧⟦没有什么比放弃我们的家园更糟糕的了。⟧⟦There's nothing quite like falling sound asleep after a full day of work.⟧⟦忙了一整天后酣然入睡，那种感觉无可比拟。⟧
+Unit 1,relaxing,/rɪˈlæksɪŋ/,adj. 轻松的；令人放松的,⟦The grasshopper was relaxing in the sun.⟧⟦蚱蜢正在阳光下休息。⟧⟦Listening to music is a relaxing way to end a busy day.⟧⟦听音乐是结束忙碌一天的一种轻松方式。⟧
+Unit 1,guide,/ɡaɪd/,n. 导游；指南；手册；v. 给某人领路；指导,"⟦The tour guide told us the tower was over 1,000 years old.⟧⟦导游告诉我们这座塔已有一千多年的历史。⟧⟦He handed me a guide and I happily took it home.⟧⟦他递给我一本指南，我高兴地把它带回了家。⟧"
+Unit 1,scenery,/ˈsiːnəri/,n. 风景；景色,⟦The mountain scenery was so beautiful.⟧⟦山里的景色非常美。⟧⟦The scenery along the Yellow River is really beautiful in autumn.⟧⟦秋天黄河沿岸的风景真的很美。⟧
+Unit 1,silk,/sɪlk/,n. 丝绸；（蚕）丝,"⟦Wow, it's a silk scarf.⟧⟦哇，是一条丝巾。⟧⟦Later, people began to use paper, which was cheaper than silk.⟧⟦后来，人们开始用纸，纸比丝绸便宜。⟧"
+Unit 1,scarf,/skɑːf/,n. 围巾；披巾,"⟦Wow, it's a silk scarf.⟧⟦哇，是一条丝巾。⟧⟦It's cold outside, so put on your scarf.⟧⟦外面很冷，戴上你的围巾吧。⟧"
+Unit 1,ready,/ˈredi/,adj. 准备好的；现成的；adv. 已做完；已完成,"⟦Yes, but now we need to get ready for their arrival.⟧⟦是的，但现在我们得为他们的到来做好准备。⟧⟦Whenever I have some questions, they are always ready to help.⟧⟦每当我有问题时，他们总是乐于帮忙。⟧"
+Unit 1,ready to do,,马上要（做某事）；愿意做（某事）,
+Unit 1,somewhere,/ˈsʌmweə(r)/,adv. 在某处；到某处；pron. 某处；某个地方,⟦I was ready to go on a holiday somewhere.⟧⟦我准备好去某个地方度假了。⟧⟦Maybe she had moved on somewhere else.⟧⟦也许她已经去了别的地方。⟧
+Unit 1,myself,/maɪˈself/,pron. 我自己,"⟦When I finally arrived at Tian'anmen Square, I was so proud of myself.⟧⟦当我终于到达天安门广场时，我为自己感到非常自豪。⟧⟦Most of the time, I need to think hard about them all by myself.⟧⟦大多数时候，我需要自己独立认真地思考它们。⟧"
+Unit 1,nothing but,,只有；只是,"⟦They do nothing but relax, sleep, or watch TV.⟧⟦他们只是放松、睡觉或者看电视。⟧⟦He started with nothing but a love for motorcycles.⟧⟦他起步时一无所有，只有对摩托车的热爱。⟧"
+Unit 1,hotel,/həʊˈtel/,n. 旅馆；旅社,"⟦The hotel was nice, with a comfortable bed, and was very clean.⟧⟦旅馆很好，床很舒服，而且非常干净。⟧⟦How will the boy go to the hotel?⟧⟦这个男孩将怎样去旅馆？⟧"
+Unit 1,comfortable,/ˈkʌmftəbl/,adj. 使人舒服的；舒适的,⟦We stayed in a comfortable house in the countryside with beautiful scenery.⟧⟦我们住在乡下一座舒适的房子里，那里风景优美。⟧⟦Just wear comfortable clothes and shoes.⟧⟦穿舒适的衣服和鞋子就行。⟧
+Unit 1,bored,/bɔːd/,adj. 厌倦的；烦闷的,⟦I felt bored because I had nothing to do at home.⟧⟦我在家无事可做，觉得很无聊。⟧⟦People who never step out of their usual life may easily feel bored.⟧⟦从不走出日常生活的人很容易感到厌倦。⟧
+Unit 1,sky,/skaɪ/,n. 天；天空,⟦The sky was blue and the air was fresh after the rain.⟧⟦雨后天空湛蓝，空气清新。⟧⟦Graham stood outside the house and looked up at the sky.⟧⟦格雷厄姆站在房子外面，抬头看着天空。⟧
+Unit 1,towards,/təˈwɔːdz; tɔːrdz/,prep. 向；朝,"⟦I got up and walked towards the window.⟧⟦我起身朝窗户走去。⟧⟦Towards the end of the day, I only had a few fish.⟧⟦到傍晚时，我只钓到了几条鱼。⟧"
+Unit 1,rainbow,/ˈreɪnbəʊ/,n. 虹；彩虹,"⟦After the rain, we saw a rainbow over the lake.⟧⟦雨后，我们看到湖面上有一道彩虹。⟧⟦If rainbows form in the west at sunrise, the sun is on the way.⟧⟦如果日出时西边出现彩虹，就要放晴了。⟧"
+Unit 1,square,/skweə(r)/,n. 广场；正方形；adj. 正方形的；平方的,"⟦After that, we went to Red Square.⟧⟦之后，我们去了红场。⟧⟦Why is the activity going to be held in People's Square?⟧⟦为什么这次活动要在人民广场举行？⟧"
+Unit 1,during,/ˈdjʊərɪŋ/,prep. 在……期间,⟦How did he feel during the trip?⟧⟦旅行期间他感觉怎么样？⟧⟦The tall trees help to keep monkeys safe during the night.⟧⟦高大的树木帮助猴子在夜间保持安全。⟧
+Unit 1,victory,/ˈvɪktəri/,n. 胜利；成功,"⟦In the morning, we went to the Victory Museum.⟧⟦上午，我们去了胜利博物馆。⟧⟦Their victory was more than just a win in sports.⟧⟦他们的胜利不仅仅是体育上的获胜。⟧"
+Unit 1,Russian,/ˈrʌʃn/,adj. 俄罗斯的；俄罗斯人的；n. 俄罗斯人；俄语,"⟦In the afternoon, we arrived at a school and met a group of Russian students.⟧⟦下午，我们到了一所学校，见到了一群俄罗斯学生。⟧⟦She is learning Russian because she wants to visit Moscow.⟧⟦她在学俄语，因为她想去莫斯科。⟧"
+Unit 1,fight,/faɪt/,n. 战斗；搏斗；斗争；v. (fought /fɔːt/) 打仗；打架,⟦It was much better to share than to fight.⟧⟦分享比争斗好得多。⟧⟦They would face other challenges and have to fight on.⟧⟦他们将面临其他挑战，必须继续奋斗。⟧
+Unit 1,against,/əˈɡenst/,prep. 反对；与……相反；紧靠,⟦The Russian people built this museum to remember their fight against the Nazis during World War II.⟧⟦俄罗斯人民建造这座博物馆，是为了纪念他们在第二次世界大战中与纳粹的斗争。⟧⟦Are you for or against the plan?⟧⟦你赞成还是反对这个计划？⟧
+Unit 1,fight against,,与……作战；与……作斗争,
+Unit 1,artwork,/ˈɑːtwɜːk/,n. 艺术作品；插图,"⟦In one hall, I saw an artwork with thousands of glass ""tears"" falling down.⟧⟦在一个大厅里，我看到一件艺术品，成千上万颗玻璃“眼泪”落下来。⟧⟦These artworks are often used during festivals to bring good luck.⟧⟦这些艺术品常在节日期间使用，以带来好运。⟧"
+Unit 1,thousands of,,数以千计的；成千上万的,"⟦In one hall, I saw an artwork with thousands of glass ""tears"" falling down.⟧⟦在一个大厅里，我看到一件艺术品，成千上万颗玻璃“眼泪”落下来。⟧⟦Throughout his life, Qi Baishi created thousands of art works.⟧⟦齐白石一生创作了成千上万件艺术作品。⟧"
+Unit 1,tear,/tɪə(r)/,n. 眼泪；泪水,"⟦That night, Anne sat in the darkness, alone with her tears and heavy heart.⟧⟦那天夜里，安妮独自坐在黑暗中，满眼泪水，心情沉重。⟧⟦I couldn't hold back my tears right at the moment.⟧⟦那一刻我忍不住流下了眼泪。⟧"
+Unit 1,remind,/rɪˈmaɪnd/,v. 提醒；使想起,⟦It reminds us that war is terrible and peace does not come easily.⟧⟦它提醒我们，战争是可怕的，和平来之不易。⟧⟦Familiar movies can remind people of a time of their lives.⟧⟦熟悉的电影能让人想起人生中的一段时光。⟧
+Unit 1,peace,/piːs/,n. 和平；太平,⟦It reminds us that war is terrible and peace does not come easily.⟧⟦它提醒我们，战争是可怕的，和平来之不易。⟧⟦They showed the world that China's navy is strong and ready to protect peace.⟧⟦他们向世界表明，中国海军强大，随时准备保卫和平。⟧
+Unit 1,easily,/ˈiːzəli/,adv. 容易地；轻易地,"⟦It reminds us that war is terrible and peace does not come easily.⟧⟦它提醒我们，战争是可怕的，和平来之不易。⟧⟦For example, birds can see red more easily than humans can.⟧⟦例如，鸟类比人类更容易看到红色。⟧"
+Unit 1,forget,/fəˈɡet/,v. 忘记；遗忘,⟦Don't forget to take your passport.⟧⟦别忘了带上你的护照。⟧⟦I will never forget the day I first saw the sea.⟧⟦我永远不会忘记第一次看到大海的那一天。⟧
+Unit 1,noon,/nuːn/,n. 正午；中午,"⟦At noon, we had lunch at a restaurant near the park.⟧⟦中午，我们在公园附近的一家饭馆吃了午饭。⟧⟦The sun is the hottest at noon.⟧⟦中午的太阳最热。⟧"
+Unit 1,sick,/sɪk/,adj. 恶心的；生病的,⟦I felt sick after walking in the rain for too long.⟧⟦在雨里走了太久之后，我感到不舒服。⟧⟦Such weather can make us feel uncomfortable and even sick.⟧⟦这样的天气会让我们感到不舒服，甚至生病。⟧
+Unit 1,metro,/ˈmetrəʊ/,n. 地下铁道系统,⟦We took the Moscow Metro to travel around.⟧⟦我们乘坐莫斯科地铁四处游览。⟧⟦Zhengzhou Metro makes it easier for people to get around the city.⟧⟦郑州地铁让人们在城里出行更方便。⟧
+Unit 1,station,/ˈsteɪʃn/,n. 车站；所；局,⟦The metro stations are really beautiful.⟧⟦地铁站真的很漂亮。⟧⟦Which subway station is the nearest to the museum?⟧⟦哪个地铁站离博物馆最近？⟧
+Unit 1,palace,/ˈpæləs/,n. 王宫；宫殿,"⟦Sometimes I felt like I was walking inside a palace.⟧⟦有时我觉得自己好像在宫殿里行走。⟧⟦Indeed, it was several months before the young woman arrived at the palace.⟧⟦实际上，过了好几个月那位年轻女子才到达王宫。⟧"
+Unit 1,accordion,/əˈkɔːdiən/,n. 手风琴,"⟦Later, someone took out his accordion, and soon everyone got together to sing and dance.⟧⟦后来，有人拿出了手风琴，很快大家就聚在一起唱歌跳舞。⟧⟦My grandfather can play the accordion very well.⟧⟦我爷爷手风琴拉得很好。⟧"
+Unit 1,get together,,聚会；相聚,"⟦Later, someone took out his accordion, and soon everyone got together to sing and dance.⟧⟦后来，有人拿出了手风琴，很快大家就聚在一起唱歌跳舞。⟧⟦To welcome a new year, families get together.⟧⟦为了迎接新年，家人们团聚在一起。⟧"
+Unit 1,in the sun,,在阳光下,⟦The grasshopper was relaxing in the sun.⟧⟦蚱蜢正在阳光下休息。⟧⟦Don't stay in the sun for too long in summer.⟧⟦夏天不要在太阳下待太久。⟧
+Unit 1,tower,/taʊə(r)/,n. 塔；塔楼,"⟦The tour guide told us the tower was over 1,000 years old.⟧⟦导游告诉我们这座塔已有一千多年的历史。⟧⟦Others show famous places like the Great Wall in China or the Eiffel Tower in Paris.⟧⟦还有一些展示了著名的地方，比如中国的长城或巴黎的埃菲尔铁塔。⟧"
+Unit 1,might,/maɪt/,modal v. 可能；可以,"⟦Don't spend too much on holiday shopping, or you might go over budget.⟧⟦假期购物别花太多钱，否则你可能会超出预算。⟧⟦So have you ever wondered what future jobs might be wanted?⟧⟦那么你有没有想过未来可能需要什么样的工作？⟧"
+Unit 1,budget,/ˈbʌdʒɪt/,n. 预算；v. 把……编入预算；精打细算,"⟦Don't spend too much on holiday shopping, or you might go over budget.⟧⟦假期购物别花太多钱，否则你可能会超出预算。⟧⟦We need to make a budget before the school trip.⟧⟦学校出游前我们需要做个预算。⟧"
+Unit 1,passport,/ˈpɑːspɔːt/,n. 护照,⟦You need a passport to travel to another country.⟧⟦去别的国家旅行需要护照。⟧⟦Don't forget your passport when you go abroad.⟧⟦出国时别忘了带护照。⟧
+Unit 1,forgetful,/fəˈɡetfl/,adj. 健忘的；好忘事的,"⟦My grandma is getting a little forgetful.⟧⟦我奶奶变得有点健忘了。⟧⟦Tom was known as the ""forgetful boy"" in his class.⟧⟦汤姆在班上被称为“健忘男孩”。⟧"
+Unit 1,faraway,/ˈfɑːrəweɪ; ˌfɑːrəˈweɪ/,adj. 远方的；遥远的,"⟦Some travel to see beautiful sights in strange, faraway places.⟧⟦有些人旅行是为了在陌生而遥远的地方看美丽的风景。⟧⟦He crossed high mountains and built ties with faraway lands like Dayuan.⟧⟦他翻越高山，与大宛等遥远的地方建立了联系。⟧"
+Unit 1,regular,/ˈreɡjələ(r)/,adj. 平常的；有规律的,"⟦Regular exercise is good for your health.⟧⟦有规律的锻炼对你的健康有好处。⟧⟦Regular review and healthy sleep are the basics of strong, long-lasting memories.⟧⟦定期复习和健康睡眠是牢固持久记忆的基础。⟧"
+Unit 1,countryside,/ˈkʌntrisaɪd/,n. 乡村；农村,"⟦We stayed in a comfortable house in the countryside with beautiful scenery.⟧⟦我们住在乡下一座舒适的房子里，那里风景优美。⟧⟦In the countryside, not enough rain can harm plants and animals.⟧⟦在农村，雨水不足会危害植物和动物。⟧"
+Unit 1,turn around,,转身；翻转,⟦I turned around and was surprised to see a deer.⟧⟦我转过身，惊讶地看到一只鹿。⟧⟦I turned around and walked out of the kitchen.⟧⟦我转身走出了厨房。⟧
+Unit 1,surprised,/səˈpraɪzd/,adj. 惊奇的；惊讶的,"⟦I turned around and was surprised to see a deer.⟧⟦我转过身，惊讶地看到一只鹿。⟧⟦When Wolf arrived, he was surprised to find Bear already there.⟧⟦狼到的时候，惊讶地发现熊已经在那儿了。⟧"
+Unit 1,deer,/dɪə(r)/,n. 鹿,⟦I turned around and was surprised to see a deer.⟧⟦我转过身，惊讶地看到一只鹿。⟧⟦Deer that ate the grass had nothing to eat.⟧⟦吃草的鹿没有东西可吃了。⟧
+Unit 1,probably,/ˈprɒbəbli/,adv. 很可能；大概,⟦Students probably won't go to a school in the future.⟧⟦将来学生们可能不会去学校上学了。⟧⟦How often will the speakers probably go to the library?⟧⟦说话人可能多久去一次图书馆？⟧
+Unit 1,look for,,寻找,"⟦I'm looking for my scarf. Have you seen it?⟧⟦我在找我的围巾。你看见了吗？⟧⟦If you are looking for some signs of the weather, pay attention to nature.⟧⟦如果你在寻找天气变化的迹象，就留意大自然吧。⟧"
+Unit 1,Guest-Greeting Pine,/ˈɡestˌɡriːtɪŋ/,迎客松,"⟦I saw the Guest-Greeting Pine, the Sea of Clouds, lots of strange rocks, and many ancient buildings.⟧⟦我看到了迎客松、云海、许多奇石和很多古建筑。⟧⟦The Guest-Greeting Pine on Mount Huangshan is over 800 years old.⟧⟦黄山上的迎客松已有800多年的历史。⟧"
+Unit 1,Sea of Clouds,,云海,"⟦I saw the Guest-Greeting Pine, the Sea of Clouds, lots of strange rocks, and many ancient buildings.⟧⟦我看到了迎客松、云海、许多奇石和很多古建筑。⟧⟦The Sea of Clouds on Mount Huangshan is famous all over the world.⟧⟦黄山云海闻名世界。⟧"
+Unit 1,Seattle,/siˈætl/,西雅图（美国城市）,⟦The festival was near my grandparents' house in Seattle too.⟧⟦那个节日活动也在我祖父母西雅图的家附近。⟧⟦Seattle is a city in the west of the US.⟧⟦西雅图是美国西部的一座城市。⟧
+Unit 1,Red Square,,红场,"⟦After that, we went to Red Square.⟧⟦之后，我们去了红场。⟧⟦Red Square is in the centre of Moscow.⟧⟦红场位于莫斯科市中心。⟧"
+Unit 1,Alexander Garden,/ˌælɪɡˈzɑːndə(r)/,亚历山大花园,⟦We took a walk in Alexander Garden near Red Square.⟧⟦我们在红场附近的亚历山大花园散步。⟧⟦Alexander Garden is a beautiful park in Moscow.⟧⟦亚历山大花园是莫斯科一座美丽的公园。⟧
+Unit 1,Moscow,/ˈmɒskəʊ/,莫斯科（俄罗斯首都）,⟦Today was our first day visiting Moscow.⟧⟦今天是我们游览莫斯科的第一天。⟧⟦Moscow is the capital of Russia.⟧⟦莫斯科是俄罗斯的首都。⟧
+Unit 1,Russia,/ˈrʌʃə/,俄罗斯,⟦The weather was fine and everyone felt excited to visit some famous places in Russia.⟧⟦天气很好，大家都为能参观俄罗斯的一些著名景点而兴奋。⟧⟦Russia is the largest country in the world.⟧⟦俄罗斯是世界上面积最大的国家。⟧
+Unit 1,the Victory Museum,,胜利博物馆,"⟦In the morning, we went to the Victory Museum.⟧⟦上午，我们去了胜利博物馆。⟧⟦The Victory Museum helps people remember the history of World War II.⟧⟦胜利博物馆帮助人们铭记第二次世界大战的历史。⟧"
+Unit 1,Nazi,/ˈnɑːtsi/,n. 纳粹党人；纳粹分子,⟦The Russian people built this museum to remember their fight against the Nazis during World War II.⟧⟦俄罗斯人民建造这座博物馆，是为了纪念他们在第二次世界大战中与纳粹的斗争。⟧⟦People around the world fought against the Nazis.⟧⟦世界各地的人们与纳粹作斗争。⟧
+Unit 1,World War II,,第二次世界大战,⟦The Russian people built this museum to remember their fight against the Nazis during World War II.⟧⟦俄罗斯人民建造这座博物馆，是为了纪念他们在第二次世界大战中与纳粹的斗争。⟧⟦Many people lost their homes during World War II.⟧⟦二战期间许多人失去了家园。⟧
+Unit 1,Moscow Metro,,莫斯科地铁,⟦We took the Moscow Metro to travel around.⟧⟦我们乘坐莫斯科地铁四处游览。⟧⟦The Moscow Metro stations look like palaces.⟧⟦莫斯科地铁站看起来像宫殿一样。⟧
+Unit 1,Scotland,/ˈskɒtlənd/,苏格兰,"⟦Last autumn, my family took a train to Scotland for a holiday.⟧⟦去年秋天，我们一家坐火车去苏格兰度假。⟧⟦Scotland is in the north of the UK.⟧⟦苏格兰位于英国北部。⟧"
+Unit 2,pack,/pæk/,v. 打包；收拾,"⟦Sorry, Jim, but you have to pack up your things first.⟧⟦抱歉，吉姆，你得先把你的东西收拾好。⟧⟦He packed the rest of his marbles into a bag to give them to the girl.⟧⟦他把剩下的弹珠装进一个袋子，要送给那个女孩。⟧"
+Unit 2,pack up,,打包,"⟦Sorry, Jim, but you have to pack up your things first.⟧⟦抱歉，吉姆，你得先把你的东西收拾好。⟧⟦Please pack up your schoolbag before you go to bed.⟧⟦睡觉前请把书包收拾好。⟧"
+Unit 2,bathroom,/ˈbɑːθruːm/,n. 浴室；洗手间,⟦I'll clean the bathroom.⟧⟦我来打扫卫生间。⟧⟦Even the bathroom smells fresh because it is cleaned so well.⟧⟦连卫生间都闻起来很清新，因为打扫得很干净。⟧
+Unit 2,sort,/sɔːt/,v. 把……分类；整理；n. 种类,⟦Can you sort your things into those boxes?⟧⟦你能把你的东西分类放进那些箱子里吗？⟧⟦They sorted the waste into different bins.⟧⟦他们把垃圾分类放进不同的垃圾桶。⟧
+Unit 2,bedroom,/ˈbedruːm/,n. 卧室,"⟦Remember to write ""Jim's bedroom"" on each box!⟧⟦记得在每个箱子上写“吉姆的卧室”！⟧⟦When Vicky got home in the afternoon, she began to clean up her bedroom.⟧⟦下午维基回到家，开始打扫她的卧室。⟧"
+Unit 2,balcony,/ˈbælkəni/,n. 阳台,⟦Our balcony is so big and gets a lot of sunshine.⟧⟦我们的阳台很大，阳光充足。⟧⟦Grandma grows flowers on the balcony.⟧⟦奶奶在阳台上种花。⟧
+Unit 2,hang up,,挂起；挂断电话,"⟦Now, could you please help me hang up the photos?⟧⟦现在，你能帮我把照片挂起来吗？⟧⟦Please don't hang up. I'll get my mum for you.⟧⟦请别挂电话，我去叫我妈妈来接。⟧"
+Unit 2,invite,/ɪnˈvaɪt/,v. 邀请,"⟦Mum, can I invite my friends to our new house?⟧⟦妈妈，我可以邀请朋友们来我们的新家吗？⟧⟦One day, a neighbor invited him to make some furniture.⟧⟦一天，一位邻居请他做些家具。⟧"
+Unit 2,living room,,客厅,"⟦The living room is so big!⟧⟦客厅真大！⟧⟦One summer day, Tiegan was singing her favorite songs in the living room.⟧⟦一个夏日，蒂根在客厅里唱她最喜欢的歌。⟧"
+Unit 2,arrival,/əˈraɪvl/,n. 到达,"⟦Yes, but now we need to get ready for their arrival.⟧⟦是的，但现在我们得为他们的到来做好准备。⟧⟦We are waiting for the arrival of the train.⟧⟦我们正在等火车到站。⟧"
+Unit 2,yet,/jet/,adv. （用于否定句和疑问句）还；conj. 但是,"⟦Well, it's not ""grandma clean"" yet!⟧⟦嗯，还没达到“奶奶的干净标准”呢！⟧⟦But I haven't decided where to go yet.⟧⟦但我还没决定去哪里。⟧"
+Unit 2,add,/æd/,v. 添加；加,"⟦Now, add the milk and butter to the potatoes, and mix.⟧⟦现在，把牛奶和黄油加到土豆里，搅拌均匀。⟧⟦If you heat the lacquer and add colors, it becomes colorful.⟧⟦如果把漆加热并加入颜色，它就会变得五彩缤纷。⟧"
+Unit 2,add to,,把……加入……,"⟦Now, add the milk and butter to the potatoes, and mix.⟧⟦现在，把牛奶和黄油加到土豆里，搅拌均匀。⟧⟦If you heat the lacquer and add colors, it becomes colorful.⟧⟦如果把漆加热并加入颜色，它就会变得五彩缤纷。⟧"
+Unit 2,go shopping,,去购物,⟦I often go shopping with my mum on Sundays.⟧⟦我周日常和妈妈去购物。⟧⟦Take a bag with you when you go shopping.⟧⟦去购物时带上一个袋子。⟧
+Unit 2,biscuit,/ˈbɪskɪt/,n. 饼干,⟦It always welcomes me with open arms—and perhaps a plate of freshly-made biscuits.⟧⟦它总是张开双臂欢迎我——也许还有一盘刚烤好的饼干。⟧⟦Would you like some biscuits with your tea?⟧⟦你喝茶时要来点饼干吗？⟧
+Unit 2,borrow,/ˈbɒrəʊ/,v. 借,"⟦Helen, can I borrow your chess set?⟧⟦海伦，我能借用你的那副象棋吗？⟧⟦I will go to the city library to borrow some books.⟧⟦我要去市图书馆借些书。⟧"
+Unit 2,plan,/plæn/,v. 策划；打算；n. 计划；方案,"⟦To make your resolutions work, you need to plan them wisely.⟧⟦要让你的决心付诸实现，你需要明智地规划。⟧⟦They had to stop doing outdoor activities and making social plans.⟧⟦他们不得不停止户外活动和社交安排。⟧"
+Unit 2,treasure,/ˈtreʒə(r)/,n. 宝物；财富；v. 珍视,"⟦Kids love to look for hidden treasure in stories.⟧⟦孩子们喜欢在故事里寻找隐藏的宝藏。⟧⟦There the treasures would be, among Lucky's other toys.⟧⟦那些宝贝就在那里，在“幸运”的其他玩具中间。⟧"
+Unit 2,hunt,/hʌnt/,n. 搜寻；狩猎；v. 搜寻；打猎,"⟦They went out to hunt for food in the forest.⟧⟦他们去森林里寻找食物。⟧⟦We're treasure hunting, but we haven't found what we expected.⟧⟦我们在寻宝，但还没找到想要的东西。⟧"
+Unit 2,treasure hunt,,寻宝游戏,"⟦We had a treasure hunt in the park on Children's Day.⟧⟦儿童节那天我们在公园里玩了寻宝游戏。⟧⟦""We're on a treasure hunt,"" Lena said.⟧⟦“我们在玩寻宝游戏。”莉娜说。⟧"
+Unit 2,lift,/lɪft/,n. 搭便车；电梯；v. 举起；抬起,"⟦Dad, could you please give me a lift to the shop this afternoon?⟧⟦爸爸，今天下午你能开车顺路送我去商店吗？⟧⟦With time, the baby learns to lift its head and learns to roll over.⟧⟦随着时间推移，婴儿学会抬头，学会翻身。⟧"
+Unit 2,give a lift,,开车顺便送某人,
+Unit 2,until,/ənˈtɪl/,prep. 到……时；直到……为止,⟦Take turns to add sentences until the story ends naturally.⟧⟦轮流添加句子，直到故事自然结束。⟧⟦Leo was excited to explore it until he noticed some rubbish.⟧⟦利奥兴奋地探索着，直到他注意到一些垃圾。⟧
+Unit 2,be careful with,,注意；当心,⟦Be careful with the knife. It's very sharp.⟧⟦当心那把刀，它很锋利。⟧⟦Be careful with your money when you go shopping.⟧⟦购物时要看好你的钱。⟧
+Unit 2,movie,/ˈmuːvi/,n. 电影,"⟦Can I go to the movies?⟧⟦我可以去看电影吗？⟧⟦There are cartoon movies, action movies, history movies and so on.⟧⟦有动画片、动作片、历史片等等。⟧"
+Unit 2,the movies,,电影院；电影产业,⟦Can I go to the movies?⟧⟦我可以去看电影吗？⟧⟦We went to the movies last Saturday evening.⟧⟦上周六晚上我们去看电影了。⟧
+Unit 2,dead,/ded/,adj. 不运行的；死的,"⟦You want to call your parents, but your phone is dead.⟧⟦你想给父母打电话，但手机没电了。⟧⟦Willard's favorite paintbrush is one hair from the back of a dead fly!⟧⟦威拉德最喜欢的画笔是一根取自死苍蝇背上的毛！⟧"
+Unit 2,note,/nəʊt/,n. 笔记；记录；便条；v. 注意；指出,"⟦He took the note, running as fast as he could to the company office.⟧⟦他拿着便条，尽快跑向公司办公室。⟧⟦For example, you can try writing notes on different colored cards.⟧⟦例如，你可以试着把笔记写在不同颜色的卡片上。⟧"
+Unit 2,take notes,,做笔记,⟦Your friend went to an English class and took notes.⟧⟦你的朋友去上了一节英语课并做了笔记。⟧⟦I have a notebook for taking notes in class.⟧⟦我有一个上课记笔记用的本子。⟧
+Unit 2,clean up,,清扫,"⟦You and your classmates want to help clean up the community.⟧⟦你和同学们想帮忙打扫社区。⟧⟦When Vicky got home in the afternoon, she began to clean up her bedroom.⟧⟦下午维基回到家，开始打扫她的卧室。⟧"
+Unit 2,community,/kəˈmjuːnəti/,n. 社区；社团,⟦We're excited to have you in our community.⟧⟦我们很高兴你加入我们的社区。⟧⟦She also organized community events to bring the village's people together.⟧⟦她还组织社区活动，把村里的人团结在一起。⟧
+Unit 2,rubbish,/ˈrʌbɪʃ/,n. 垃圾,⟦Please put the rubbish into the bin.⟧⟦请把垃圾扔进垃圾桶。⟧⟦Leo and his grandma cleaned up the rubbish in the forest.⟧⟦利奥和奶奶清理了森林里的垃圾。⟧
+Unit 2,almost,/ˈɔːlməʊst/,adv. 差不多；几乎,"⟦Some bamboo can grow almost one metre in one day.⟧⟦有些竹子一天能长将近一米。⟧⟦A Chinese man called Cai Lun invented paper almost 2,000 years ago.⟧⟦大约两千年前，一位名叫蔡伦的中国人发明了纸。⟧"
+Unit 2,journey,/ˈdʒɜːni/,n. 旅行；历程；v. 旅行,⟦The train journey took more than five hours.⟧⟦火车旅程花了五个多小时。⟧⟦Some animals can easily find their way home after a long journey.⟧⟦有些动物在长途跋涉之后也能轻松找到回家的路。⟧
+Unit 2,pull,/pʊl/,v. & n. 拉；拖；拽,"⟦Grandpa helped us pull the heavy luggage into the house.⟧⟦爷爷帮我们把沉重的行李拖进屋里。⟧⟦Todd, the biggest one, pulled his Umbrella Hat off his head.⟧⟦最大的那个托德把头上的雨伞帽拽了下来。⟧"
+Unit 2,luggage,/ˈlʌɡɪdʒ/,n. 行李,⟦What did you put in your luggage?⟧⟦你在行李里放了什么？⟧⟦Grandpa helped us pull the heavy luggage into the house.⟧⟦爷爷帮我们把沉重的行李拖进屋里。⟧
+Unit 2,ah,/ɑː/,interj. 啊（表示高兴、惊奇等）,"⟦""Ah, home again!"" said Mum with a smile on her face.⟧⟦“啊，又回家了！”妈妈笑着说。⟧⟦Ah, what a beautiful day!⟧⟦啊，多么美好的一天！⟧"
+Unit 2,share with,,把……与……分享,
+Unit 2,mm,/m/,interj. 嗯（表示喜欢、同意等）,"⟦""Mm, the familiar taste of home!"" said Mum.⟧⟦“嗯，熟悉的家乡味道！”妈妈说。⟧⟦Mm, this soup smells really good.⟧⟦嗯，这汤闻起来真香。⟧"
+Unit 2,familiar,/fəˈmɪliə(r)/,adj. 熟悉的,"⟦""Mm, the familiar taste of home!"" said Mum.⟧⟦“嗯，熟悉的家乡味道！”妈妈说。⟧⟦It is hard to find a better film than familiar ones.⟧⟦很难找到比熟悉的电影更好看的片子。⟧"
+Unit 2,joke,/dʒəʊk/,n. 笑话；v. 开玩笑,"⟦During the dinner, my uncle told us some jokes and we had a good laugh.⟧⟦吃饭时，叔叔给我们讲了些笑话，我们开怀大笑。⟧⟦Jack was his cousin and liked playing jokes.⟧⟦杰克是他的表哥，喜欢开玩笑。⟧"
+Unit 2,several,/ˈsevrəl/,pron. 几个；一些,"⟦Several days later, Grandma held my hands and asked us, ""Will you come home more often?""⟧⟦几天后，奶奶握着我的手问我们：“你们会常回家吗？”⟧⟦While lining up, she noticed a colorful poster for several after-school clubs.⟧⟦排队时，她注意到一张介绍几个课外社团的彩色海报。⟧"
+Unit 2,nod,/nɒd/,v. & n. 点头,"⟦Mum nodded, with tears in her eyes.⟧⟦妈妈点点头，眼里含着泪水。⟧⟦Jamal nodded and ran back to Christian and the others.⟧⟦贾马尔点点头，跑回到克里斯蒂安和其他人身边。⟧"
+Unit 2,writer,/ˈraɪtə(r)/,n. 作者,"⟦You know, I want to be a writer when I'm older.⟧⟦你知道吗，我长大后想当一名作家。⟧⟦The writer put all the pecans back into the hole.⟧⟦作者把所有的山核桃都放回了洞里。⟧"
+Unit 2,text,/tekst/,n. 正文；文本；v. （用手机给某人）发短信,"⟦In the text, what words are used to describe people's feelings?⟧⟦文中用了哪些词来描写人们的感受？⟧⟦In which part of a magazine can you read the text?⟧⟦你可以在杂志的哪个部分读到这篇文章？⟧"
+Unit 2,describe,/dɪˈskraɪb/,v. 描述；形容,⟦What words and expressions can you use to describe a process?⟧⟦你可以用哪些词语和表达来描述一个过程？⟧⟦You should always try to describe something using the five senses.⟧⟦你应该总是尝试用五种感官去描述事物。⟧
+Unit 2,wherever,/weərˈevə(r)/,adv. & conj. 无论去哪里；在任何地方,"⟦Wherever I go, I always think of my hometown.⟧⟦无论我去哪里，我都会想念家乡。⟧⟦Wherever the lawnmower went, the flowers and leaves were everywhere.⟧⟦割草机所到之处，花和叶子撒得到处都是。⟧"
+Unit 2,matter,/ˈmætə(r)/,v. 要紧；n. 问题,"⟦What really matters in a friendship?⟧⟦友谊中真正重要的是什么？⟧⟦""That's what matters,"" I said.⟧⟦“那才是最重要的。”我说。⟧"
+Unit 2,no matter,,不论；不要紧,"⟦No matter how long I'm away, home is always glad to see me again.⟧⟦无论我离开多久，家总是很高兴再见到我。⟧⟦She told herself that she wouldn't give up no matter how hard things got.⟧⟦她告诉自己，无论情况多么艰难，她都不会放弃。⟧"
+Unit 2,perhaps,/pəˈhæps; præps/,adv. 也许；可能,"⟦It is perhaps the most interesting plant in the world.⟧⟦它也许是世界上最有趣的植物。⟧⟦""Perhaps there is something else you can do for the play,"" she said.⟧⟦“也许你还可以为这部剧做点别的事。”她说。⟧"
+Unit 2,plate,/pleɪt/,n. 盘子；碟子,⟦It always welcomes me with open arms—and perhaps a plate of freshly-made biscuits.⟧⟦它总是张开双臂欢迎我——也许还有一盘刚烤好的饼干。⟧⟦I always started with the dinner plates.⟧⟦我总是先洗餐盘。⟧
+Unit 2,freshly,/ˈfreʃli/,adv. 刚刚,⟦It always welcomes me with open arms—and perhaps a plate of freshly-made biscuits.⟧⟦它总是张开双臂欢迎我——也许还有一盘刚烤好的饼干。⟧⟦The room smells of freshly cut flowers.⟧⟦房间里有刚剪下的鲜花的香味。⟧
+Unit 2,smell,/smel/,v. 发臭；闻到；n. 气味；臭味,"⟦Now, every time I smell cinnamon, I think of my grandmother's pumpkin pie.⟧⟦现在，每当我闻到肉桂的味道，我就会想起奶奶做的南瓜派。⟧⟦The smells of flowers are stronger in wet air.⟧⟦在潮湿的空气中，花香更浓。⟧"
+Unit 2,joy,/dʒɔɪ/,n. 喜悦；乐趣,⟦People believe the bright yellow leaves can bring joy to their heart.⟧⟦人们相信明黄色的叶子能给他们的内心带来喜悦。⟧⟦The dog ran to her and jumped with joy.⟧⟦小狗跑向她，高兴得跳了起来。⟧
+Unit 2,apartment,/əˈpɑːtmənt/,n. 房间；公寓套房,⟦We live in an apartment on the tenth floor.⟧⟦我们住在十楼的一套公寓里。⟧⟦Mr. Black lived on the sixth floor of an apartment building.⟧⟦布莱克先生住在一栋公寓楼的六层。⟧
+Unit 2,block,/blɒk/,n. 大楼；街区；大块；v. 阻挡；堵塞,"⟦My school is two blocks away from my home.⟧⟦我的学校离我家隔两个街区。⟧⟦It's just that in the city, the lights and buildings block our view.⟧⟦只是在城市里，灯光和建筑挡住了我们的视线。⟧"
+Unit 2,decorate,/ˈdekəreɪt/,v. 装饰；装潢,⟦It was fun to decorate your room last month.⟧⟦上个月装饰你的房间很有趣。⟧⟦We decorate our house with red paper-cuts at the Spring Festival.⟧⟦春节时我们用红色剪纸装饰房子。⟧
+Unit 2,cover,/ˈkʌvə(r)/,v. 遮盖；包括；n. 遮盖物；封皮,"⟦We want to cover the animals and paint the walls light green.⟧⟦我们想把那些动物图案盖住，把墙刷成浅绿色。⟧⟦If you are able to attend the event, we will cover all your travel and hotel costs.⟧⟦如果你能参加这次活动，我们将承担你全部的交通和住宿费用。⟧"
+Unit 2,poster,/ˈpəʊstə(r)/,n. 海报,"⟦We made a poster for the school art festival.⟧⟦我们为学校艺术节做了一张海报。⟧⟦While lining up, she noticed a colorful poster for several after-school clubs.⟧⟦排队时，她注意到一张介绍几个课外社团的彩色海报。⟧"
+Unit 2,scissors,/ˈsɪzəz/,n. 剪刀,"⟦Can I use your scissors to cut the paper?⟧⟦我能用一下你的剪刀剪纸吗？⟧⟦People use scissors and red paper to make patterns like flowers, animals, or characters with symbolic meanings.⟧⟦人们用剪刀和红纸剪出花、动物或有象征意义的文字等图案。⟧"
+Unit 2,glue,/ɡluː/,n. 胶水；v. 粘贴,⟦Use some glue to stick the photo on the card.⟧⟦用点胶水把照片粘到卡片上。⟧⟦Don't forget to put the lid back on the glue.⟧⟦别忘了把胶水的盖子盖回去。⟧
+Unit 2,paper-cut,/ˈpeɪpə(r)kʌt/,n. 剪纸,"⟦My grandma made a beautiful paper-cut of a fish.⟧⟦奶奶剪了一幅漂亮的鱼形剪纸。⟧⟦They spend their after-school time learning calligraphy, paper-cutting, Chinese traditional painting and folk music.⟧⟦他们课后学习书法、剪纸、中国传统绘画和民间音乐。⟧"
+Unit 3,compare,/kəmˈpeə(r)/,v. 比较；对比,⟦How do we compare with each other?⟧⟦我们彼此相比怎么样？⟧⟦You can compare your notes with your classmates' to learn from them.⟧⟦你可以把笔记和同学的作比较，向他们学习。⟧
+Unit 3,shy,/ʃaɪ/,adj. 害羞的,"⟦For example, I am kind of shy, but my best friend, Yuan Lei, is outgoing.⟧⟦比如，我有点害羞，但我最好的朋友袁磊很外向。⟧⟦His mother said, ""He used to be a shy boy.""⟧⟦他的妈妈说：“他以前是个害羞的男孩。”⟧"
+Unit 3,lazy,/ˈleɪzi/,adj. 懒惰的；懒洋洋的,"⟦Many people say I'm lazier than Emma, but that's not true!⟧⟦很多人说我比埃玛懒，但那不是真的！⟧⟦If you are lazy in spring, you will harvest nothing in autumn.⟧⟦春天如果懒惰，秋天就会一无所获。⟧"
+Unit 3,loud,/laʊd/,adv. 响亮地；adj. 大声的,"⟦Ella dances better than Emma, but Emma sings louder than her.⟧⟦埃拉跳舞比埃玛跳得好，但埃玛唱歌比她声音大。⟧⟦But Nian is afraid of loud noises and the color red.⟧⟦但“年”害怕巨大的响声和红色。⟧"
+Unit 3,outgoing,/ˌaʊtˈɡəʊɪŋ/,adj. 外向的,"⟦Thanks to her, I am becoming more outgoing.⟧⟦多亏了她，我变得更外向了。⟧⟦My sister is outgoing and makes friends easily.⟧⟦我妹妹性格外向，很容易交到朋友。⟧"
+Unit 3,hard-working,/ˌhɑːd ˈwɜːkɪŋ/,adj. 勤奋的,"⟦Bees are very hard-working animals, and their greatest work is pollination.⟧⟦蜜蜂是非常勤劳的动物，它们最伟大的工作就是授粉。⟧⟦I know you've been hard-working all the time.⟧⟦我知道你一直都很努力。⟧"
+Unit 3,perform,/pəˈfɔːm/,v. 表演；执行,"⟦Well, I'm afraid of performing alone.⟧⟦嗯，我害怕独自表演。⟧⟦Finally, they could stay well-connected, and perform in perfect steps.⟧⟦最后，他们能够配合默契，步伐整齐地表演。⟧"
+Unit 3,alone,/əˈləʊn/,adv. & adj. 独自；单独,"⟦Well, I'm afraid of performing alone.⟧⟦嗯，我害怕独自表演。⟧⟦Firstly, studying alone helps me learn to solve problems on my own.⟧⟦首先，独自学习帮助我学会自己解决问题。⟧"
+Unit 3,solve,/sɒlv/,v. 解决；解答,"⟦If you want to solve the problem, a face-to-face talk usually works the best.⟧⟦如果你想解决问题，面对面交谈通常效果最好。⟧⟦Firstly, studying alone helps me learn to solve problems on my own.⟧⟦首先，独自学习帮助我学会自己解决问题。⟧"
+Unit 3,flute,/fluːt/,n. 长笛,⟦You play the Chinese flute better than anyone else in our music club.⟧⟦你的笛子吹得比我们音乐社任何人都好。⟧⟦She practises the flute for half an hour every day.⟧⟦她每天练半小时长笛。⟧
+Unit 3,congratulation,/kənˌɡrætʃəˈleɪʃn/,n. 祝贺；恭喜,⟦Congratulations on winning the prize at the school music festival!⟧⟦祝贺你在学校音乐节上获奖！⟧⟦Congratulations to you all!⟧⟦祝贺你们大家！⟧
+Unit 3,Congratulations,,（对……表示）祝贺！,⟦Congratulations on winning the prize at the school music festival!⟧⟦祝贺你在学校音乐节上获奖！⟧⟦Congratulations to you all!⟧⟦祝贺你们大家！⟧
+Unit 3,prize,/praɪz/,n. 奖；奖励,"⟦Congratulations on winning the prize at the school music festival!⟧⟦祝贺你在学校音乐节上获奖！⟧⟦It won first prize at school, then district, then national level!⟧⟦它先后获得了学校、区里、国家级的一等奖！⟧"
+Unit 3,attend,/əˈtend/,v. 参加；出席,"⟦You attended the festival last year and this year.⟧⟦你去年和今年都参加了这个节日活动。⟧⟦Besides, Tongtong attends three-hour dance classes twice a week.⟧⟦此外，彤彤每周上两次三小时的舞蹈课。⟧"
+Unit 3,besides,/bɪˈsaɪdz/,prep. 除……之外（还）；adv. 而且,"⟦Besides jogging, I am going to do push-ups and sit-ups.⟧⟦除了慢跑，我还打算做俯卧撑和仰卧起坐。⟧⟦Besides working, computers have changed how we communicate, play, and even learn.⟧⟦除了工作，电脑还改变了我们交流、娱乐甚至学习的方式。⟧"
+Unit 3,spare,/speə(r)/,adj. 空闲的；备用的；v. 抽出；拨出,"⟦After that, Mr Guo often spared some time to help me.⟧⟦从那以后，郭老师经常抽出时间帮助我。⟧⟦They organized a lot of activities for me in my spare time.⟧⟦他们在我的空闲时间为我组织了很多活动。⟧"
+Unit 3,spare time,,空闲时间,"⟦Besides singing, how do you spend your spare time?⟧⟦除了唱歌，你空闲时间还做什么？⟧⟦They organized a lot of activities for me in my spare time.⟧⟦他们在我的空闲时间为我组织了很多活动。⟧"
+Unit 3,pleasure,/ˈpleʒə(r)/,n. 乐事；愉快；荣幸,"⟦Thank you, it's a pleasure to be here.⟧⟦谢谢，很荣幸来到这里。⟧⟦Reading brings me so much pleasure that it has become one of my primary joys in life.⟧⟦阅读给我带来很多快乐，已成为我生活中主要的乐趣之一。⟧"
+Unit 3,have in common,,有共同之处,
+Unit 3,appearance,/əˈpɪərəns/,n. 外表；露面,"⟦We shouldn't judge people by their appearance.⟧⟦我们不应该以貌取人。⟧⟦Getting enough B12 can help protect your memory, energy and appearance.⟧⟦摄入足够的维生素B12有助于保护你的记忆力、精力和外表。⟧"
+Unit 3,personality,/ˌpɜːsəˈnæləti/,n. 性格；品质,⟦She has a friendly personality and everyone likes her.⟧⟦她性格友善，大家都喜欢她。⟧⟦Friends with different personalities can learn a lot from each other.⟧⟦性格不同的朋友可以互相学到很多。⟧
+Unit 3,serious,/ˈsɪəriəs/,adj. 严肃的；严重的,"⟦He is as serious as me.⟧⟦他和我一样严肃。⟧⟦When Bob was 40, he got a serious illness and became blind.⟧⟦鲍勃四十岁时得了一场重病，双目失明。⟧"
+Unit 3,strength,/streŋθ/,n. 优势；力量,"⟦Everyone has his or her own strengths and weaknesses.⟧⟦每个人都有自己的长处和短处。⟧⟦On the outside, life may knock you down, but inside you have courage, ideas, and strength.⟧⟦表面上，生活可能把你击倒，但你内心有勇气、想法和力量。⟧"
+Unit 3,slim,/slɪm/,adj. 苗条的；薄的,"⟦She is as slim as me.⟧⟦她和我一样苗条。⟧⟦The book is quite slim, so you can finish it in a day.⟧⟦这本书挺薄的，你一天就能读完。⟧"
+Unit 3,fact,/fækt/,n. 事实；现实,"⟦In fact, around the world, people eat 5 billion pizzas every year!⟧⟦事实上，全世界的人每年要吃掉50亿个比萨！⟧⟦In fact, we should be thankful for brakes in life.⟧⟦事实上，我们应该感谢生活中的“刹车”。⟧"
+Unit 3,population,/ˌpɒpjuˈleɪʃn/,n. 人口,⟦China has a large population.⟧⟦中国人口众多。⟧⟦The population of the city is growing fast.⟧⟦这座城市的人口增长很快。⟧
+Unit 3,km,/ˈkɪləmiːtə(r); kɪˈlɒmɪtə(r)/,千米；公里,"⟦It's about 10 km from my home to the city centre.⟧⟦从我家到市中心大约10千米。⟧⟦The Yellow River is about 5,464 km long.⟧⟦黄河长约5464千米。⟧"
+Unit 3,average,/ˈævərɪdʒ/,adj. 平均的；平常的；n. 平均数；平均水准,⟦The average height of the students in our class is 1.6 metres.⟧⟦我们班学生的平均身高是1.6米。⟧⟦The temperature on Mars is about -63℃ on average.⟧⟦火星上的平均温度约为零下63摄氏度。⟧
+Unit 3,rainfall,/ˈreɪnfɔːl/,n. 降雨量,"⟦There is less rainfall in the north than in the south.⟧⟦北方的降雨量比南方少。⟧⟦In 2025, northern China had far more rainfall than usual.⟧⟦2025年，中国北方的降雨量比往年多得多。⟧"
+Unit 3,per,/pə(r); pɜː(r)/,prep. 每,"⟦In fact, without their work, about 80 per cent of the plants in the world cannot grow.⟧⟦事实上，没有它们的工作，世界上大约80%的植物都无法生长。⟧⟦This large machine often uses more than 700 watts per hour.⟧⟦这台大机器每小时通常要耗电700多瓦。⟧"
+Unit 3,mm,/ˈmɪlimiːtə(r)/,毫米,"⟦""Mm, the familiar taste of home!"" said Mum.⟧⟦“嗯，熟悉的家乡味道！”妈妈说。⟧⟦Mm, this soup smells really good.⟧⟦嗯，这汤闻起来真香。⟧"
+Unit 3,pleasant,/ˈpleznt/,adj. 宜人的；友好的,⟦Guangzhou has a pleasant temperature in January.⟧⟦广州一月份的气温宜人。⟧⟦It has top teachers and pleasant environment.⟧⟦它有一流的老师和宜人的环境。⟧
+Unit 3,forum,/ˈfɔːrəm/,n. 论坛；讨论会,⟦Students posted their ideas on the school forum.⟧⟦学生们把自己的想法发到了学校论坛上。⟧⟦We had a forum on how to make friends.⟧⟦我们开了一个关于如何交朋友的讨论会。⟧
+Unit 3,difference,/ˈdɪfrəns/,n. 差异,⟦How can we benefit from each other's similarities and differences?⟧⟦我们怎样才能从彼此的相同和不同之处获益？⟧⟦Every small action can make a big difference.⟧⟦每一个小小的行动都能带来很大的改变。⟧
+Unit 3,alike,/əˈlaɪk/,adj. 相像的；adv. 相似地,"⟦Some people think that friends should be alike, but some other people think that friends should be different.⟧⟦有些人认为朋友应该相似，但另一些人认为朋友应该不同。⟧⟦The twins look alike, but they have different hobbies.⟧⟦这对双胞胎长得很像，但爱好不同。⟧"
+Unit 3,mirror,/ˈmɪrə(r)/,n. 镜子,"⟦I think a good friend is like a mirror.⟧⟦我认为好朋友就像一面镜子。⟧⟦Some students drew using mirrors, while others worked from photos.⟧⟦一些学生对着镜子画画，另一些则照着照片画。⟧"
+Unit 3,interest,/ˈintrəst; ˈɪntrest/,n. 业余爱好；兴趣；v. 使感兴趣,⟦We often hang out together because we have similar hobbies and interests.⟧⟦我们经常一起玩，因为我们有相似的爱好和兴趣。⟧⟦The persons who take an interest in plants and animals.⟧⟦对植物和动物感兴趣的人。⟧
+Unit 3,novel,/ˈnɒvl/,n. 小说,"⟦Fu Xing is reading a novel by a famous Chinese writer.⟧⟦付星在读一位中国著名作家写的小说。⟧⟦There are so many famous characters in British plays, novels and poetry.⟧⟦英国的戏剧、小说和诗歌中有许多著名的人物。⟧"
+Unit 3,sense,/sens/,n. 理解力；感觉；v. 意识到；感觉到,⟦She has a great sense of humour too.⟧⟦她也很有幽默感。⟧⟦You should always try to describe something using the five senses.⟧⟦你应该总是尝试用五种感官去描述事物。⟧
+Unit 3,humour,/ˈhjuːmə(r)/,n. 幽默；幽默感,⟦She has a great sense of humour too.⟧⟦她也很有幽默感。⟧⟦His humour always makes us laugh.⟧⟦他的幽默总是逗得我们哈哈大笑。⟧
+Unit 3,thanks to,,归功于；由于；因为,"⟦Thanks to her, I am becoming more outgoing.⟧⟦多亏了她，我变得更外向了。⟧⟦Thanks to his parents, Cui doesn't need to take after-school training classes.⟧⟦多亏了他的父母，崔不需要上课外辅导班。⟧"
+Unit 3,opinion,/əˈpɪnjən/,n. 看法；意见,⟦What are Matt's and Diana's opinions about friends?⟧⟦马特和戴安娜对朋友有什么看法？⟧⟦I expect every member of the group to share their opinions.⟧⟦我希望小组的每个成员都分享自己的看法。⟧
+Unit 3,make a mistake,,犯错误,"⟦He is not afraid to give his opinion, especially when he thinks I am making a mistake.⟧⟦他不怕说出自己的看法，尤其是当他认为我在犯错的时候。⟧⟦It's OK to make a mistake, but we should learn from it.⟧⟦犯错没关系，但我们应该从中吸取教训。⟧"
+Unit 3,less,/les/,adj. 较少的；更少的；adv. 较少地；更少地；pron. 较少；更少,⟦Some scientists believe there will be less land to grow food.⟧⟦一些科学家认为可以种粮食的土地会越来越少。⟧⟦I made a new year's resolution to eat less fast food.⟧⟦我下了新年决心：少吃快餐。⟧
+Unit 3,straightforward,/ˌstreɪtˈfɔːwəd/,adj. 坦率的；简单的,"⟦I am less straightforward than he is, but I am glad to have an honest friend.⟧⟦我没有他那么直率，但我很高兴有一个诚实的朋友。⟧⟦The question is quite straightforward, so you can answer it quickly.⟧⟦这个问题很简单，你很快就能回答。⟧"
+Unit 3,honest,/ˈɒnɪst/,adj. 坦诚的；诚实的,⟦Why is Diana glad to have an honest friend?⟧⟦为什么戴安娜很高兴有一个诚实的朋友？⟧⟦Many brave soldiers and honest people were willing to follow him.⟧⟦许多勇敢的士兵和正直的人都愿意追随他。⟧
+Unit 3,direct,/dəˈrekt; daɪˈrekt/,adj. 率直的；直接的,⟦He is a direct person and always says what he thinks.⟧⟦他是个直率的人，总是有话直说。⟧⟦You can also call for direct and quick support.⟧⟦你也可以打电话获得直接而快速的帮助。⟧
+Unit 3,similarity,/ˌsɪməˈlærəti/,n. 相似之处,⟦What can similarities bring to a friendship?⟧⟦相同之处能给友谊带来什么？⟧⟦There are many similarities between the two friends.⟧⟦这两个朋友之间有很多相似之处。⟧
+Unit 3,friendship,/ˈfrendʃɪp/,n. 友谊；友情,"⟦What can differences bring to a friendship?⟧⟦不同之处能给友谊带来什么？⟧⟦Once that trust has gone, then a friendship is likely to break.⟧⟦一旦失去信任，友谊就可能破裂。⟧"
+Unit 3,metre,/ˈmiːtə(r)/,n. 米,"⟦Some bamboo can grow almost one metre in one day.⟧⟦有些竹子一天能长将近一米。⟧⟦It is one of the biggest bookstores in the world, covering 131,000 square metres.⟧⟦它是世界上最大的书店之一，占地13.1万平方米。⟧"
+Unit 3,prince,/prɪns/,n. 王子,⟦The Prince and the Pauper.⟧⟦《王子与贫儿》。⟧⟦The prince lived in a big palace.⟧⟦王子住在一座大宫殿里。⟧
+Unit 3,character,/ˈkærəktə(r)/,n. 人物；个性,"⟦Tom Sawyer is a famous character in Mark Twain's book.⟧⟦汤姆·索亚是马克·吐温书中的一个著名人物。⟧⟦There are so many famous characters in British plays, novels and poetry.⟧⟦英国的戏剧、小说和诗歌中有许多著名的人物。⟧"
+Unit 3,pauper,/ˈpɔːpə(r)/,n. 贫民；乞丐,⟦The Prince and the Pauper.⟧⟦《王子与贫儿》。⟧⟦The pauper had no money and nowhere to live.⟧⟦这个穷人没钱，也无处可住。⟧
+Unit 3,exchange,/ɪksˈtʃeɪndʒ/,v. & n. 交换,⟦They exchanged their lives by accident.⟧⟦他们意外地交换了彼此的生活。⟧⟦You can exchange ideas and experiences about music with each other.⟧⟦你们可以互相交流关于音乐的想法和经验。⟧
+Unit 3,accident,/ˈæksɪdənt/,n. 意外；（交通）事故,"⟦There will be more people in cities, but there will be fewer traffic accidents.⟧⟦城市里的人会更多，但交通事故会更少。⟧⟦But two years later, her father died in an accident.⟧⟦但两年后，她的父亲在一次事故中去世了。⟧"
+Unit 3,by accident,,偶然；意外地,⟦They exchanged their lives by accident.⟧⟦他们意外地交换了彼此的生活。⟧⟦I found my old photo by accident when I cleaned my room.⟧⟦打扫房间时我偶然发现了我的旧照片。⟧
+Unit 3,expect,/ɪkˈspekt/,v. 预料；期待,⟦People's lives were much harder than he expected.⟧⟦人们的生活比他预料的要艰难得多。⟧⟦I expect every member of the group to share their opinions.⟧⟦我希望小组的每个成员都分享自己的看法。⟧
+Unit 3,silver,/ˈsɪlvə(r)/,adj. 银色的；n. 银,⟦She helps me see the silver lining in difficult situations.⟧⟦她帮助我在困境中看到一线希望。⟧⟦My grandma gave me a silver ring.⟧⟦奶奶给了我一枚银戒指。⟧
+Unit 3,lining,/ˈlaɪnɪŋ/,n. 内衬,⟦She helps me see the silver lining in difficult situations.⟧⟦她帮助我在困境中看到一线希望。⟧⟦This coat has a warm lining.⟧⟦这件外套有一层保暖的内衬。⟧
+Unit 3,silver lining,,一线光明,⟦She helps me see the silver lining in difficult situations.⟧⟦她帮助我在困境中看到一线希望。⟧⟦Every cloud has a silver lining.⟧⟦黑暗中总有一线光明。⟧
+Unit 3,situation,/ˌsɪtʃuˈeɪʃn/,n. 情况；状况,⟦She helps me see the silver lining in difficult situations.⟧⟦她帮助我在困境中看到一线希望。⟧⟦How can family and friends help you in social situations?⟧⟦在社交场合中，家人和朋友怎样能帮助你？⟧
+Unit 3,care about,,关心；担心,⟦I know she cares about me because she's always there to listen.⟧⟦我知道她关心我，因为她总是在倾听我。⟧⟦The day calls on people to care about their health.⟧⟦这一天号召人们关注自己的健康。⟧
+Unit 3,reach,/riːtʃ/,v. 伸手；到达,"⟦""A true friend reaches for your hand and touches your heart.""⟧⟦“真正的朋友会伸手拉住你，触动你的心。”⟧⟦When he finally reached the last place, everyone cheered loudly.⟧⟦当他终于到达最后一站时，大家大声欢呼。⟧"
+Unit 3,reach for,,伸手触碰,"⟦""A true friend reaches for your hand and touches your heart.""⟧⟦“真正的朋友会伸手拉住你，触动你的心。”⟧⟦He reached for the book on the top shelf.⟧⟦他伸手去够书架顶层的那本书。⟧"
+Unit 3,touch,/tʌtʃ/,v. 触动；触碰,"⟦""A true friend reaches for your hand and touches your heart.""⟧⟦“真正的朋友会伸手拉住你，触动你的心。”⟧⟦The most touching part is that her dumplings bring neighbors together.⟧⟦最感人的是她的饺子让邻居们聚在了一起。⟧"
+Unit 3,lend a hand,,帮助（某人）,"⟦We are always ready to help each other by lending a hand.⟧⟦我们总是乐于互相帮助。⟧⟦However, when I ask some of them for help, they are unwilling to lend a hand.⟧⟦然而，当我向其中一些人求助时，他们却不愿意帮忙。⟧"
+Unit 3,Vancouver,/vænˈkuːvə(r)/,温哥华（加拿大城市）,⟦Vancouver is a beautiful city in Canada.⟧⟦温哥华是加拿大一座美丽的城市。⟧⟦Many people from China live and work in Vancouver.⟧⟦许多中国人在温哥华生活和工作。⟧
+Unit 4,moss,/mɒs/,n. 苔藓,"⟦Well, I think moss is one of the oldest plants.⟧⟦嗯，我认为苔藓是最古老的植物之一。⟧⟦Xi'an saw rain for about 40 straight days and as a result, moss and mushrooms appeared on the ancient City Wall.⟧⟦西安连续下了约40天雨，结果古城墙上长出了苔藓和蘑菇。⟧"
+Unit 4,redwood,/ˈredwʊd/,n. 红杉；红木,"⟦The redwood tree, right?⟧⟦是红杉树，对吧？⟧⟦Redwood trees are some of the tallest trees in the world.⟧⟦红杉是世界上最高的树种之一。⟧"
+Unit 4,cheetah,/ˈtʃiːtə/,n. 猎豹,⟦The cheetah runs the fastest among all land animals.⟧⟦猎豹是所有陆地动物中跑得最快的。⟧⟦A cheetah can run as fast as a car.⟧⟦猎豹能跑得和汽车一样快。⟧
+Unit 4,folding,/ˈfəʊldɪŋ/,adj. 折叠式的；可折叠的,⟦It's a folding fan.⟧⟦这是一把折扇。⟧⟦We took some folding chairs to the park.⟧⟦我们带了几把折叠椅去公园。⟧
+Unit 4,folding fan,,折扇,⟦What does Ella see on the folding fan?⟧⟦埃拉在折扇上看到了什么？⟧⟦My grandpa likes to use a folding fan in summer.⟧⟦我爷爷夏天喜欢用折扇。⟧
+Unit 4,bamboo,/ˌbæmˈbuː/,n. 竹；竹子,"⟦I think the most useful plant in the world is bamboo.⟧⟦我认为世界上最有用的植物是竹子。⟧⟦Before paper was invented, people used things like bamboo or animal skins to write on.⟧⟦在纸发明之前，人们在竹子或兽皮之类的东西上写字。⟧"
+Unit 4,yeah,/jeə/,interj. 是的；对,"⟦Yeah, I went with my family.⟧⟦是啊，我和家人一起去的。⟧⟦""Yeah, it's become my favourite time of the day.""⟧⟦“是啊，这已成为我一天中最喜欢的时光。”⟧"
+Unit 4,popular,/ˈpɒpjələ(r)/,adj. 广受欢迎的；流行的,⟦What is the most popular food or dish in your region?⟧⟦你们地区最受欢迎的食物或菜肴是什么？⟧⟦The video became very popular and received over 12 million likes.⟧⟦这段视频非常火，获得了一千两百多万个赞。⟧
+Unit 4,goodness,/ˈɡʊdnəs/,n. 美德；营养,⟦It's a symbol of goodness in Chinese culture.⟧⟦在中国文化中它是美德的象征。⟧⟦Fruit and vegetables are full of goodness.⟧⟦水果和蔬菜富含营养。⟧
+Unit 4,tool,/tuːl/,n. 工具；手段,⟦People can use it to build houses and make tools and instruments.⟧⟦人们可以用它盖房子，制作工具和乐器。⟧⟦They tried many times and created a tool called Soapen.⟧⟦他们试了很多次，制作出一种叫Soapen的工具。⟧
+Unit 4,actually,/ˈæktʃuəli/,adv. 实际上；居然,"⟦Actually we eat bamboo shoots too.⟧⟦其实我们也吃竹笋。⟧⟦However, the idea that they are ""swimmers"" is actually a mistake.⟧⟦然而，认为它们是“游泳者”的想法其实是错误的。⟧"
+Unit 4,shoot,/ʃuːt/,n. 幼苗；嫩芽；v. (shot /ʃɒt/) 开（枪）；射击,⟦Actually we eat bamboo shoots too.⟧⟦其实我们也吃竹笋。⟧⟦New shoots appear on the trees in spring.⟧⟦春天树上长出了新芽。⟧
+Unit 4,appear,/əˈpɪə(r)/,v. 出现；看来好像,"⟦Ginkgo trees first appeared over 200 million years ago.⟧⟦银杏树最早出现在两亿多年前。⟧⟦Suddenly, three boys in his neighborhood appeared.⟧⟦突然，他家附近的三个男孩出现了。⟧"
+Unit 4,feel free,,可以随便做某事,⟦Please feel free to ask me any questions you have.⟧⟦有任何问题请随时问我。⟧⟦Feel free to call me if you need any help.⟧⟦如果需要帮助，随时给我打电话。⟧
+Unit 4,land,/lænd/,n. 陆地；土地；v. 降落；着陆,⟦The biggest land animal in the world is the African elephant.⟧⟦世界上最大的陆地动物是非洲象。⟧⟦Land on the front half of your feet to protect the knees.⟧⟦用前脚掌着地以保护膝盖。⟧
+Unit 4,African,/ˈæfrɪkən/,adj. 非洲的；非洲人的；n. 非洲人,⟦The biggest land animal in the world is the African elephant.⟧⟦世界上最大的陆地动物是非洲象。⟧⟦Many African countries are rich in wild animals.⟧⟦许多非洲国家有丰富的野生动物。⟧
+Unit 4,rose,/rəʊz/,n. 玫瑰；蔷薇,⟦My mum grows red roses in the garden.⟧⟦我妈妈在花园里种了红玫瑰。⟧⟦The rose is a symbol of love.⟧⟦玫瑰是爱的象征。⟧
+Unit 4,peony,/ˈpiːəni/,n. 牡丹；芍药,"⟦The peony is the city flower of Luoyang.⟧⟦牡丹是洛阳的市花。⟧⟦Every April, many people go to Luoyang to see the peonies.⟧⟦每年四月，很多人去洛阳赏牡丹。⟧"
+Unit 4,lotus,/ˈləʊtəs/,n. 莲花,"⟦There are lots of lotus flowers in the lake in summer.⟧⟦夏天湖里开满了荷花。⟧⟦With the help of the magic lotus lantern, San Sheng Mu beat her brother.⟧⟦在神奇宝莲灯的帮助下，三圣母打败了她的哥哥。⟧"
+Unit 4,butterfly,/ˈbʌtəflaɪ/,n. 蝴蝶,"⟦What do you know about the connection between humans and other insects, such as ants and butterflies?⟧⟦关于人类和蚂蚁、蝴蝶等其他昆虫之间的联系，你知道些什么？⟧⟦A butterfly begins life as an egg.⟧⟦蝴蝶的生命从一颗卵开始。⟧"
+Unit 4,wing,/wɪŋ/,n. 翅膀；翼,⟦Billy heard fast-moving wings come into his building and go straight to the water bowl.⟧⟦比利听到快速扇动的翅膀飞进他的楼里，直奔水碗而去。⟧⟦Bees have two pairs of wings while hoverflies have only one pair.⟧⟦蜜蜂有两对翅膀，而食蚜蝇只有一对。⟧
+Unit 4,frog,/frɒɡ/,n. 蛙；青蛙,"⟦You may not realize it, but frogs play an important role in our ecosystem.⟧⟦你可能没有意识到，但青蛙在我们的生态系统中起着重要作用。⟧⟦Some desert frogs dig underground holes during the hot, dry season.⟧⟦一些沙漠蛙在炎热干燥的季节会在地下挖洞。⟧"
+Unit 4,up to,,接近；直到,⟦Some could stand up to three metres tall and weigh up to 860 kg.⟧⟦有的能站到三米高，重达860千克。⟧⟦They go to sleep for up to six months.⟧⟦它们一睡可长达六个月。⟧
+Unit 4,weigh,/weɪ/,v. 有……重；称重量,⟦It can weigh as much as 200 tons.⟧⟦它可以重达200吨。⟧⟦About one out of ten teenagers weighs more than they should.⟧⟦大约十分之一的青少年体重超标。⟧
+Unit 4,kg,,千克；公斤,⟦Some could stand up to three metres tall and weigh up to 860 kg.⟧⟦有的能站到三米高，重达860千克。⟧⟦The baby panda weighed only about 0.1 kg when it was born.⟧⟦这只熊猫幼崽刚出生时只有大约0.1千克重。⟧
+Unit 4,ginkgo,/ˈɡɪŋkəʊ/,n. 银杏,⟦Ginkgo trees first appeared over 200 million years ago.⟧⟦银杏树最早出现在两亿多年前。⟧⟦The leaves of the ginkgo tree turn yellow in autumn.⟧⟦银杏树的叶子在秋天变黄。⟧
+Unit 4,believe,/bɪˈliːv/,v. 相信；认为有可能,"⟦Others believe we will learn more about strange aliens and other worlds.⟧⟦另一些人认为我们会更多地了解奇怪的外星人和其他星球。⟧⟦Believing in yourself is important, but you have to earn it.⟧⟦相信自己很重要，但你必须靠努力赢得这份自信。⟧"
+Unit 4,province,/ˈprɒvɪns/,n. 省份,"⟦Zhengzhou is the capital of Henan Province.⟧⟦郑州是河南省的省会。⟧⟦Zheng Qinwen was born on October 8, 2002 in Hubei Province.⟧⟦郑钦文2002年10月8日出生于湖北省。⟧"
+Unit 4,take a walk,,散步,"⟦My parents take a walk in the park after dinner.⟧⟦我父母晚饭后在公园散步。⟧⟦One day, Andy was taking a walk and happened to pass by a charming farm.⟧⟦一天，安迪在散步，碰巧经过一个迷人的农场。⟧"
+Unit 4,connect,/kəˈnekt/,v. 关联；连接,"⟦But can you give me an example of how they are connected?⟧⟦但你能举个例子说明它们是怎样联系在一起的吗？⟧⟦In many cases, the team doesn't directly connect with the families.⟧⟦在很多情况下，这个团队并不直接和这些家庭联系。⟧"
+Unit 4,connected,/kəˈnektɪd/,adj. 连接的；相关的,"⟦At this moment you realize people, plants, and animals are all connected.⟧⟦此刻你会意识到，人、植物和动物都是相互联系的。⟧⟦And it can make people feel happy and connected to others.⟧⟦它能让人感到快乐，并与他人建立联系。⟧"
+Unit 4,be connected with,,与……相连；与……有关联,
+Unit 4,without,/wɪˈðaʊt/,prep. 没有；缺乏,⟦Take care of animals and plants because we cannot live without them.⟧⟦要爱护动植物，因为我们离不开它们。⟧⟦It is a fun way to say hello without even touching!⟧⟦这是一种不用接触就能打招呼的有趣方式！⟧
+Unit 4,imagine,/ɪˈmædʒɪn/,v. 想象；猜想,"⟦For one thing, science fiction gives us a chance to imagine what our future will be like.⟧⟦一方面，科幻小说给了我们想象未来会是什么样子的机会。⟧⟦Have you ever imagined a robot washing your hair for you?⟧⟦你想象过机器人帮你洗头吗？⟧"
+Unit 4,honey,/ˈhʌni/,n. 蜂蜜；（爱称）亲爱的,"⟦In order to store honey, they create honeycombs.⟧⟦为了储存蜂蜜，它们建造了蜂巢。⟧⟦Karl asked gently, ""Honey, how is the hiking plan going?""⟧⟦卡尔温柔地问：“亲爱的，远足计划进行得怎么样了？”⟧"
+Unit 4,disappointed,/ˌdɪsəˈpɔɪntɪd/,adj. 失望的；沮丧的,⟦I was disappointed when I didn't win the game.⟧⟦我没赢得比赛，很失望。⟧⟦Why was Alia disappointed?⟧⟦阿莉娅为什么失望？⟧
+Unit 4,connection,/kəˈnekʃn/,n. 联系；连接,"⟦How do you understand the connection between plants, animals, and people?⟧⟦你怎样理解植物、动物和人之间的联系？⟧⟦Making connections is one of human's basic needs.⟧⟦与他人建立联系是人类的基本需求之一。⟧"
+Unit 4,pollination,/ˌpɒləˈneɪʃn/,n. 授粉,"⟦Bees are very hard-working animals, and their greatest work is pollination.⟧⟦蜜蜂是非常勤劳的动物，它们最伟大的工作就是授粉。⟧⟦Many fruits cannot grow without pollination.⟧⟦没有授粉，许多水果就长不出来。⟧"
+Unit 4,pollen,/ˈpɒlən/,n. 花粉,"⟦As they fly from one flower to another, they take pollen with them.⟧⟦当它们从一朵花飞到另一朵花时，就把花粉带了过去。⟧⟦Bees carry pollen on their legs.⟧⟦蜜蜂用腿携带花粉。⟧"
+Unit 4,action,/ˈækʃn/,n. 行动；行为,⟦This action helps plants grow.⟧⟦这一行为有助于植物生长。⟧⟦What lesson can be learned from George's actions in the story?⟧⟦从故事中乔治的行为中可以学到什么道理？⟧
+Unit 4,in fact,,确切地说；实际上,"⟦In fact, around the world, people eat 5 billion pizzas every year!⟧⟦事实上，全世界的人每年要吃掉50亿个比萨！⟧⟦But in fact, the hot water most probably freezes first.⟧⟦但实际上，很可能是热水先结冰。⟧"
+Unit 4,per cent,/pə ˈsent/,n. 百分之……；adj. & adv. 每一百中,"⟦In fact, without their work, about 80 per cent of the plants in the world cannot grow.⟧⟦事实上，没有它们的工作，世界上大约80%的植物都无法生长。⟧⟦About 60 per cent of the students in our class walk to school.⟧⟦我们班大约60%的学生步行上学。⟧"
+Unit 4,for this reason,,出于这个原因,"⟦For this reason, many scientists believe that bees are the most important animals on this planet.⟧⟦因此，许多科学家认为蜜蜂是这个星球上最重要的动物。⟧⟦For this reason, the ICRC began its education program in 2017.⟧⟦出于这个原因，红十字国际委员会于2017年启动了教育项目。⟧"
+Unit 4,planet,/ˈplænɪt/,n. 行星,⟦Bees play an important part in the ecosystem of our planet.⟧⟦蜜蜂在我们星球的生态系统中发挥着重要作用。⟧⟦Unlock the secrets of this beautiful planet!⟧⟦揭开这颗美丽星球的秘密！⟧
+Unit 4,in order to,,为了；以便,"⟦In order to store honey, they create honeycombs.⟧⟦为了储存蜂蜜，它们建造了蜂巢。⟧⟦She makes good use of her time in order to improve her performance.⟧⟦她充分利用时间来提高自己的成绩。⟧"
+Unit 4,store,/stɔː(r)/,v. 贮存；存储；n. 百货商店；商店,"⟦In order to store honey, they create honeycombs.⟧⟦为了储存蜂蜜，它们建造了蜂巢。⟧⟦To solve this, scientists are developing better systems to store more energy.⟧⟦为了解决这个问题，科学家们正在研发更好的系统来储存更多能量。⟧"
+Unit 4,honeycomb,/ˈhʌnikəʊm/,n. 蜂巢,"⟦In order to store honey, they create honeycombs.⟧⟦为了储存蜂蜜，它们建造了蜂巢。⟧⟦In a bee's honeycomb, the six-sided shape is repeated many times.⟧⟦在蜂巢中，六边形重复出现了很多次。⟧"
+Unit 4,communicate,/kəˈmjuːnɪkeɪt/,v. 交流；沟通,⟦Another interesting thing about bees is how they communicate.⟧⟦关于蜜蜂另一件有趣的事是它们怎样交流。⟧⟦I think communicating with each other is a better way.⟧⟦我认为相互沟通是更好的办法。⟧
+Unit 4,play a part,,（在……中）起作用；参与某事,⟦Bees play an important part in the ecosystem of our planet.⟧⟦蜜蜂在我们星球的生态系统中发挥着重要作用。⟧⟦Everyone can play a part in protecting the environment.⟧⟦每个人都可以为保护环境出一份力。⟧
+Unit 4,ecosystem,/ˈiːkəʊsɪstəm/,n. 生态系统,"⟦You may not realize it, but frogs play an important role in our ecosystem.⟧⟦你可能没有意识到，但青蛙在我们的生态系统中起着重要作用。⟧⟦Studies show that man-made light is changing ocean ecosystems.⟧⟦研究表明，人造光正在改变海洋生态系统。⟧"
+Unit 4,protect,/prəˈtekt/,v. 保护；防护,"⟦Blue whales play an important role in our world, so we must protect them.⟧⟦蓝鲸在我们的世界中起着重要作用，所以我们必须保护它们。⟧⟦The villagers agreed to continue their efforts to protect the forest.⟧⟦村民们同意继续努力保护森林。⟧"
+Unit 4,importance,/ɪmˈpɔːtns/,n. 重要性,⟦We all know the importance of good sleep.⟧⟦我们都知道良好睡眠的重要性。⟧⟦He taught people the importance of a healthy diet and a good lifestyle.⟧⟦他教给人们健康饮食和良好生活方式的重要性。⟧
+Unit 4,title,/ˈtaɪtl/,n. 标题；题目；名称,⟦Can you give another title for the text?⟧⟦你能给这篇课文另起一个标题吗？⟧⟦Which of the following is the best title for the text?⟧⟦下面哪一项是这篇文章的最佳标题？⟧
+Unit 4,human,/ˈhjuːmən/,n. 人；adj. 人的；人类的,"⟦Humans will have more challenging jobs and do creative work.⟧⟦人类将会有更具挑战性的工作，从事创造性劳动。⟧⟦For example, birds can see red more easily than humans can.⟧⟦例如，鸟类比人类更容易看到红色。⟧"
+Unit 4,ant,/ænt/,n. 蚂蚁,⟦The ant and the grasshopper were in the farmer's field.⟧⟦蚂蚁和蚱蜢在农夫的田里。⟧⟦It'll be sunny if ants move to higher places.⟧⟦如果蚂蚁搬到高处，天就会放晴。⟧
+Unit 4,be home to,,有……栖息；是……的家乡,
+Unit 4,happiness,/ˈhæpinəs/,n. 幸福；快乐,⟦Cooking brings us happiness and love.⟧⟦烹饪给我们带来快乐和爱。⟧⟦The tree spread happiness to everyone around it.⟧⟦这棵树把快乐传给了周围的每一个人。⟧
+Unit 4,disappoint,/ˌdɪsəˈpɔɪnt/,v. 使失望；使破灭,⟦I'll work hard and I won't disappoint you.⟧⟦我会努力的，不会让你失望。⟧⟦Losing can be disappointing and sad.⟧⟦输了可能会让人失望和难过。⟧
+Unit 4,mushroom,/ˈmʌʃrʊm/,n. 蘑菇；伞菌,⟦There are some mushrooms in the forest after the rain.⟧⟦雨后森林里长出了一些蘑菇。⟧⟦Why does the writer mention the moss and mushrooms in Paragraph 1?⟧⟦作者为什么在第一段提到苔藓和蘑菇？⟧
+Unit 4,ton,/tʌn/,n. 吨,⟦A blue whale can eat around four tons of these a day.⟧⟦一头蓝鲸一天能吃掉大约四吨这种食物。⟧⟦But triticale can produce 3 to 4 tons of grain per mu in its first year.⟧⟦但小黑麦第一年每亩能产三到四吨粮食。⟧
+Unit 4,role,/rəʊl/,n. 作用；职能；角色,"⟦Blue whales play an important role in our world, so we must protect them.⟧⟦蓝鲸在我们的世界中起着重要作用，所以我们必须保护它们。⟧⟦Reading plays an important role in my English learning.⟧⟦阅读在我的英语学习中起着重要作用。⟧"
+Unit 4,play a role,,在……中发挥作用；扮演角色,"⟦According to the text, listening plays an important role in a conversation.⟧⟦根据课文，倾听在交谈中起着重要作用。⟧⟦Reading plays an important role in my English learning.⟧⟦阅读在我的英语学习中起着重要作用。⟧"
+Unit 4,pea,/piː/,n. 豌豆,"⟦The smallest frogs are about the size of a pea, while larger ones can grow as big as a human hand.⟧⟦最小的青蛙只有一粒豌豆那么大，而大一些的能长到人手那么大。⟧⟦My little brother doesn't like eating peas.⟧⟦我弟弟不喜欢吃豌豆。⟧"
+Unit 4,climate,/ˈklaɪmət/,n. 气候,⟦Will climate change be worse in the future?⟧⟦未来气候变化会更严重吗？⟧⟦A report said long time of climate change can do that.⟧⟦一份报告说，长期的气候变化会导致这种情况。⟧
+Unit 4,ocean,/ˈəʊʃn/,n. 大海；海洋,"⟦They eat a lot, but they eat some of the tiniest animals in the ocean.⟧⟦它们吃得很多，但吃的是海洋里最小的一些动物。⟧⟦Students could visit ancient cities and explore the ocean.⟧⟦学生们可以参观古城、探索海洋。⟧"
+Unit 4,except,/ɪkˈsept/,prep. 除……之外；除了,⟦Everyone went to the party except Tom.⟧⟦除了汤姆，大家都去了聚会。⟧⟦Almost everyone around me except my parents made me nervous.⟧⟦除了我父母，我身边几乎每个人都让我紧张。⟧
+Unit 4,tiny,/ˈtaɪni/,adj. 极小的；微小的,"⟦They eat a lot, but they eat some of the tiniest animals in the ocean.⟧⟦它们吃得很多，但吃的是海洋里最小的一些动物。⟧⟦Another time, I breathed in a tiny sculpture of a girl.⟧⟦还有一次，我把一个女孩的微型雕塑吸进了嘴里。⟧"
+Unit 4,lively,/ˈlaɪvli/,adj. 精力充沛的；生机勃勃的,⟦This food lasts for over a year and it helps to create a lively and healthy ecosystem.⟧⟦这些食物能维持一年多，有助于打造一个充满活力的健康生态系统。⟧⟦The pictures are bright and lively and your children will love it.⟧⟦图画明亮生动，你的孩子们会喜欢的。⟧
+Unit 4,the Arctic Ocean,/ˈɑːktɪk/,北冰洋,⟦The Arctic Ocean is the smallest ocean in the world.⟧⟦北冰洋是世界上最小的大洋。⟧⟦Polar bears live near the Arctic Ocean.⟧⟦北极熊生活在北冰洋附近。⟧
+Unit 5,pepper,/ˈpepə(r)/,n. 胡椒粉；菜椒,⟦Add salt and pepper.⟧⟦加盐和胡椒粉。⟧⟦Cook the green peppers in oil until soft.⟧⟦把青椒放进油里炒软。⟧
+Unit 5,cut up,,切碎；剁碎,"⟦First, cut up the onion and garlic.⟧⟦首先，把洋葱和大蒜切碎。⟧⟦Cut up the mint.⟧⟦把薄荷切碎。⟧"
+Unit 5,mix,/mɪks/,v. （使）混合；融合；调配；n. 混合；混杂；混合料,"⟦Now, add the milk and butter to the potatoes, and mix.⟧⟦现在，把牛奶和黄油加到土豆里，搅拌均匀。⟧⟦It mixes traditional culture and modern technology in a creative way.⟧⟦它以创新的方式融合了传统文化和现代科技。⟧"
+Unit 5,bake,/beɪk/,v. 烘焙,"⟦My mum often bakes bread at home.⟧⟦我妈妈常在家烤面包。⟧⟦Every day, Emma would bake more than she could sell.⟧⟦每天，埃玛烤的面包都比她能卖掉的多。⟧"
+Unit 5,oven,/ˈʌvn/,n. 烤箱；烤炉,⟦Place the pan in the oven and cook for 45 minutes.⟧⟦把烤盘放进烤箱里烤45分钟。⟧⟦She had just taken apple pies out of the oven.⟧⟦她刚把苹果派从烤箱里拿出来。⟧
+Unit 5,pour into,,将……倒入……,
+Unit 5,flour,/ˈflaʊə(r)/,n. 面粉,"⟦You need flour, water and eggs to make noodles.⟧⟦做面条需要面粉、水和鸡蛋。⟧⟦Mix the flour with some warm water.⟧⟦把面粉和一些温水混合。⟧"
+Unit 5,boil,/bɔɪl/,v. 煮沸；烧开；n. 沸腾；沸点,"⟦Next, put the potatoes in the pot and boil them until they are soft.⟧⟦接着，把土豆放进锅里煮软。⟧⟦When the water boils, cover the pot with a lid and turn off the heat.⟧⟦水开了以后，盖上锅盖，关火。⟧"
+Unit 5,butter,/ˈbʌtə(r)/,n. 黄油,"⟦Get one tablespoon of butter and half a cup of milk.⟧⟦准备一汤匙黄油和半杯牛奶。⟧⟦""How good these will be with my bread and butter,"" thought George.⟧⟦“这些配上我的黄油面包该多好啊。”乔治想。⟧"
+Unit 5,cheese,/tʃiːz/,n. 奶酪；干酪,"⟦They put cheese and olive oil on bread.⟧⟦他们在面包上放奶酪和橄榄油。⟧⟦In the 1700s, a pizza with tomato sauce and cheese became popular in Naples, Italy.⟧⟦18世纪，一种加番茄酱和奶酪的比萨在意大利那不勒斯流行起来。⟧"
+Unit 5,cut in,,将……切成……,
+Unit 5,tablespoon,/ˈteɪblspuːn/,n. 一汤匙（的量）；餐匙；汤匙,⟦Get one tablespoon of butter and half a cup of milk.⟧⟦准备一汤匙黄油和半杯牛奶。⟧⟦Add two tablespoons of sugar to the milk.⟧⟦往牛奶里加两汤匙糖。⟧
+Unit 5,mash,/mæʃ/,v. 捣烂；捣碎,⟦Mash the potatoes with a spoon.⟧⟦用勺子把土豆捣成泥。⟧⟦Let's make some mashed potatoes for lunch.⟧⟦我们午饭做点土豆泥吧。⟧
+Unit 5,mashed potatoes,/mæʃt/,土豆泥,⟦Let's make some mashed potatoes for lunch.⟧⟦我们午饭做点土豆泥吧。⟧⟦How do we make mashed potatoes?⟧⟦我们怎样做土豆泥？⟧
+Unit 5,stir-fry,/ˈstɜːfraɪ/,v. 翻炒；炒；煸,⟦How about stir-fried eggs and tomatoes?⟧⟦西红柿炒鸡蛋怎么样？⟧⟦Stir-fry for one minute.⟧⟦翻炒一分钟。⟧
+Unit 5,do with,,处理,⟦What should we do with the tomatoes and eggs?⟧⟦我们该怎么处理西红柿和鸡蛋？⟧⟦What can you do with the things you no longer want?⟧⟦你能怎样处理不再需要的东西？⟧
+Unit 5,bowl,/bəʊl/,n. 碗；钵；盆,"⟦Next, mix the eggs in a bowl.⟧⟦接下来，在碗里把鸡蛋搅匀。⟧⟦Finally, they pretend to put it in a bowl.⟧⟦最后，他们假装把它放进碗里。⟧"
+Unit 5,heat,/hiːt/,v. 加热；变热；n. 热；温度；炎热天气,"⟦Then, heat some oil in a pan and add the eggs to it.⟧⟦然后，在锅里把油烧热，再把鸡蛋加进去。⟧⟦If you heat the lacquer and add colors, it becomes colorful.⟧⟦如果把漆加热并加入颜色，它就会变得五彩缤纷。⟧"
+Unit 5,oil,/ɔɪl/,n. 食用油；石油；燃油,"⟦Then, heat some oil in a pan and add the eggs to it.⟧⟦然后，在锅里把油烧热，再把鸡蛋加进去。⟧⟦The oil-paper umbrella has a history of over 1,000 years in China.⟧⟦油纸伞在中国有一千多年的历史。⟧"
+Unit 5,pan,/pæn/,n. 平底锅；烤盘,⟦Place the pan in the oven and cook for 45 minutes.⟧⟦把烤盘放进烤箱里烤45分钟。⟧⟦Heat the pan before you put in the oil.⟧⟦放油之前先把锅烧热。⟧
+Unit 5,put back,,将……放回,
+Unit 5,simple,/ˈsɪmpl/,adj. 简单的；朴素的,"⟦Can you use the simple past tense to describe your holiday experiences?⟧⟦你能用一般过去时描述你的假期经历吗？⟧⟦It's such a simple habit, but the children aren't doing it.⟧⟦这是一个很简单的习惯，可孩子们却没有做到。⟧"
+Unit 5,ingredient,/ɪnˈɡriːdiənt/,n. 食材；成分,⟦And she kept the ingredients separate.⟧⟦她把食材分开放。⟧⟦Everyone can see the ingredients and change it to suit their taste.⟧⟦每个人都能看到食材，并根据自己的口味做调整。⟧
+Unit 5,instruction,/ɪnˈstrʌkʃn/,n. 用法说明；操作指南,"⟦Read the instructions before you use the machine.⟧⟦使用机器前先阅读使用说明。⟧⟦Follow the instructions carefully, and you'll make a delicious cake.⟧⟦仔细按照说明做，你就能做出美味的蛋糕。⟧"
+Unit 5,steamed fish,,清蒸鱼,⟦Steamed fish is my favourite dish.⟧⟦清蒸鱼是我最喜欢的菜。⟧⟦My dad made steamed fish for the Spring Festival dinner.⟧⟦爸爸为年夜饭做了清蒸鱼。⟧
+Unit 5,sour,/ˈsaʊə(r)/,adj. 酸的；有酸味的,⟦The apple is a little sour.⟧⟦这个苹果有点酸。⟧⟦Lemons taste sour.⟧⟦柠檬尝起来是酸的。⟧
+Unit 5,hot and sour soup,,酸辣汤,⟦Hot and sour soup is a popular dish in Henan.⟧⟦酸辣汤是河南一道很受欢迎的菜。⟧⟦Would you like a bowl of hot and sour soup?⟧⟦你想来一碗酸辣汤吗？⟧
+Unit 5,mess,/mes/,n. 脏乱；凌乱,⟦What a mess!⟧⟦真是一团糟！⟧⟦Vicky made a mess in her room.⟧⟦维基把她的房间弄得一团糟。⟧
+Unit 5,pretty,/ˈprɪti/,adj. 漂亮的；美丽的；adv. 相当；十分；非常,"⟦The flowers in the garden are pretty.⟧⟦花园里的花很漂亮。⟧⟦Jennifer was feeling pretty good, until she checked on Bouncy after break.⟧⟦珍妮弗感觉相当不错，直到课间休息后去看了看“蹦蹦”。⟧"
+Unit 5,Christmas,/ˈkrɪsməs/,n. 圣诞节,⟦Christmas is an important festival in many western countries.⟧⟦圣诞节是许多西方国家的重要节日。⟧⟦Mark once enjoyed driving around to admire Christmas lights.⟧⟦马克曾经喜欢开车四处欣赏圣诞彩灯。⟧
+Unit 5,pancake,/ˈpænkeɪk/,n. 烙饼；薄饼,⟦We had pancakes for breakfast this morning.⟧⟦今天早上我们早餐吃的是薄煎饼。⟧⟦My grandma makes the best pancakes.⟧⟦我奶奶做的煎饼最好吃。⟧
+Unit 5,dream,/driːm/,n. 梦想；梦；v. (dreamt /dremt/或dreamed) 做梦；梦见；梦想,"⟦Dream big, plan well, work hard, smile often, and good things will happen.⟧⟦心怀梦想，做好计划，努力工作，常带微笑，好事就会发生。⟧⟦For centuries, people have been dreaming of building lifelike machines.⟧⟦几个世纪以来，人们一直梦想着制造栩栩如生的机器。⟧"
+Unit 5,university,/ˌjuːnɪˈvɜːsəti/,n. （综合性）大学；高等学府,⟦My sister studies maths at university.⟧⟦我姐姐在大学学数学。⟧⟦A student from my university helped me on my first night.⟧⟦第一天晚上，我们大学的一名学生帮助了我。⟧
+Unit 5,go boating,,去划船,⟦Let's go boating on the lake!⟧⟦我们去湖上划船吧！⟧⟦We went boating in the park last Sunday.⟧⟦上周日我们在公园划船了。⟧
+Unit 5,memory,/ˈmeməri/,n. 回忆；记忆,"⟦One of my favourite memories is my grandmother's pumpkin pie.⟧⟦我最美好的回忆之一是奶奶做的南瓜派。⟧⟦Getting enough B12 can help protect your memory, energy and appearance.⟧⟦摄入足够的维生素B12有助于保护你的记忆力、精力和外表。⟧"
+Unit 5,visible,/ˈvɪzəbl/,adj. 看得见的；可见的,"⟦""Cooking is love made visible."" That is what my grandmother always told me.⟧⟦“烹饪是看得见的爱。”这是奶奶常对我说的话。⟧⟦The stars are not visible tonight because of the clouds.⟧⟦今晚有云，看不见星星。⟧"
+Unit 5,along with,,除……以外（还）；与……同样地,
+Unit 5,pumpkin,/ˈpʌmpkɪn/,n. 南瓜,"⟦One of my favourite memories is my grandmother's pumpkin pie.⟧⟦我最美好的回忆之一是奶奶做的南瓜派。⟧⟦In her hands, she held the same jar, and sure enough, an entire pumpkin sat inside it.⟧⟦她手里拿着同一个罐子，果然，里面装着一个完整的南瓜。⟧"
+Unit 5,pie,/paɪ/,n. 果馅饼；肉馅饼,"⟦Finally, let the pie cool for at least an hour before serving.⟧⟦最后，让派冷却至少一个小时再吃。⟧⟦She had just taken apple pies out of the oven.⟧⟦她刚把苹果派从烤箱里拿出来。⟧"
+Unit 5,warm up,,变暖和；（使）活跃起来；热身,⟦Her friendly kitchen was the perfect place to warm up and enjoy a taste of the changing seasons.⟧⟦她温馨的厨房是暖和身子、品尝四季变化滋味的绝佳地方。⟧⟦Let's warm up before we run.⟧⟦我们跑步之前先热热身吧。⟧
+Unit 5,cinnamon,/ˈsɪnəmən/,n. 肉桂皮；桂皮香料,"⟦Now, every time I smell cinnamon, I think of my grandmother's pumpkin pie.⟧⟦现在，每当我闻到肉桂的味道，我就会想起奶奶做的南瓜派。⟧⟦Add some cinnamon to make it smell nice.⟧⟦加一点肉桂让它闻起来更香。⟧"
+Unit 5,sweetness,/ˈswiːtnəs/,n. 甜；芬芳；愉悦,⟦I still remember the days when the smell of cinnamon filled the room with sweetness.⟧⟦我仍然记得那些日子，肉桂的香味让屋子里充满了甜蜜。⟧⟦I like the sweetness of the watermelon.⟧⟦我喜欢西瓜的甜味。⟧
+Unit 5,college,/ˈkɒlɪdʒ/,n. 学院；大学,"⟦When she was a college student in the US, she stayed with a host family.⟧⟦她在美国读大学时，住在一个寄宿家庭里。⟧⟦Now I want to study AI in college!⟧⟦现在我想在大学学人工智能！⟧"
+Unit 5,host,/həʊst/,n. 主人；东道主；v. 主办；主持（活动）,"⟦When she was a college student in the US, she stayed with a host family.⟧⟦她在美国读大学时，住在一个寄宿家庭里。⟧⟦My host family always had bread, potatoes and salad for meals.⟧⟦我的寄宿家庭吃饭总是吃面包、土豆和沙拉。⟧"
+Unit 5,hostess,/ˈhəʊstəs/,n. 女主人；女房东,"⟦At Thanksgiving, the hostess taught her how to make a pumpkin pie.⟧⟦感恩节时，女主人教她怎么做南瓜派。⟧⟦The next morning, I watched our hostess carefully.⟧⟦第二天早上，我仔细观察我们的女主人。⟧"
+Unit 5,recipe,/ˈresəpi/,n. 食谱；烹饪法,⟦What information should a recipe include?⟧⟦食谱应该包括哪些信息？⟧⟦Cooking Club is about learning new recipes and perfecting cooking skills.⟧⟦烹饪社是学习新菜谱、完善烹饪技巧的地方。⟧
+Unit 5,cream,/kriːm/,n. 奶油；护肤霜,"⟦Then, add the sugar, cinnamon, salt, pumpkin, and cream.⟧⟦然后，加入糖、肉桂、盐、南瓜和奶油。⟧⟦Once Erasto Mpemba, a school boy, was making ice cream in a cooking class.⟧⟦有一次，一个叫埃拉斯托·姆潘巴的学生在烹饪课上做冰激凌。⟧"
+Unit 5,crust,/krʌst/,n. 糕饼酥皮；面包皮,"⟦Next, pour the mixture into the pie crust.⟧⟦接下来，把混合好的馅料倒进派皮里。⟧⟦I like the crust of the bread.⟧⟦我喜欢吃面包皮。⟧"
+Unit 5,mixture,/ˈmɪkstʃə(r)/,n. 混合物；结合体,"⟦Next, pour the mixture into the pie crust.⟧⟦接下来，把混合好的馅料倒进派皮里。⟧⟦Pour the mixture onto a thin piece of cotton cloth on top of a dark bottle.⟧⟦把混合物倒在深色瓶子上的一块薄棉布上。⟧"
+Unit 5,least,/liːst/,adv. & pron. 最小；最少,⟦Each story should include at least five sentences.⟧⟦每个故事至少要包括五个句子。⟧⟦I can do exercise at least half an hour every day.⟧⟦我每天能锻炼至少半个小时。⟧
+Unit 5,at least,,至少,"⟦Finally, let the pie cool for at least an hour before serving.⟧⟦最后，让派冷却至少一个小时再吃。⟧⟦I can do exercise at least half an hour every day.⟧⟦我每天能锻炼至少半个小时。⟧"
+Unit 5,secret,/ˈsiːkrət/,n. 诀窍；秘密；adj. 秘密的；隐秘的,"⟦Grandmother taught me the secret to cooking: Cook with love.⟧⟦奶奶教给我烹饪的诀窍：用爱做饭。⟧⟦After she gave away my secrets, people started laughing at me.⟧⟦她泄露了我的秘密之后，人们开始嘲笑我。⟧"
+Unit 5,according to,/əˈkɔːdɪŋ/,根据；依照,"⟦According to the text, listening plays an important role in a conversation.⟧⟦根据课文，倾听在交谈中起着重要作用。⟧⟦What do we know about chipmunks according to the text?⟧⟦根据短文，我们对花栗鼠有哪些了解？⟧"
+Unit 5,whenever,/wenˈevə(r)/,adv. & conj. 每当；在任何……的时候,"⟦Whenever I go to my grandma's home, she cooks my favourite food.⟧⟦每次我去奶奶家，她都会做我最爱吃的饭。⟧⟦Whenever I felt down, he would cheer me up.⟧⟦每当我情绪低落时，他总会让我振作起来。⟧"
+Unit 5,item,/ˈaɪtəm/,n. 项目；条,"⟦This person designs clothes, shoes, or other items for people.⟧⟦这个人为人们设计衣服、鞋子或其他物品。⟧⟦In the Han Dynasty, popular lacquer items included boxes, plates, earrings, and masks and so on.⟧⟦汉代流行的漆器有盒子、盘子、耳环和面具等。⟧"
+Unit 5,spaghetti,/spəˈɡeti/,n. 意大利细面条,"⟦Then, cook the spaghetti until it is ready.⟧⟦然后，把意大利面煮熟。⟧⟦Finally, put the spaghetti on a plate and pour the beef and tomato sauce on top.⟧⟦最后，把意大利面盛到盘子里，浇上牛肉番茄酱。⟧"
+Unit 5,spoon,/spuːn/,n. 一勺的量；勺,⟦Add a spoon of sugar to the tea.⟧⟦在茶里加一勺糖。⟧⟦My job was to clean the silverware like chopsticks and spoons.⟧⟦我的工作是清洗筷子、勺子之类的餐具。⟧
+Unit 5,slice,/slaɪs/,n. 薄片；片；v. 把……切成薄片；切；割,⟦Put a slice of cheese on the bread.⟧⟦在面包上放一片奶酪。⟧⟦Cut a hole in the middle of each bread slice.⟧⟦在每片面包的中间切一个洞。⟧
+Unit 5,couple,/ˈkʌpl/,n. 夫妻；情侣；两人,⟦A young couple live next door.⟧⟦隔壁住着一对年轻夫妇。⟧⟦Mr. Black was always happy to see the couple in the hall.⟧⟦布莱克先生在门厅里见到这对夫妇总是很高兴。⟧
+Unit 5,island,/ˈaɪlənd/,n. 岛,⟦The husband studied on an island far from his home.⟧⟦丈夫在离家很远的一座岛上读书。⟧⟦Tuvalu is an island nation made up of nine islands.⟧⟦图瓦卢是一个由九个岛屿组成的岛国。⟧
+Unit 5,wife,/waɪf/,n. 妻子,"⟦When his wife went a long way to bring him meals, the food always got cold.⟧⟦他的妻子走很远的路给他送饭，饭菜总是凉了。⟧⟦His wife said, ""Let's have a competition.""⟧⟦他的妻子说：“我们来比一比吧。”⟧"
+Unit 5,separate,/ˈseprət/,adj. 单独的；分开的；v. /ˈsepəreɪt/ （使）分开；（使）分离,"⟦And she kept the ingredients separate.⟧⟦她把食材分开放。⟧⟦One day, a young king went out to hunt deer when he accidentally became separated from his companions.⟧⟦一天，一位年轻的国王外出猎鹿，不小心和同伴走散了。⟧"
+Unit 5,born,/bɔːn/,v. 出生；出世；adj. 天生（有某方面才能）的,⟦I was born in Zhengzhou in 2013.⟧⟦我2013年出生在郑州。⟧⟦I just learned that Du Fu was born in Henan.⟧⟦我刚知道杜甫出生在河南。⟧
+Unit 5,one by one,,逐个地；逐一地,"⟦The students walked into the classroom one by one.⟧⟦学生们一个接一个地走进教室。⟧⟦One by one, he solved the problems clearly.⟧⟦他把问题一个一个地解决得清清楚楚。⟧"
+Unit 5,Thanksgiving,/ˌθæŋksˈɡɪvɪŋ/,感恩节,"⟦At Thanksgiving, the hostess taught her how to make a pumpkin pie.⟧⟦感恩节时，女主人教她怎么做南瓜派。⟧⟦At Thanksgiving, we had a big dinner with a huge turkey.⟧⟦感恩节时，我们吃了一顿有大火鸡的丰盛晚餐。⟧"
+Unit 5,Guoqiao Rice Noodles,,过桥米线,⟦Guoqiao Rice Noodles is a famous dish in Yunnan.⟧⟦过桥米线是云南的一道名菜。⟧⟦There is a love story behind Guoqiao Rice Noodles.⟧⟦过桥米线背后有一个爱情故事。⟧
+Unit 6,yourself,/jɔːˈself/,pron. 你自己；您自己,"⟦A resolution is a promise that you make to yourself.⟧⟦决心是你对自己许下的承诺。⟧⟦At the same time, words also help to communicate with yourself.⟧⟦同时，文字也有助于你与自己对话。⟧"
+Unit 6,engineer,/ˌendʒɪˈnɪə(r)/,n. 工程师 ；技师,"⟦I want to be an IT engineer.⟧⟦我想当一名信息技术工程师。⟧⟦They will need engineers for their ""minds"".⟧⟦它们的“大脑”将需要工程师。⟧"
+Unit 6,fashion,/ˈfæʃn/,n. 时装业；时尚,⟦I want to be a fashion designer.⟧⟦我想当一名时装设计师。⟧⟦She is interested in fashion and often draws new clothes.⟧⟦她对时尚很感兴趣，常常画新衣服。⟧
+Unit 6,designer,/dɪˈzaɪnə(r)/,n. 设计师,⟦I want to be a fashion designer.⟧⟦我想当一名时装设计师。⟧⟦The designer made the school uniform more comfortable.⟧⟦设计师让校服变得更舒服了。⟧
+Unit 6,director,/dəˈrektə(r); daɪˈrektə(r)/,n. 导演；主任；董事,"⟦He wants to be a film director when he grows up.⟧⟦他长大后想当电影导演。⟧⟦Two years later, I received another call from the camp director.⟧⟦两年后，我又接到了营地负责人的电话。⟧"
+Unit 6,musician,/mjuˈzɪʃn/,n. 音乐家；乐师,⟦Lang Lang is a famous musician.⟧⟦郎朗是一位著名的音乐家。⟧⟦He dreamed of becoming a musician one day.⟧⟦他梦想有一天成为一名音乐家。⟧
+Unit 6,fireman,/ˈfaɪəmən/,n. 消防队员,"⟦I'm going to exercise every day, because a fireman needs to be strong.⟧⟦我打算每天锻炼，因为消防员需要身体强壮。⟧⟦The brave fireman saved the boy from the fire.⟧⟦勇敢的消防员把男孩从火中救了出来。⟧"
+Unit 6,AI,/ˌeɪ ˈaɪ/,人工智能,⟦I'm going to read more books about IT and AI.⟧⟦我打算多读一些关于信息技术和人工智能的书。⟧⟦We have had AI tools like ChatGPT for a few years.⟧⟦我们拥有ChatGPT之类的人工智能工具已经好几年了。⟧
+Unit 6,essay,/ˈeseɪ/,n. 小品文；文章,⟦It's a book of essays by a famous Chinese writer.⟧⟦这是一位中国著名作家写的散文集。⟧⟦Our teacher asked us to write an essay about our hometown.⟧⟦老师让我们写一篇关于家乡的文章。⟧
+Unit 6,classic,/ˈklæsɪk/,n. 经典作品；名著；adj. 最优秀的；古典的,⟦I'm going to read more classics.⟧⟦我打算多读些经典名著。⟧⟦We have many classic books here.⟧⟦我们这里有很多经典书籍。⟧
+Unit 6,keep on doing,,继续做；反复做,
+Unit 6,make sure,,确保；保证,⟦Always make sure your resolution is possible to achieve.⟧⟦一定要确保你的决心是可以实现的。⟧⟦Please make sure the books you bring here are in good condition.⟧⟦请确保你带来的书完好无损。⟧
+Unit 6,try one's best,,尽最大努力,⟦Just make sure you try your best at school.⟧⟦只要确保你在学校尽了最大努力就行。⟧⟦I will try my best to protect animals just like you do.⟧⟦我会像你一样尽最大努力保护动物。⟧
+Unit 6,literature,/ˈlɪtrətʃə(r)/,n. 文学；文献,"⟦Fu Xing is going to read classic literature.⟧⟦付星打算读经典文学作品。⟧⟦She loves Chinese literature, especially Tang poems.⟧⟦她热爱中国文学，尤其是唐诗。⟧"
+Unit 6,athlete,/ˈæθliːt/,n. 运动员,⟦Photographs of movie stars and famous athletes with pizza helped it become more and more popular.⟧⟦电影明星和著名运动员拿着比萨的照片让它越来越受欢迎。⟧⟦Many famous athletes practise for hours every day.⟧⟦许多著名运动员每天要练好几个小时。⟧
+Unit 6,photographer,/fəˈtɒɡrəfə(r)/,n. 摄影师；拍照者,⟦The photographer took a photo of our class.⟧⟦摄影师给我们班拍了一张照片。⟧⟦He wants to be a photographer and travel around the world.⟧⟦他想当一名摄影师，环游世界。⟧
+Unit 6,painter,/ˈpeɪntə(r)/,n. 画家；油漆匠,"⟦Qi Baishi was a great Chinese painter.⟧⟦齐白石是一位伟大的中国画家。⟧⟦""I once dreamed of being a painter, but self-doubt held me back,"" he said.⟧⟦“我曾梦想成为一名画家，但自我怀疑阻碍了我。”他说。⟧"
+Unit 6,businessman,/ˈbɪznəsmæn/,n. 商界人士；企业家,"⟦His father is a businessman and often travels to other cities.⟧⟦他的父亲是个商人，经常去其他城市出差。⟧⟦It is read by important people such as officers, lawyers and businessmen.⟧⟦它的读者是官员、律师和商人等重要人士。⟧"
+Unit 6,actress,/ˈæktrəs/,n. 女演员,⟦Alice wants to be an actress.⟧⟦艾丽斯想当一名女演员。⟧⟦Do you dream of being an actor or actress?⟧⟦你梦想成为一名演员吗？⟧
+Unit 6,lawyer,/ˈlɔːjə(r)/,n. 律师,"⟦My aunt is a lawyer. She helps people with the law.⟧⟦我姑姑是一名律师，她用法律帮助人们。⟧⟦It is read by important people such as officers, lawyers and businessmen.⟧⟦它的读者是官员、律师和商人等重要人士。⟧"
+Unit 6,law,/lɔː/,n. 法律；法规,⟦This person gives advice to people about the law.⟧⟦这个人为人们提供法律方面的建议。⟧⟦This change follows a new traffic law.⟧⟦这一变化是根据一项新的交通法规做出的。⟧
+Unit 6,bath,/bɑːθ/,n. 洗澡；浴缸,⟦I'm going to take a hot bath.⟧⟦我打算洗个热水澡。⟧⟦My little brother doesn't like taking a bath.⟧⟦我弟弟不喜欢洗澡。⟧
+Unit 6,miss,/mɪs/,v. 想念；错过,"⟦I miss my parents very much.⟧⟦我非常想念我的父母。⟧⟦In the final quarter, Mike missed two free throws.⟧⟦在最后一节，迈克两次罚球都没投中。⟧"
+Unit 6,be tired of,,对……感到厌倦,"⟦I'm tired of eating the same food every day.⟧⟦我厌倦了每天吃同样的饭菜。⟧⟦If you are tired of studying, take a short walk.⟧⟦如果你学累了，就去散散步吧。⟧"
+Unit 6,able,/ˈeɪbl/,adj. 能够；有才能的,⟦Will we be able to live on earth in 100 years?⟧⟦一百年后我们还能在地球上生活吗？⟧⟦I am able to finish my homework quickly.⟧⟦我能很快完成作业。⟧
+Unit 6,stick,/stɪk/,v. 粘贴；将……刺入；n. 枝条；棍,⟦Were you able to stick to the plans?⟧⟦你能坚持执行计划吗？⟧⟦We can use them to stick important notes on the fridge door.⟧⟦我们可以用它们把重要的便条贴在冰箱门上。⟧
+Unit 6,stick to,,坚持；维持,⟦Were you able to stick to the plans?⟧⟦你能坚持执行计划吗？⟧⟦We can use them to stick important notes on the fridge door.⟧⟦我们可以用它们把重要的便条贴在冰箱门上。⟧
+Unit 6,resolution,/ˌrezəˈluːʃn/,n. 决定；决议,⟦A resolution is a promise that you make to yourself.⟧⟦决心是你对自己许下的承诺。⟧⟦I made a new year's resolution to eat less fast food.⟧⟦我下了新年决心：少吃快餐。⟧
+Unit 6,have to do with,,与……有关系,
+Unit 6,mini-goal,/ˈmɪniˌɡəʊl/,n. 小目标,⟦Try to set mini-goals to help you achieve your resolution.⟧⟦试着设定一些小目标来帮助你实现决心。⟧⟦My mini-goal this week is to read two English stories.⟧⟦我这周的小目标是读两个英语故事。⟧
+Unit 6,achieve,/əˈtʃiːv/,v. （经过努力）达到；完成,⟦Always make sure your resolution is possible to achieve.⟧⟦一定要确保你的决心是可以实现的。⟧⟦They successfully achieved their goal and the task will keep going.⟧⟦他们成功实现了目标，任务还将继续。⟧
+Unit 6,physical,/ˈfɪzɪkl/,adj. 身体的；物质的,⟦Some are about physical health.⟧⟦有些是关于身体健康的。⟧⟦Just three exercise snacks a day can benefit your physical health.⟧⟦每天只做三次“运动零食”就能有益身体健康。⟧
+Unit 6,health,/helθ/,n. 健康,"⟦Machines will tell us how to solve small health problems before they become bigger.⟧⟦机器会在小的健康问题变严重之前告诉我们怎样解决。⟧⟦Nowadays, many Chinese teenagers face health problems because of poor weight management.⟧⟦如今，许多中国青少年因体重管理不善而面临健康问题。⟧"
+Unit 6,healthily,/ˈhelθɪli/,adv. 健康地,"⟦For example, some people may promise to exercise more or eat more healthily.⟧⟦例如，有些人可能会承诺多锻炼或吃得更健康。⟧⟦I think the first thing is to eat healthily.⟧⟦我认为第一件事是吃得健康。⟧"
+Unit 6,take up,,开始学；开始从事,"⟦People might decide they are going to take up a hobby, like painting or photography.⟧⟦人们可能会决定培养一项爱好，比如绘画或摄影。⟧⟦A lot of people take up dancing as a hobby after work.⟧⟦很多人下班后把跳舞当作一项爱好。⟧"
+Unit 6,photography,/fəˈtɒɡrəfi/,n. 照相术；摄影,"⟦People might decide they are going to take up a hobby, like painting or photography.⟧⟦人们可能会决定培养一项爱好，比如绘画或摄影。⟧⟦My uncle is good at photography.⟧⟦我叔叔很擅长摄影。⟧"
+Unit 6,self-improvement,/ˌselfɪmˈpruːvmənt/,n. 自我改进；自我提高,"⟦And some resolutions have to do with self-improvement, like becoming more confident or organized.⟧⟦还有些决心与自我提升有关，比如变得更自信或更有条理。⟧⟦Reading is a good way of self-improvement.⟧⟦阅读是提升自我的好方法。⟧"
+Unit 6,confident,/ˈkɒnfɪdənt/,adj. 自信的；肯定的,"⟦And some resolutions have to do with self-improvement, like becoming more confident or organized.⟧⟦还有些决心与自我提升有关，比如变得更自信或更有条理。⟧⟦With their help, I become more and more confident in my study.⟧⟦在他们的帮助下，我对学习越来越有信心。⟧"
+Unit 6,organized,/ˈɔːɡənaɪzd/,adj. 有条理的；有组织的,"⟦And some resolutions have to do with self-improvement, like becoming more confident or organized.⟧⟦还有些决心与自我提升有关，比如变得更自信或更有条理。⟧⟦She is very organized and never forgets her homework.⟧⟦她做事很有条理，从不忘记作业。⟧"
+Unit 6,wisely,/ˈwaɪzli/,adv. 聪明地；明智地,"⟦To make your resolutions work, you need to plan them wisely.⟧⟦要让你的决心付诸实现，你需要明智地规划。⟧⟦He encouraged her to ask wisely.⟧⟦他鼓励她聪明地提问。⟧"
+Unit 6,possible,/ˈpɒsəbl/,adj. 可能的；合理的,⟦Can you use if-clauses to talk about possible future actions?⟧⟦你能用if从句谈论将来可能的行动吗？⟧⟦What is the possible relationship between the two speakers?⟧⟦两位说话人可能是什么关系？⟧
+Unit 6,paragraph,/ˈpærəɡrɑːf/,n. 段；段落,"⟦In each paragraph, write what you are going to improve and how.⟧⟦在每一段中写下你打算改进什么以及怎样改进。⟧⟦How does the writer develop his idea in Paragraph 2?⟧⟦作者在第二段中是怎样展开观点的？⟧"
+Unit 6,introduce,/ˌɪntrəˈdjuːs/,v. 介绍；引见；引进,⟦Let me introduce my best friend to you.⟧⟦让我把我最好的朋友介绍给你。⟧⟦Because I want to introduce my hometown to more people.⟧⟦因为我想把我的家乡介绍给更多的人。⟧
+Unit 6,meaning,/ˈmiːnɪŋ/,n. 意义；含义,"⟦What did you learn about the meaning of home?⟧⟦关于家的意义，你学到了什么？⟧⟦Which one has a similar meaning to the underlined word ""tending""?⟧⟦哪一项与画线词“tending”的意思相近？⟧"
+Unit 6,fail,/feɪl/,v. 未能（做到）；失败,"⟦To explain why some people fail to keep resolutions.⟧⟦解释为什么有些人没能坚守决心。⟧⟦After he failed to enter college, Tan took on a lot of jobs.⟧⟦没考上大学后，谭做过很多工作。⟧"
+Unit 6,ahead,/əˈhed/,adv. 提前；在前面,⟦Do you like to plan ahead or do things at the last moment?⟧⟦你喜欢提前计划，还是喜欢临时做事？⟧⟦They seem to look ahead far into the sea while they rest.⟧⟦它们休息时似乎在向前眺望远方的大海。⟧
+Unit 6,put out,,扑灭；把……摆好,"⟦The firemen put out the fire quickly.⟧⟦消防员们很快扑灭了大火。⟧⟦Every year, TIME magazine puts out its list of the year's best inventions.⟧⟦每年，《时代》杂志都会发布年度最佳发明榜单。⟧"
+Unit 6,design,/dɪˈzaɪn/,v. 设计；计划；n. 设计；花纹,"⟦This person designs or builds machines, roads, or bridges.⟧⟦这个人设计或建造机器、道路或桥梁。⟧⟦It's a robot designed to look and act like a human.⟧⟦这是一个被设计成外表和行为都像人的机器人。⟧"
+Unit 6,bridge,/brɪdʒ/,n. 桥,"⟦This person designs or builds machines, roads, or bridges.⟧⟦这个人设计或建造机器、道路或桥梁。⟧⟦Besides the bridges, the classical gardens in Tongli are also worth visiting.⟧⟦除了桥，同里的古典园林也值得一游。⟧"
+Unit 6,final,/ˈfaɪnl/,adj. 最后的；最终的；n. 决赛,⟦I went into the final exam with great confidence.⟧⟦我满怀信心地参加了期末考试。⟧⟦Many people consider sleeping as the final thing in a busy day.⟧⟦许多人把睡觉看作忙碌一天中的最后一件事。⟧
+Unit 6,confidence,/ˈkɒnfɪdəns/,n. 信心；信任,⟦I went into the final exam with great confidence.⟧⟦我满怀信心地参加了期末考试。⟧⟦It gives me confidence when I talk in English.⟧⟦它让我在用英语交谈时充满自信。⟧
+Unit 6,find out,,查明；弄清（情况）,⟦Collect pictures and find out information about the plant or animal that you chose.⟧⟦收集图片，查找你所选动植物的相关信息。⟧⟦Try to find out how living things grow around you.⟧⟦试着弄清楚你身边的生物是怎样生长的。⟧
+Unit 6,draw to a close,,即将结束；即将完成,"⟦As the year draws to a close, many people make resolutions.⟧⟦一年即将结束时，很多人会下决心。⟧⟦The school trip is drawing to a close.⟧⟦学校的出游活动快要结束了。⟧"
+Unit 6,form,/fɔːm/,v. （使）形成；组成；n. 类型；形式；表格,"⟦What are the ways to form a superlative adjective or adverb?⟧⟦构成形容词或副词最高级有哪些方法？⟧⟦If something happens over and over, it, too, forms a pattern.⟧⟦如果某件事反复发生，它也会形成一种规律。⟧"
+Unit 6,relationship,/rɪˈleɪʃnʃɪp/,n. 关系；联系,⟦What is the relationship of the people in the photo?⟧⟦照片中的人是什么关系？⟧⟦It's a chance to grow and build strong relationships.⟧⟦这是一个成长和建立牢固关系的机会。⟧
+Unit 6,push-up,/ˈpʊʃʌp/,n. 俯卧撑,"⟦Besides jogging, I am going to do push-ups and sit-ups.⟧⟦除了慢跑，我还打算做俯卧撑和仰卧起坐。⟧⟦He can do 30 push-ups in one minute.⟧⟦他一分钟能做30个俯卧撑。⟧"
+Unit 6,energetic,/ˌenəˈdʒetɪk/,adj. 精力充沛的；充满活力的,"⟦I feel energetic after I exercise.⟧⟦锻炼后我感到精力充沛。⟧⟦Also, we will be more energetic in class.⟧⟦而且，我们上课会更有精神。⟧"
+Unit 6,last but not least,,最后但同等重要的,"⟦Last but not least, my English isn't good enough, so I am going to study for two more hours each weekend.⟧⟦最后但同样重要的是，我的英语还不够好，所以我打算每周末多学两个小时。⟧⟦Last but not least, remember to get enough sleep.⟧⟦最后但同样重要的是，记得睡足觉。⟧"
+Unit 7,prediction,/prɪˈdɪkʃn/,n. 预测；预言,⟦Which of the predictions do you think will come true in 100 years?⟧⟦你认为哪些预测在一百年后会实现？⟧⟦The weather prediction says it will rain tomorrow.⟧⟦天气预报说明天会下雨。⟧
+Unit 7,outer,/ˈaʊtə(r)/,adj. 外围的；外表的,"⟦In the future, many people will live in outer space.⟧⟦将来，很多人会住在外太空。⟧⟦The outer wall of the house is painted white.⟧⟦房子的外墙刷成了白色。⟧"
+Unit 7,outer space,,太空；外层空间,⟦Will most people live in outer space?⟧⟦大多数人会住在外太空吗？⟧⟦Chinese astronauts have done many experiments in outer space.⟧⟦中国航天员在太空中做了许多实验。⟧
+Unit 7,worse,/wɜːs/,adj. （bad 的比较级）更差的；更糟的；更坏的；adv. （badly 的比较级）更差；更糟；更坏,"⟦Texting can make things worse if you're not careful with your words.⟧⟦如果你说话不注意，发短信会让事情变得更糟。⟧⟦What's worse, microplastics can also get into our soil, water, and the food we eat.⟧⟦更糟的是，微塑料还会进入我们的土壤、水和食物中。⟧"
+Unit 7,take over,,接替；接管；接收,"⟦In the future, robots will take over most jobs of today.⟧⟦将来，机器人会接手今天的大部分工作。⟧⟦AI and robots will take over boring work.⟧⟦人工智能和机器人会接手枯燥的工作。⟧"
+Unit 7,sci-fi,/ˈsaɪ faɪ/,n. 科幻小说（或影片等）,"⟦Sci-fi inspires us and helps us to understand what it could be like.⟧⟦科幻作品启发我们，帮助我们理解未来可能是什么样子。⟧⟦To answer this, you can read a sci-fi book.⟧⟦要回答这个问题，你可以读一本科幻书。⟧"
+Unit 7,ticket,/ˈtɪkɪt/,n. 票；券,⟦Teng Fei booked the tickets.⟧⟦滕飞订了票。⟧⟦How much does a visitor pay for a two-day ticket?⟧⟦游客买两日票要付多少钱？⟧
+Unit 7,positive,/ˈpɒzətɪv/,adj. 乐观的；积极的；良好的,"⟦You seem quite positive about the future, Teng Fei.⟧⟦滕飞，你似乎对未来相当乐观。⟧⟦With good preparation and a positive mind, you will do well.⟧⟦有充分的准备和积极的心态，你就会做得好。⟧"
+Unit 7,traffic,/ˈtræfɪk/,n. 交通；运输；v. （非法）进行交易；做……买卖,"⟦There will be more people in cities, but there will be fewer traffic accidents.⟧⟦城市里的人会更多，但交通事故会更少。⟧⟦Now, riders who break traffic rules get a ""red ticket"".⟧⟦现在，违反交通规则的骑手会收到一张“红色罚单”。⟧"
+Unit 7,technology,/tekˈnɒlədʒi/,n. 科技；工艺,⟦How do you think technology will change our lives?⟧⟦你认为科技会怎样改变我们的生活？⟧⟦Now I know China's digital life is not just high technology.⟧⟦现在我知道中国的数字生活不仅仅是高科技。⟧
+Unit 7,video,/ˈvɪdiəʊ/,n. 视频；录像系统；v. 录视频；给……录像,⟦I'm watching a video about future predictions.⟧⟦我在看一个关于未来预测的视频。⟧⟦And making videos takes a lot of time and hard work.⟧⟦而且制作视频需要大量时间和努力。⟧
+Unit 7,transport,/ˈtrænspɔːt/,n. 交通运输系统；旅行方式；v. /trænˈspɔːt/ 运输；运送,"⟦Well, there will be more people in cities, but the transport system will be more efficient.⟧⟦嗯，城市里的人会更多，但交通系统会更高效。⟧⟦Bikes are a green way of transport.⟧⟦自行车是一种绿色出行方式。⟧"
+Unit 7,system,/ˈsɪstəm/,n. 系统,⟦Clarke wrote about a system of space stations.⟧⟦克拉克写过一个由空间站组成的系统。⟧⟦How does the AI system help in the repair work?⟧⟦人工智能系统在修复工作中是怎样发挥作用的？⟧
+Unit 7,efficient,/ɪˈfɪʃnt/,adj. 效率高的；有功效的,"⟦Well, there will be more people in cities, but the transport system will be more efficient.⟧⟦嗯，城市里的人会更多，但交通系统会更高效。⟧⟦Making a plan helps you study in a more efficient way.⟧⟦制订计划能帮助你更高效地学习。⟧"
+Unit 7,education,/ˌedʒuˈkeɪʃn/,n. 教育,"⟦AI will also change education.⟧⟦人工智能也会改变教育。⟧⟦For this reason, the ICRC began its education program in 2017.⟧⟦出于这个原因，红十字国际委员会于2017年启动了教育项目。⟧"
+Unit 7,length,/leŋθ/,n. 时长；长度,"⟦The length of the bridge is about 500 metres.⟧⟦这座桥长约500米。⟧⟦Then, a worker chooses the settings according to your hair length and scalp type.⟧⟦然后，工作人员根据你的头发长度和头皮类型选择设置。⟧"
+Unit 7,topic,/ˈtɒpɪk/,n. 话题；题目；标题,"⟦Some of the best topics might be the weather, sports, music, films, food, or travel.⟧⟦最好的话题可能是天气、体育、音乐、电影、食物或旅行。⟧⟦How does the writer lead in the topic of the passage?⟧⟦作者是怎样引出这篇文章的话题的？⟧"
+Unit 7,partner,/ˈpɑːtnə(r)/,n. 搭档；同伴,⟦Then talk to a partner and try to arrange a time to do something together.⟧⟦然后和搭档谈一谈，试着约个时间一起做件事。⟧⟦Wolf knew he was the perfect partner.⟧⟦狼知道他是最完美的搭档。⟧
+Unit 7,shall,/ʃəl; ʃæl/,modal v. 将要；将会,"⟦Shall we go to see the sci-fi film?⟧⟦我们去看那部科幻电影好吗？⟧⟦""Shall I save them for her?"" he asked himself.⟧⟦“我要不要替她留着？”他问自己。⟧"
+Unit 7,pass,/pɑːs/,v. 及格；通过；n. 及格；通行证,⟦Don't worry. I'm sure you'll pass the exam.⟧⟦别担心，我相信你考试会及格的。⟧⟦What was the farmer doing when the writer passed the farm?⟧⟦作者经过农场时，那位农民在做什么？⟧
+Unit 7,winner,/ˈwɪnə(r)/,n. 优胜者；成功者,"⟦Who do you think will be the winner of the game?⟧⟦你认为谁会是比赛的获胜者？⟧⟦Ethan didn't win the talent show, but he felt like a winner.⟧⟦伊森没有赢得才艺表演，但他觉得自己是个赢家。⟧"
+Unit 7,cure,/kjʊə(r)/,n. 药物；疗法；v. 治愈；治好,⟦Do you think scientists will find a cure for cancer in 50 years?⟧⟦你认为科学家在50年内会找到治疗癌症的方法吗？⟧⟦Doctors are trying their best to cure the sick boy.⟧⟦医生们正在尽全力治好那个生病的男孩。⟧
+Unit 7,cancer,/ˈkænsə(r)/,n. 癌症,⟦Do you think scientists will find a cure for cancer in 50 years?⟧⟦你认为科学家在50年内会找到治疗癌症的方法吗？⟧⟦Smoking can cause cancer.⟧⟦吸烟会导致癌症。⟧
+Unit 7,concert,/ˈkɒnsət/,n. 音乐会；演奏会,⟦We are going to a concert this Saturday evening.⟧⟦这周六晚上我们要去听音乐会。⟧⟦Come and show yourself at 9:30 am this Friday in the concert hall.⟧⟦本周五上午9:30来音乐厅展示你自己吧。⟧
+Unit 7,cash,/kæʃ/,n. 现金；金钱；v. 兑现,⟦Do you think we will still use cash when shopping?⟧⟦你认为我们购物时还会用现金吗？⟧⟦We can scan a QR code to get on the bus without using cash.⟧⟦我们扫二维码就能上公交车，不用现金。⟧
+Unit 7,wallet,/ˈwɒlɪt/,n. 钱包；皮夹,"⟦I left my wallet at home, so I couldn't pay.⟧⟦我把钱包落在家里了，所以付不了钱。⟧⟦He found a wallet on the street and gave it to the police.⟧⟦他在街上捡到一个钱包，交给了警察。⟧"
+Unit 7,guest,/ɡest/,n. 客人；宾客,"⟦Our guest today is Dr Lu Xingyuan, chief researcher of the Future World Research Centre.⟧⟦我们今天的嘉宾是未来世界研究中心的首席研究员陆星远博士。⟧⟦Hang them up and wait for your guests.⟧⟦把它们挂起来，等着你的客人吧。⟧"
+Unit 7,chief,/tʃiːf/,adj. 首席的；最重要的；n. 首领；酋长,"⟦Our guest today is Dr Lu Xingyuan, chief researcher of the Future World Research Centre.⟧⟦我们今天的嘉宾是未来世界研究中心的首席研究员陆星远博士。⟧⟦Cao Zhiyun is the chief expert on the project.⟧⟦曹志云是这个项目的首席专家。⟧"
+Unit 7,researcher,/rɪˈsɜːtʃə(r)/,n. 研究者；探索者,"⟦Our guest today is Dr Lu Xingyuan, chief researcher of the Future World Research Centre.⟧⟦我们今天的嘉宾是未来世界研究中心的首席研究员陆星远博士。⟧⟦In a study, researchers asked people to read some short stories.⟧⟦在一项研究中，研究人员请人们阅读一些短篇故事。⟧"
+Unit 7,research,/rɪˈsɜːtʃ/,n. & v. 研究；调查,⟦He is doing research on the history of Zhengzhou.⟧⟦他正在研究郑州的历史。⟧⟦The persons who carry out research on natural history.⟧⟦从事自然史研究的人。⟧
+Unit 7,futurist,/ˈfjuːtʃərɪst/,n. 未来学家,"⟦So, as a futurist, can you tell us how life will be different in 50 years?⟧⟦那么，作为一名未来学家，你能告诉我们50年后生活会有什么不同吗？⟧⟦A futurist thinks about what life will be like in the future.⟧⟦未来学家思考未来的生活会是什么样子。⟧"
+Unit 7,everywhere,/ˈevriweə(r)/,"adv., pron. & conj. 到处；所有地方","⟦You will see robots working everywhere in the future.⟧⟦将来你会看到到处都有机器人在工作。⟧⟦Now, I take photos of plants and small animals everywhere I go.⟧⟦现在，我走到哪里都会拍下植物和小动物。⟧"
+Unit 7,robotics,/rəʊˈbɒtɪks/,n. 机器人学,"⟦Well, as we all know, China's robotics industry is growing fast.⟧⟦嗯，众所周知，中国的机器人产业发展很快。⟧⟦Our school's Robotics Club is now open for new members!⟧⟦我们学校的机器人社现在招收新成员啦！⟧"
+Unit 7,industry,/ˈɪndəstri/,n. 行业；工业,"⟦Well, as we all know, China's robotics industry is growing fast.⟧⟦嗯，众所周知，中国的机器人产业发展很快。⟧⟦He believes that even small changes can make a big difference in the healthcare industry.⟧⟦他相信即使是小小的改变也能给医疗行业带来巨大变化。⟧"
+Unit 7,service,/ˈsɜːvɪs/,n. 服务；公共服务,"⟦We'll have service robots.⟧⟦我们会有服务型机器人。⟧⟦According to paragraph 3, why do many people try the AI hair-washing service?⟧⟦根据第三段，为什么许多人尝试人工智能洗头服务？⟧"
+Unit 7,disaster,/dɪˈzɑːstə(r)/,n. 灾难；不幸,"⟦They will also help save lives when disasters and emergencies happen.⟧⟦当灾难和紧急情况发生时，它们还会帮助拯救生命。⟧⟦After living through a terrible disaster, Ne Zha and his friend Ao Bing lost their physical bodies.⟧⟦经历了一场可怕的灾难后，哪吒和他的朋友敖丙失去了肉身。⟧"
+Unit 7,emergency,/ɪˈmɜːdʒənsi/,n. 突发事件；紧急情况,⟦Robots will save lives during emergencies.⟧⟦机器人会在紧急情况下拯救生命。⟧⟦Call 120 in an emergency.⟧⟦遇到紧急情况就拨打120。⟧
+Unit 7,disappear,/ˌdɪsəˈpɪə(r)/,v. 消失；不见,⟦Some jobs today will disappear in the coming years.⟧⟦今天的一些工作在未来几年会消失。⟧⟦All of a sudden the smile on his face disappeared.⟧⟦突然，他脸上的笑容消失了。⟧
+Unit 7,challenging,/ˈtʃælɪndʒɪŋ/,adj. 挑战性的,"⟦Humans will have more challenging jobs and do creative work.⟧⟦人类将会有更具挑战性的工作，从事创造性劳动。⟧⟦Also, teachers can give challenging tasks.⟧⟦此外，老师可以布置有挑战性的任务。⟧"
+Unit 7,pilot,/ˈpaɪlət/,n. 飞行员；领航员,"⟦However, there will be more challenging jobs in the future, such as space pilots and AI experts.⟧⟦然而，将来会有更多有挑战性的工作，比如太空飞行员和人工智能专家。⟧⟦Pilots, farmers and many other people depend on these forecasts.⟧⟦飞行员、农民和许多其他人都依赖这些预报。⟧"
+Unit 7,expert,/ˈekspɜːt/,n. 专家；行家；adj. 熟练的；内行的,"⟦However, there will be more challenging jobs in the future, such as space pilots and AI experts.⟧⟦然而，将来会有更多有挑战性的工作，比如太空飞行员和人工智能专家。⟧⟦Experts say the competition is good because it pushes companies to improve.⟧⟦专家说竞争是好事，因为它推动公司进步。⟧"
+Unit 7,replace,/rɪˈpleɪs/,v. 代替；取代,⟦Do you think robots will replace humans one day?⟧⟦你认为机器人有一天会取代人类吗？⟧⟦Wood has been expected to replace traditional building materials.⟧⟦人们一直期待木材取代传统建筑材料。⟧
+Unit 7,creativity,/ˌkriːeɪˈtɪvəti/,n. 创造力,⟦Our creativity and emotional intelligence are important for relationships.⟧⟦我们的创造力和情绪智力对人际关系很重要。⟧⟦These little actions will soon build up your creativity and confidence.⟧⟦这些小行动很快会增强你的创造力和自信。⟧
+Unit 7,emotional,/ɪˈməʊʃənl/,adj. 情感的；情绪的,⟦Our emotional intelligence will always be important.⟧⟦我们的情绪智力永远都很重要。⟧⟦She became emotional when she talked about her grandma.⟧⟦她谈起奶奶时变得很激动。⟧
+Unit 7,intelligence,/ɪnˈtelɪdʒəns/,n. 智力；智慧,"⟦Our emotional intelligence will always be important.⟧⟦我们的情绪智力永远都很重要。⟧⟦Now, artificial intelligence (AI) is helping TCM work better.⟧⟦现在，人工智能正在帮助中医药更好地发挥作用。⟧"
+Unit 7,emotional intelligence,,情绪智力,⟦Our creativity and emotional intelligence are important for relationships.⟧⟦我们的创造力和情绪智力对人际关系很重要。⟧⟦People with high emotional intelligence are good at understanding others.⟧⟦情商高的人善于理解别人。⟧
+Unit 7,mention,/ˈmenʃn/,v. 提到；写到,"⟦If you want to make the other person happy, mention his or her strong points.⟧⟦如果你想让对方高兴，就提提他或她的长处。⟧⟦When someone mentions hippos, what picture comes to your mind first?⟧⟦当有人提到河马时，你脑海里首先浮现出什么画面？⟧"
+Unit 7,refrigerator,/rɪˈfrɪdʒəreɪtə(r)/,n. 冰箱,"⟦For example, a smart refrigerator will know what you need and order food for you when you're running low.⟧⟦例如，智能冰箱会知道你需要什么，在食物快吃完时帮你订购。⟧⟦Put the milk in the refrigerator.⟧⟦把牛奶放进冰箱里。⟧"
+Unit 7,low,/ləʊ/,adv. 向……底部；低；adj. 低的；矮的；n. 低水平；低谷,⟦The sun is low in the sky in the evening.⟧⟦傍晚太阳低垂在天边。⟧⟦We'd better keep the volume low when we use our headphones.⟧⟦我们用耳机时最好把音量调低。⟧
+Unit 7,run low,,即将用尽；快用完,"⟦For example, a smart refrigerator will know what you need and order food for you when you're running low.⟧⟦例如，智能冰箱会知道你需要什么，在食物快吃完时帮你订购。⟧⟦My phone is running low on power.⟧⟦我的手机快没电了。⟧"
+Unit 7,accept,/əkˈsept/,v. 接受；相信,⟦Please accept my thanks for your help.⟧⟦感谢你的帮助，请接受我的谢意。⟧⟦We must accept our failure and learn from it.⟧⟦我们必须接受失败并从中吸取教训。⟧
+Unit 7,influence,/ˈɪnfluəns /,v. 影响；对……起作用；n. 影响；作用,⟦Today's choices will influence your future.⟧⟦今天的选择会影响你的未来。⟧⟦How does global warming influence the number of rainy days?⟧⟦全球变暖怎样影响下雨的天数？⟧
+Unit 7,creative,/kriˈeɪtɪv/,adj. 创造性的；创作的,⟦Humans will have more challenging jobs and do creative work.⟧⟦人类将会有更具挑战性的工作，从事创造性劳动。⟧⟦Get your creative minds working by picking a poetic form.⟧⟦选一种诗歌形式，让你的创造性思维活跃起来。⟧
+Unit 7,impossible,/ɪmˈpɒsəbl/,adj. 不可能的,"⟦It is impossible for us to prepare for the future.⟧⟦我们不可能为未来做好准备。⟧⟦Have you ever wondered what turns ""impossible"" into ""possible""?⟧⟦你有没有想过是什么把“不可能”变成了“可能”？⟧"
+Unit 7,quality,/ˈkwɒləti/,n. 素质；质量；品质；adj. 优质的；高质量的,⟦What do you think are the most important qualities that people in the future should develop?⟧⟦你认为未来的人们应该培养的最重要的品质是什么？⟧⟦Good match time also improves the game quality.⟧⟦合适的比赛时间也能提高比赛质量。⟧
+Unit 7,develop,/dɪˈveləp/,v. 增强；发展；开发,"⟦What do you think are the most important qualities that people in the future should develop?⟧⟦你认为未来的人们应该培养的最重要的品质是什么？⟧⟦In this way, I will gradually develop a good learning habit.⟧⟦这样，我会逐渐养成良好的学习习惯。⟧"
+Unit 7,German,/ˈdʒɜːmən/,n. 德语；德国人；adj. 德国的,⟦He wants to learn German because he plans to study in Germany.⟧⟦他想学德语，因为他打算去德国留学。⟧⟦What is the result of the test done by German scientists?⟧⟦德国科学家做的测试结果是什么？⟧
+Unit 7,valuable,/ˈvæljuəbl/,adj. 很有用的；宝贵的,⟦Time is more valuable than money.⟧⟦时间比金钱更宝贵。⟧⟦Our most valuable ideas and culture are behind the simple character.⟧⟦我们最宝贵的思想和文化就蕴含在这个简单的汉字里。⟧
+Unit 7,public,/ˈpʌblɪk/,adj. 公共的；公众的,⟦Please keep quiet in public places.⟧⟦在公共场所请保持安静。⟧⟦Public figures know that nothing projects likeability like a good hug.⟧⟦公众人物知道，没有什么比一个好的拥抱更能展现亲和力。⟧
+Unit 7,medical,/ˈmedɪkl/,adj. 医学的；医疗的,⟦China will take steps to improve the public health system.⟧⟦中国将采取措施改善公共卫生体系。⟧⟦It can be changed for online shopping and medical imaging.⟧⟦它可以被用于网上购物和医学成像。⟧
+Unit 7,challenge,/ˈtʃælɪndʒ/,n. 挑战；质疑；v. 向（某人）挑战；对……怀疑,⟦Learning a new language is a big challenge.⟧⟦学习一门新语言是一个很大的挑战。⟧⟦They would face other challenges and have to fight on.⟧⟦他们将面临其他挑战，必须继续奋斗。⟧
+Unit 7,task,/tɑːsk/,n. 任务；工作,⟦Cleaning the classroom is our task today.⟧⟦打扫教室是我们今天的任务。⟧⟦They successfully achieved their goal and the task will keep going.⟧⟦他们成功实现了目标，任务还将继续。⟧
+Unit 7,depend,/dɪˈpend/,v. 取决于；依靠,"⟦It depends on how we choose to improve and use AI.⟧⟦这取决于我们选择怎样改进和使用人工智能。⟧⟦These pigments appear in different amounts, depending on the fruit's environment.⟧⟦这些色素出现的量各不相同，取决于水果的生长环境。⟧"
+Unit 7,depend on,,取决于；依靠,
+Unit 7,come over,,来访；拜访,"⟦At the weekend, I will invite friends to come over and have fun together.⟧⟦周末，我会邀请朋友们过来一起玩。⟧⟦Then he invited all his neighbors to come over and help him.⟧⟦然后他请所有的邻居过来帮忙。⟧"
+Unit 7,come true,,实现,⟦Which of the predictions do you think will come true in 100 years?⟧⟦你认为哪些预测在一百年后会实现？⟧⟦It will soon come true for many people.⟧⟦对很多人来说，这很快就会成为现实。⟧
+Unit 7,as long as,,只要,"⟦I believe these dreams will come true as long as I study hard and keep on trying.⟧⟦我相信只要我努力学习、不断尝试，这些梦想就会实现。⟧⟦As long as a student pedals the bicycle, electricity moves through the generator.⟧⟦只要学生蹬自行车，电流就会通过发电机。⟧"
+Unit 7,France,/frɑːns/,法国,"⟦I want to study art in France, and then I will visit all the famous art museums.⟧⟦我想去法国学艺术，然后参观所有著名的美术馆。⟧⟦Paris is the capital of France.⟧⟦巴黎是法国的首都。⟧"
+Unit 8,communication,/kəˌmjuːnɪˈkeɪʃn/,n. 表达；交流,⟦Which form of communication do you think works the best for you?⟧⟦你认为哪种交流方式对你最有效？⟧⟦Strong communication skills are important for success in school and life.⟧⟦良好的沟通能力对在学校和生活中取得成功很重要。⟧
+Unit 8,face to face,,面对面,"⟦I'd like to talk with you face to face.⟧⟦我想和你当面谈谈。⟧⟦When I study with my classmates, we can discuss whatever puzzles me face to face.⟧⟦和同学一起学习时，我们可以面对面讨论任何让我困惑的问题。⟧"
+Unit 8,text message,,（手机）短信息；短信,⟦I sent my mum a text message after school.⟧⟦放学后我给妈妈发了一条短信。⟧⟦He read the text message and smiled.⟧⟦他看了短信，笑了。⟧
+Unit 8,sign,/saɪn/,n. 手势；迹象；标志；v. 签（名）；签字,"⟦""That's a good sign,"" said the captain with more hope.⟧⟦“这是个好兆头。”船长满怀希望地说。⟧⟦They used signs in nature to forecast the weather.⟧⟦他们利用大自然中的迹象来预测天气。⟧"
+Unit 8,speaker,/ˈspiːkə(r)/,n. 说话者；发言者,⟦The speaker spoke loudly so that everyone could hear him.⟧⟦发言人大声讲话，好让每个人都能听见。⟧⟦How often will the speakers probably go to the library?⟧⟦说话人可能多久去一次图书馆？⟧
+Unit 8,rehearsal,/rɪˈhɜːsl/,n. 排演；排练,"⟦If the rehearsal ends at 7:00 p.m., I'll pick you up at 7:15 p.m.⟧⟦如果排练晚上7点结束，我7点15分来接你。⟧⟦We have a rehearsal for the school play this afternoon.⟧⟦今天下午我们要排练学校的话剧。⟧"
+Unit 8,show around,,领某人参观,
+Unit 8,local,/ˈləʊkl/,adj. 当地的；地方的；n. 当地人；本地人,"⟦If I go there, I'll try all the delicious local food.⟧⟦如果我去那里，我会尝遍所有美味的当地食物。⟧⟦The locals told me the history and culture behind the skill.⟧⟦当地人给我讲了这门手艺背后的历史和文化。⟧"
+Unit 8,face-to-face,,adj. 面对面的,"⟦I'd like to talk with you face to face.⟧⟦我想和你当面谈谈。⟧⟦When I study with my classmates, we can discuss whatever puzzles me face to face.⟧⟦和同学一起学习时，我们可以面对面讨论任何让我困惑的问题。⟧"
+Unit 8,professor,/prəˈfesə(r)/,n. 教授,"⟦Professor, thanks for the helpful speech on communication.⟧⟦教授，感谢您关于沟通的有益演讲。⟧⟦For five years, Professor Yuan watched my experiments carefully and asked about every step.⟧⟦五年来，袁教授仔细观察我的实验，过问每一个步骤。⟧"
+Unit 8,speech,/spiːtʃ/,n. 演说；发言,"⟦We would like to invite you to give a speech at our Education Talk event.⟧⟦我们想邀请您在我们的“教育论坛”活动上发表演讲。⟧⟦During our speech, we shared tea culture with the class.⟧⟦在演讲中，我们和全班分享了茶文化。⟧"
+Unit 8,argue,/ˈɑːɡjuː/,v. 争论；争吵,⟦Sometimes my friends and I argue but don't know how to make up.⟧⟦有时我和朋友们会争吵，却不知道怎样和好。⟧⟦Don't argue with your parents. Talk to them calmly.⟧⟦别和父母争吵，要平静地和他们交谈。⟧
+Unit 8,make up,,与……言归于好,"⟦Sometimes my friends and I argue but don't know how to make up.⟧⟦有时我和朋友们会争吵，却不知道怎样和好。⟧⟦They had a fight yesterday, but they made up this morning.⟧⟦他们昨天吵了一架，但今天早上和好了。⟧"
+Unit 8,in person,,亲自；亲身,"⟦I understand, but meeting in person is not always easy.⟧⟦我明白，但亲自见面并不总是那么容易。⟧⟦Can you imagine talking with some historical characters in person?⟧⟦你能想象亲自和一些历史人物交谈吗？⟧"
+Unit 8,prefer,/prɪˈfɜː(r)/,v. 较喜欢,"⟦Some of you may prefer texting, but it takes longer and can make things worse if you're not careful with your words.⟧⟦你们有些人可能更喜欢发短信，但这样更费时间，而且如果说话不注意，会让事情变得更糟。⟧⟦As for me, I prefer to study with a group.⟧⟦至于我，我更喜欢和小组一起学习。⟧"
+Unit 8,calm,/kɑːm/,adj. 镇静的；沉着的；v. 使平静；使镇静,"⟦If you stay calm and say sorry, it will help.⟧⟦如果你保持冷静并道歉，会有帮助的。⟧⟦The dogs must be calm, follow orders, and behave well.⟧⟦这些狗必须冷静、服从命令、表现良好。⟧"
+Unit 8,worry about,,为……担心,"⟦Why does Jason worry about talking on the phone?⟧⟦为什么贾森担心打电话？⟧⟦The artist smiled and said, ""Don't worry about what others think.""⟧⟦这位艺术家笑着说：“别担心别人怎么想。”⟧"
+Unit 8,expression,/ɪkˈspreʃn/,n. 表达方式；表达,⟦What expressions can you use to talk about future plans?⟧⟦你可以用哪些表达来谈论未来的计划？⟧⟦Have you noticed the new and cool expressions online?⟧⟦你注意到网上那些新潮的表达了吗？⟧
+Unit 8,chance,/tʃɑːns/,n. 机会；可能性；adj. 意外的；偶然的,"⟦If you want to make some new friends, this is a good chance.⟧⟦如果你想交些新朋友，这是个好机会。⟧⟦It was a great chance to enjoy and understand traditional culture.⟧⟦这是一个欣赏和了解传统文化的好机会。⟧"
+Unit 8,meeting,/ˈmiːtɪŋ/,n. 会面；会议,"⟦Now I think meeting new people is really fun!⟧⟦现在我觉得结识新朋友真的很有趣！⟧⟦After knowing the reason, the family had a meeting.⟧⟦知道原因后，全家人开了个会。⟧"
+Unit 8,difficulty,/ˈdɪfɪkəlti/,n. 困难；难题,"⟦But there were also difficulties, and sometimes I just wanted to give up.⟧⟦但也有困难，有时我真想放弃。⟧⟦We can also see Chinese people's strong will to overcome any difficulty.⟧⟦我们还能看到中国人战胜一切困难的坚强意志。⟧"
+Unit 8,right away,,立即；马上,"⟦I'll call you right away.⟧⟦我马上给你打电话。⟧⟦""She won our hearts right away,"" said Carrie's mother, laughing.⟧⟦“她一下子就赢得了我们的心。”卡丽的妈妈笑着说。⟧"
+Unit 8,line,/laɪn/,n. 字行；便条；线,⟦Please write your name on the first line.⟧⟦请把你的名字写在第一行。⟧⟦They crossed the finish line as a group.⟧⟦他们一起冲过了终点线。⟧
+Unit 8,drop a line,,给……写信,
+Unit 8,detail,/ˈdiːteɪl/,n. 细节；详情,"⟦Don't share personal details, like your address, school name, or phone number.⟧⟦不要分享个人信息，比如你的住址、学校名称或电话号码。⟧⟦Your summary should include the basic information without unnecessary details.⟧⟦你的摘要应包括基本信息，不要有多余的细节。⟧"
+Unit 8,reunion,/ˌriːˈjuːniən/,n. 团聚；重逢；聚会,⟦We have a family reunion dinner on the eve of the Spring Festival.⟧⟦除夕我们全家吃团圆饭。⟧⟦Our class will have a reunion ten years later.⟧⟦我们班十年后要聚会。⟧
+Unit 8,seriously,/ˈsɪəriəsli/,adv. 严肃地；认真地,"⟦But promise me you'll think about it seriously.⟧⟦但答应我，你会认真考虑这件事。⟧⟦More seriously, it can make it harder to think clearly, solve problems, or stay calm.⟧⟦更严重的是，它会让人更难清晰思考、解决问题或保持冷静。⟧"
+Unit 8,training,/ˈtreɪnɪŋ/,n. 训练；培训,"⟦The new season is coming, so it's time to make a plan for our training.⟧⟦新赛季就要到了，是时候制订训练计划了。⟧⟦He kept training, taking part in competitions, and winning prizes.⟧⟦他坚持训练、参加比赛、获得奖项。⟧"
+Unit 8,nervous,/ˈnɜːvəs/,adj. 担忧的；焦虑的；胆怯的,"⟦Do you get nervous when you talk to someone?⟧⟦你和别人说话时会紧张吗？⟧⟦Her coach and mother sat beside me, as nervous as I was.⟧⟦她的教练和妈妈坐在我旁边，和我一样紧张。⟧"
+Unit 8,stranger,/ˈstreɪndʒə(r)/,n. 陌生人,"⟦Do you find it hard to have a conversation with a stranger?⟧⟦你觉得和陌生人交谈很难吗？⟧⟦But now, he speaks confidently in front of strangers.⟧⟦但现在，他在陌生人面前也能自信地说话。⟧"
+Unit 8,tip,/tɪp/,n. 指点；实用的提示；尖端；v. （使）倾斜；倒出；给小费,⟦Here are some tips for making better conversations.⟧⟦这里有一些让交谈更顺利的小建议。⟧⟦Train your brain for better sleep with 3 tips.⟧⟦用三个小窍门训练你的大脑，让你睡得更好。⟧
+Unit 8,carefully,/ˈkeəfəli/,adv. 认真地；仔细地；小心地,"⟦Listen carefully and answer the questions.⟧⟦仔细听并回答问题。⟧⟦Listening carefully, you will find a noisy world.⟧⟦仔细听，你会发现一个热闹的世界。⟧"
+Unit 8,show interest in,,对……表现出兴趣,
+Unit 8,listener,/ˈlɪsənə(r)/,n. 听者,⟦What do you think makes a good listener?⟧⟦你认为怎样才算一个好的倾听者？⟧⟦Are you a good listener?⟧⟦你是一个好的倾听者吗？⟧
+Unit 8,point,/pɔɪnt/,n. 观点；重点；v. 指向；瞄准,"⟦If you want to make the other person happy, mention his or her strong points.⟧⟦如果你想让对方高兴，就提提他或她的长处。⟧⟦Some leaves always have five points on them.⟧⟦有些叶子总是有五个尖。⟧"
+Unit 8,surely,/ˈʃʊəli/,adv. 想必；必定,"⟦If someone tells you their hobby and you can ask questions about it, they will surely be happy to continue the conversation.⟧⟦如果有人告诉你他们的爱好，而你能就此提问，他们肯定会很乐意继续聊下去。⟧⟦Different kinds of activities at break time will surely benefit us a lot.⟧⟦课间各种各样的活动一定会让我们受益匪浅。⟧"
+Unit 8,continue,/kənˈtɪnjuː/,v. 持续；继续做,"⟦I'm going to continue with my boring work.⟧⟦我要继续做我那枯燥的工作了。⟧⟦At school, Emma and the other girls continued to tease her.⟧⟦在学校，埃玛和其他女孩继续取笑她。⟧"
+Unit 8,impolite,/ˌɪmpəˈlaɪt/,adj. 不礼貌的；粗鲁的,"⟦However, it is impolite to ask someone's age, weight, or other personal information.⟧⟦然而，询问别人的年龄、体重或其他个人信息是不礼貌的。⟧⟦No matter how impolite he was, the couple always politely said hello.⟧⟦无论他多么无礼，那对夫妇总是礼貌地打招呼。⟧"
+Unit 8,personal,/ˈpɜːsənl/,adj. 个人的；私人的,⟦Why is it important to keep your personal details private?⟧⟦为什么保护个人信息隐私很重要？⟧⟦Maybe that's why I told her about my personal life.⟧⟦也许这就是我把私人生活告诉她的原因。⟧
+Unit 8,argue with,,与某人争论,
+Unit 8,move on,,换话题；开始做（别的事）,"⟦Just move on to another topic.⟧⟦换个话题就好。⟧⟦You can start with simple storybooks, and then move on to English magazines or newspapers.⟧⟦你可以从简单的故事书开始，然后再读英文杂志或报纸。⟧"
+Unit 8,sincere,/sɪnˈsɪə(r)/,adj. 真诚的；诚实的,"⟦Be honest and sincere.⟧⟦要诚实真诚。⟧⟦To them, any hug is offensive if it's not sincere.⟧⟦在他们看来，任何不真诚的拥抱都是冒犯。⟧"
+Unit 8,pay,/peɪ/,v. 付费；交纳；偿还；n. 工资；薪水,⟦How much did you pay for the book?⟧⟦你买这本书花了多少钱？⟧⟦How much should a family of three pay for the camp?⟧⟦一家三口参加这个营地活动要付多少钱？⟧
+Unit 8,attention,/əˈtenʃn/,n. 注意；专心；关注,"⟦Pay attention to your body language.⟧⟦注意你的肢体语言。⟧⟦If you are looking for some signs of the weather, pay attention to nature.⟧⟦如果你在寻找天气变化的迹象，就留意大自然吧。⟧"
+Unit 8,pay attention,,注意；关注,"⟦Pay attention to the intonation and pauses.⟧⟦注意语调和停顿。⟧⟦If you are looking for some signs of the weather, pay attention to nature.⟧⟦如果你在寻找天气变化的迹象，就留意大自然吧。⟧"
+Unit 8,be yourself,,行为自然；不做作,"⟦Stand up straight, smile, and be yourself—you have a lot to offer.⟧⟦站直，微笑，做真实的自己——你有很多闪光点。⟧⟦Don't try to be like others. Just be yourself.⟧⟦不要试图模仿别人，做你自己就好。⟧"
+Unit 8,offer,/ˈɒfə(r)/,v. 提供；主动提出；n. 主动提议；出价,"⟦Stand up straight, smile, and be yourself—you have a lot to offer.⟧⟦站直，微笑，做真实的自己——你有很多闪光点。⟧⟦To celebrate the Year of the Snake, Shanghai offers lots of great events.⟧⟦为庆祝蛇年，上海举办了很多精彩的活动。⟧"
+Unit 8,reasonable,/ˈriːznəbl/,adj. 公平的；合理的,⟦Do you think the tips are reasonable?⟧⟦你认为这些建议合理吗？⟧⟦Sounds reasonable.⟧⟦听起来有道理。⟧
+Unit 8,social,/ˈsəʊʃl/,adj. 社会的；社交的；n. 联谊会；联欢会,⟦What do people use social media for?⟧⟦人们用社交媒体做什么？⟧⟦How can family and friends help you in social situations?⟧⟦在社交场合中，家人和朋友怎样能帮助你？⟧
+Unit 8,medium,/ˈmiːdiəm/,n. 媒介；手段；adj. 中等的；适中的,⟦The internet is an important medium for learning.⟧⟦互联网是一种重要的学习媒介。⟧⟦Cook over a medium heat.⟧⟦用中火烹饪。⟧
+Unit 8,social media,,社交媒体,"⟦Social media allows people to connect with friends, share experiences, and stay on trend.⟧⟦社交媒体让人们能与朋友联系、分享经历、紧跟潮流。⟧⟦Once your video is ready, share it with friends and classmates or on social media.⟧⟦视频做好后，就分享给朋友和同学，或者发到社交媒体上。⟧"
+Unit 8,trust,/trʌst/,n. & v. 信任；相信,⟦Friends should trust each other.⟧⟦朋友之间应该互相信任。⟧⟦I thought he was showing his trust to me by doing this.⟧⟦我认为他这样做是在向我表示信任。⟧
+Unit 8,misunderstanding,/ˌmɪsʌndəˈstændɪŋ/,n. 误解；误会,"⟦Talking face to face can keep us away from misunderstandings.⟧⟦面对面交谈可以让我们避免误会。⟧⟦In the past, many foreigners held some misunderstandings and wrong opinions of China.⟧⟦过去，许多外国人对中国存在一些误解和错误看法。⟧"
+Unit 8,event,/ɪˈvent/,n. 公开活动；重要事情,⟦The event will take place at 9 a.m. on 10th January.⟧⟦活动将于1月10日上午9点举行。⟧⟦How will children get the books they enjoy in the event?⟧⟦在这次活动中，孩子们将怎样得到他们喜欢的书？⟧
+Unit 8,take place,,发生；进行,⟦The event will take place at 9 a.m. on 10th January.⟧⟦活动将于1月10日上午9点举行。⟧⟦Kid Inventors' Day takes place on January 17th every year.⟧⟦每年的1月17日是少年发明家日。⟧
+Unit 8,cost,/kɒst/,n. 费用；价钱；代价；v. 价格为；使损失；使付出努力,"⟦If you are able to attend the event, we will cover all your travel and hotel costs.⟧⟦如果你能参加这次活动，我们将承担你全部的交通和住宿费用。⟧⟦And of course it cost a lot of money.⟧⟦当然，这花了很多钱。⟧"
+Unit 8,opportunity,/ˌɒpəˈtjuːnəti/,n. 机会；时机,"⟦The event is an excellent opportunity for students, parents, and teachers to hear new opinions and ideas.⟧⟦这次活动是学生、家长和老师听取新观点和新想法的绝佳机会。⟧⟦It's a great opportunity for children to improve their football skills.⟧⟦这是孩子们提高足球技术的好机会。⟧"
+Unit 8,benefit,/ˈbenɪfɪt/,v. 对……有用；使受益；n. 益处；成效,⟦Reading benefits us a lot.⟧⟦阅读让我们受益匪浅。⟧⟦Just three exercise snacks a day can benefit your physical health.⟧⟦每天只做三次“运动零食”就能有益身体健康。⟧
+Unit 8,reply,/rɪˈplaɪ/,n. & v. 回答；回复,"⟦We are looking forward to your reply.⟧⟦我们期待您的回复。⟧⟦""Nobody needs me or loves me,"" replied the sad tree.⟧⟦“没有人需要我，也没有人爱我。”伤心的树回答说。⟧"
+Unit 8,honour,/ˈɒnə(r)/,n. 荣幸；尊敬；v. 给……荣誉；表彰,⟦It would be a great honour to have you speak at our school.⟧⟦如果您能来我校演讲，我们将倍感荣幸。⟧⟦It's an honour to be chosen as the class monitor.⟧⟦被选为班长是一种荣誉。⟧
+Unit 8,sincerely,/sɪnˈsɪəli/,adv. 真诚地；诚实地,"⟦I sincerely hope you can come to my birthday party.⟧⟦我真诚地希望你能来参加我的生日聚会。⟧⟦Yours sincerely, Li Hua⟧⟦你真诚的，李华⟧"
+Unit 8,opening,/ˈəʊpənɪŋ/,adj. 开篇的；开始的；n. 开始；孔；洞,"⟦Decide whether each sentence is the opening or the closing for an invitation letter.⟧⟦判断每个句子是邀请信的开头还是结尾。⟧⟦In the opening match, Changzhou Team had a close game with Nantong Team.⟧⟦在揭幕战中，常州队和南通队打得难分难解。⟧"
+Unit 8,closing,/ˈkləʊzɪŋ/,adj. 结尾的；结束的；n. 停业；关闭,⟦Decide whether each sentence is the opening or the closing for an invitation letter.⟧⟦判断每个句子是邀请信的开头还是结尾。⟧⟦The closing time changes throughout the year.⟧⟦闭馆时间全年会有变化。⟧
+Unit 8,sentence,/ˈsentəns/,n. 句子；判决；v. 判决；宣判,⟦Notice the difference in stress and meaning of the same sentence.⟧⟦注意同一个句子在重音和意思上的不同。⟧⟦Which of the following sentences can be put in the blank?⟧⟦下列哪个句子可以放入空白处？⟧
+Unit 8,date,/deɪt/,n. 日期；日子；约会；v. 确定年代；注明日期,"⟦Please write the date at the top of the letter.⟧⟦请在信的顶部写上日期。⟧⟦Once you've made sure, add the trip date to your calendars.⟧⟦确定之后，就把出行日期记到你的日历上。⟧"
+Unit 8,clause,/klɔːz/,n. 从句；分句,⟦Can you use if-clauses to talk about possible future actions?⟧⟦你能用if从句谈论将来可能的行动吗？⟧⟦An if-clause can come at the beginning or the end of a sentence.⟧⟦if从句可以放在句首，也可以放在句尾。⟧

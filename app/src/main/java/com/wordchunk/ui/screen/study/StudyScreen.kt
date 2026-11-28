@@ -1,0 +1,566 @@
+package com.wordchunk.ui.screen.study
+
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import com.wordchunk.core.audio.TtsSpeaker
+import com.wordchunk.core.audio.TtsStatus
+import com.wordchunk.core.importer.ExampleCodec
+import com.wordchunk.core.importer.ExampleSentence
+import com.wordchunk.core.phonics.SplitResult
+import com.wordchunk.core.phonics.SyllableChunk
+import com.wordchunk.core.phonics.SyllableSplitter
+import com.wordchunk.core.settings.SettingsRepository
+import com.wordchunk.core.text.TargetFinder
+import com.wordchunk.data.model.WordWithState
+import com.wordchunk.data.repo.StudyRepository
+import com.wordchunk.data.repo.WordBookRepository
+import com.wordchunk.ui.components.EmptyState
+import com.wordchunk.ui.components.SelectChip
+import com.wordchunk.ui.components.SimpleTopBar
+import com.wordchunk.ui.components.SyllableHeadline
+import com.wordchunk.ui.components.TagChip
+import com.wordchunk.ui.components.ThinProgressBar
+import com.wordchunk.ui.rememberViewModel
+import com.wordchunk.ui.theme.SemanticColors
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+data class StudyState(
+    val loading: Boolean = true,
+    val cards: List<WordWithState> = emptyList(),
+    val index: Int = 0,
+    val units: List<String> = emptyList(),
+    val selectedUnit: String? = null,
+    val pendingOnly: Boolean = false,
+    val split: SplitResult? = null,
+    val exampleVariant: Int = 0,
+    val highlightedRange: IntRange? = null,
+    val ttsRate: Float = 1f,
+    val ttsStatus: TtsStatus = TtsStatus.INITIALIZING,
+    val lastMarked: Boolean? = null
+) {
+    val current: WordWithState? get() = cards.getOrNull(index)
+    val progress: Float get() = if (cards.isEmpty()) 0f else (index + 1f) / cards.size
+    val examples: List<ExampleSentence> get() = current?.let { ExampleCodec.decode(it.example) } ?: emptyList()
+}
+
+class StudyViewModel(
+    private val bookId: Long,
+    private val studyRepository: StudyRepository,
+    private val bookRepository: WordBookRepository,
+    private val settingsRepository: SettingsRepository,
+    private val tts: TtsSpeaker
+) : ViewModel() {
+
+    private val _state = MutableStateFlow(StudyState())
+    val state: StateFlow<StudyState> = _state.asStateFlow()
+
+    init {
+        viewModelScope.launch {
+            val units = withContext(Dispatchers.IO) {
+                bookRepository.units(bookId).map { it.unit }
+            }
+            _state.value = _state.value.copy(units = units)
+        }
+        viewModelScope.launch {
+            settingsRepository.settings.collect { settings ->
+                _state.value = _state.value.copy(ttsRate = settings.ttsRate)
+            }
+        }
+        viewModelScope.launch {
+            tts.status.collect { status ->
+                _state.value = _state.value.copy(ttsStatus = status)
+            }
+        }
+        load()
+    }
+
+    /** 默认按词表顺序；打开「只看待学」后改用每日新词/到期词批次。 */
+    fun load(
+        unit: String? = _state.value.selectedUnit,
+        pendingOnly: Boolean = _state.value.pendingOnly
+    ) {
+        viewModelScope.launch {
+            val settings = settingsRepository.settings.first()
+            val cards = withContext(Dispatchers.IO) {
+                if (pendingOnly) {
+                    studyRepository.loadStudyBatch(
+                        bookId,
+                        settings.dailyNewTarget.coerceIn(5, 60),
+                        dueFirst = true,
+                        unit = unit
+                    )
+                } else {
+                    studyRepository.orderedPool(bookId, unit = unit)
+                }
+            }
+            _state.value = StudyState(
+                loading = false,
+                cards = cards,
+                selectedUnit = unit,
+                pendingOnly = pendingOnly,
+                split = cards.firstOrNull()?.let { SyllableSplitter.split(it.term) },
+                ttsRate = settings.ttsRate,
+                ttsStatus = tts.status.value,
+                units = _state.value.units
+            )
+        }
+    }
+
+    fun selectUnit(unit: String?) = load(unit = unit)
+
+    fun togglePendingOnly() = load(pendingOnly = !_state.value.pendingOnly)
+
+    private fun show(index: Int) {
+        val state = _state.value
+        val card = state.cards.getOrNull(index) ?: return
+        _state.value = state.copy(
+            index = index,
+            split = SyllableSplitter.split(card.term),
+            exampleVariant = 0,
+            highlightedRange = null,
+            lastMarked = null
+        )
+    }
+
+    fun next() {
+        val state = _state.value
+        if (state.cards.isEmpty()) return
+        show((state.index + 1) % state.cards.size)
+    }
+
+    fun previous() {
+        val state = _state.value
+        if (state.cards.isEmpty()) return
+        show((state.index - 1 + state.cards.size) % state.cards.size)
+    }
+
+    fun speakWord() {
+        val state = _state.value
+        state.current?.let { tts.speak(it.term, rate = state.ttsRate) }
+    }
+
+    fun speakChunk(chunk: SyllableChunk) {
+        val state = _state.value
+        tts.speak(chunk.text, rate = (state.ttsRate * 0.85f).coerceIn(0.5f, 2f))
+        val example = currentExample()
+        val item = state.current
+        val range = if (example != null && item != null) {
+            TargetFinder.mapChunkRange(example.en, item.term, chunk.start, chunk.end)
+        } else {
+            null
+        }
+        _state.value = state.copy(highlightedRange = range)
+    }
+
+    fun speakExample(text: String) {
+        tts.speak(text, rate = _state.value.ttsRate)
+    }
+
+    fun cycleExample() {
+        val state = _state.value
+        if (state.examples.size <= 1) return
+        _state.value = state.copy(
+            exampleVariant = (state.exampleVariant + 1) % state.examples.size,
+            highlightedRange = null
+        )
+    }
+
+    fun toggleStar() {
+        val state = _state.value
+        val current = state.current ?: return
+        val newValue = !current.isStarred
+        _state.value = state.copy(
+            cards = state.cards.map {
+                if (it.id == current.id) it.copy(isStarred = newValue) else it
+            }
+        )
+        viewModelScope.launch { studyRepository.toggleStar(current.id) }
+    }
+
+    /** 只记录掌握程度，不自动切词——上下切换完全由底部按钮控制。 */
+    fun mark(correct: Boolean) {
+        val state = _state.value
+        val current = state.current ?: return
+        _state.value = state.copy(lastMarked = correct)
+        viewModelScope.launch {
+            withContext(Dispatchers.IO) { studyRepository.markStudy(current.id, correct) }
+            delay(1200)
+            if (_state.value.lastMarked == correct) {
+                _state.value = _state.value.copy(lastMarked = null)
+            }
+        }
+    }
+
+    private fun currentExample(): ExampleSentence? {
+        val state = _state.value
+        val examples = state.examples
+        return examples.getOrNull(state.exampleVariant.coerceAtMost(maxOf(examples.size - 1, 0)))
+    }
+}
+
+@Composable
+fun StudyScreen(bookId: Long, onBack: () -> Unit) {
+    val viewModel = rememberViewModel<StudyViewModel>(key = "study-$bookId") {
+        StudyViewModel(
+            bookId,
+            it.studyRepository,
+            it.bookRepository,
+            it.settingsRepository,
+            it.ttsSpeaker
+        )
+    }
+    val state by viewModel.state.collectAsStateWithLifecycle()
+
+    Column(modifier = Modifier.fillMaxSize()) {
+        SimpleTopBar(
+            title = "背单词",
+            onBack = onBack,
+            trailing = { TextButton(onClick = viewModel::speakWord) { Text("朗读") } }
+        )
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            SelectChip(text = "整册", selected = state.selectedUnit == null) {
+                viewModel.selectUnit(null)
+            }
+            state.units.forEach { unit ->
+                SelectChip(text = unit, selected = state.selectedUnit == unit) {
+                    viewModel.selectUnit(unit)
+                }
+            }
+            SelectChip(text = "只看待学", selected = state.pendingOnly) {
+                viewModel.togglePendingOnly()
+            }
+        }
+        Spacer(Modifier.size(8.dp))
+
+        when {
+            state.loading -> Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth(),
+                contentAlignment = Alignment.Center
+            ) { Text("加载中…") }
+
+            state.cards.isEmpty() -> Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth(),
+                contentAlignment = Alignment.Center
+            ) {
+                EmptyState(
+                    title = if (state.pendingOnly) "这一组学完了" else "没有可学的词",
+                    message = if (state.pendingOnly) {
+                        "待学词已经过完一遍。可以切回整册按词表顺序继续，或去复习页重练。"
+                    } else {
+                        "这个词书里还没有词条，先去导入或内置词库。"
+                    },
+                    actionLabel = "重新取词",
+                    onAction = { viewModel.load() }
+                )
+            }
+
+            else -> {
+                val current = state.current
+                val split = state.split
+                if (current == null || split == null) {
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth(),
+                        contentAlignment = Alignment.Center
+                    ) { EmptyState(title = "没有可学的词", message = "这个词书里还没有词条。") }
+                } else {
+                    StudyCardArea(
+                        modifier = Modifier.weight(1f),
+                        state = state,
+                        current = current,
+                        split = split,
+                        onSpeakWord = viewModel::speakWord,
+                        onSpeakChunk = viewModel::speakChunk,
+                        onSpeakExample = viewModel::speakExample,
+                        onToggleStar = viewModel::toggleStar,
+                        onCycleExample = viewModel::cycleExample,
+                        onMark = viewModel::mark,
+                        onPrevious = viewModel::previous,
+                        onNext = viewModel::next
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun StudyCardArea(
+    modifier: Modifier = Modifier,
+    state: StudyState,
+    current: WordWithState,
+    split: SplitResult,
+    onSpeakWord: () -> Unit,
+    onSpeakChunk: (SyllableChunk) -> Unit,
+    onSpeakExample: (String) -> Unit,
+    onToggleStar: () -> Unit,
+    onCycleExample: () -> Unit,
+    onMark: (Boolean) -> Unit,
+    onPrevious: () -> Unit,
+    onNext: () -> Unit
+) {
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        StudyProgressBlock(state = state)
+
+        Card(
+            modifier = Modifier
+                .weight(1.05f)
+                .fillMaxWidth(),
+            shape = RoundedCornerShape(18.dp),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
+            elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+        ) {
+            SyllableHeadline(
+                word = split.word,
+                chunks = split.chunks,
+                fallback = split.fallback,
+                phonetic = current.phonetic,
+                isStarred = current.isStarred,
+                onSpeak = onSpeakWord,
+                onChunkSpeak = onSpeakChunk,
+                onToggleStar = onToggleStar,
+                compact = true,
+                modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp)
+            )
+        }
+
+        val examples = state.examples
+        val example = examples.getOrNull(state.exampleVariant.coerceAtMost(maxOf(examples.size - 1, 0)))
+        CompactStudyCard(
+            title = "例句",
+            modifier = Modifier
+                .weight(1.1f)
+                .fillMaxWidth()
+        ) {
+            if (example != null && example.en.isNotBlank()) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    TagChip(text = "example")
+                    TextButton(onClick = { onSpeakExample(example.en) }) {
+                        Text("朗读", style = MaterialTheme.typography.labelMedium)
+                    }
+                    if (examples.size > 1) {
+                        TextButton(onClick = onCycleExample) {
+                            Text("换一句", style = MaterialTheme.typography.labelMedium)
+                        }
+                    }
+                }
+                ExampleText(
+                    sentence = example.en,
+                    term = current.term,
+                    highlight = state.highlightedRange,
+                    maxLines = 2
+                )
+                if (example.zh.isNotBlank()) {
+                    Text(
+                        text = example.zh,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = SemanticColors.muted,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            } else {
+                Text(
+                    text = "这一词暂无例句，可直接看释义记忆。",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = SemanticColors.muted
+                )
+            }
+        }
+
+        CompactStudyCard(
+            title = "中文释义",
+            modifier = Modifier
+                .weight(0.55f)
+                .fillMaxWidth()
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                TagChip(text = "释义")
+                Text(
+                    text = current.meaning,
+                    style = MaterialTheme.typography.bodyLarge,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            OutlinedButton(onClick = { onMark(false) }, modifier = Modifier.weight(1f)) {
+                Text("不认识", color = SemanticColors.wrong)
+            }
+            Button(onClick = { onMark(true) }, modifier = Modifier.weight(1f)) { Text("认识") }
+        }
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            TextButton(onClick = onPrevious) { Text("上一个") }
+            TextButton(onClick = onNext) { Text("下一个") }
+        }
+    }
+}
+
+@Composable
+private fun StudyProgressBlock(state: StudyState) {
+    Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
+        ThinProgressBar(ratio = state.progress)
+        Spacer(Modifier.size(4.dp))
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Text(
+                text = "${state.index + 1} / ${state.cards.size}",
+                style = MaterialTheme.typography.labelSmall,
+                color = SemanticColors.muted
+            )
+            val feedback = when (state.lastMarked) {
+                true -> "已记录：认识"
+                false -> "已记录：不认识"
+                null -> null
+            }
+            when {
+                feedback != null -> Text(
+                    text = feedback,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = if (state.lastMarked == true) SemanticColors.correct else SemanticColors.wrong
+                )
+
+                state.ttsStatus == TtsStatus.MISSING_VOICE || state.ttsStatus == TtsStatus.FAILED -> Text(
+                    text = "缺少英语语音包",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = SemanticColors.wrong
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun CompactStudyCard(
+    title: String,
+    modifier: Modifier = Modifier,
+    content: @Composable ColumnScope.() -> Unit
+) {
+    Card(
+        modifier = modifier,
+        shape = RoundedCornerShape(14.dp),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.labelSmall,
+                color = SemanticColors.muted
+            )
+            content()
+        }
+    }
+}
+
+/** 例句中目标词加粗；点了音节块时改为高亮对应片段。 */
+@Composable
+private fun ExampleText(
+    sentence: String,
+    term: String,
+    highlight: IntRange?,
+    maxLines: Int = 2
+) {
+    val range = highlight ?: TargetFinder.findTargetRange(sentence, term)
+    val text = buildAnnotatedString {
+        if (range == null || range.first !in sentence.indices || range.last !in sentence.indices) {
+            append(sentence)
+        } else {
+            append(sentence.substring(0, range.first))
+            withStyle(
+                SpanStyle(
+                    color = MaterialTheme.colorScheme.primary,
+                    fontWeight = FontWeight.SemiBold
+                )
+            ) {
+                append(sentence.substring(range))
+            }
+            append(sentence.substring(range.last + 1))
+        }
+    }
+    Text(
+        text = text,
+        style = MaterialTheme.typography.bodyMedium,
+        maxLines = maxLines,
+        overflow = TextOverflow.Ellipsis
+    )
+}
