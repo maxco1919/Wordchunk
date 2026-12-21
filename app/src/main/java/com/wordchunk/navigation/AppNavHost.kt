@@ -12,6 +12,7 @@ import com.wordchunk.ui.screen.library.BookDetailScreen
 import com.wordchunk.ui.screen.library.LibraryScreen
 import com.wordchunk.ui.screen.review.ReviewScreen
 import com.wordchunk.ui.screen.settings.SettingsScreen
+import com.wordchunk.ui.screen.stats.StatsScreen
 import com.wordchunk.ui.screen.study.StudyScreen
 
 @Composable
@@ -27,7 +28,8 @@ fun AppNavHost() {
                 onOpenSettings = { nav.navigate(Routes.SETTINGS) },
                 onOpenStudy = { nav.navigate(Routes.study(it)) },
                 onOpenDictation = { nav.navigate(Routes.dictation(it)) },
-                onOpenReview = { nav.navigate(Routes.review(it)) }
+                onOpenReview = { nav.navigate(Routes.review(it)) },
+                onOpenStats = { nav.navigate(Routes.STATS) }
             )
         }
 
@@ -70,6 +72,10 @@ fun AppNavHost() {
 
         composable(Routes.SETTINGS) {
             SettingsScreen(onBack = { nav.popBackStack() })
+        }
+
+        composable(Routes.STATS) {
+            StatsScreen(onBack = { nav.popBackStack() })
         }
     }
 }

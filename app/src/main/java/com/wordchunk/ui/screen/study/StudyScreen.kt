@@ -1,10 +1,12 @@
 package com.wordchunk.ui.screen.study
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -21,7 +23,10 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.SpanStyle
@@ -30,7 +35,10 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import com.wordchunk.core.audio.TtsSpeaker
@@ -40,6 +48,8 @@ import com.wordchunk.core.importer.ExampleSentence
 import com.wordchunk.core.phonics.SplitResult
 import com.wordchunk.core.phonics.SyllableChunk
 import com.wordchunk.core.phonics.SyllableSplitter
+import com.wordchunk.core.review.StatsCalculator
+import com.wordchunk.core.review.StudyGrade
 import com.wordchunk.core.settings.SettingsRepository
 import com.wordchunk.core.text.TargetFinder
 import com.wordchunk.data.model.WordWithState
@@ -74,7 +84,9 @@ data class StudyState(
     val highlightedRange: IntRange? = null,
     val ttsRate: Float = 1f,
     val ttsStatus: TtsStatus = TtsStatus.INITIALIZING,
-    val lastMarked: Boolean? = null
+    val lastGrade: StudyGrade? = null,
+    val autoSpeak: Boolean = true,
+    val todayCount: Int = 0
 ) {
     val current: WordWithState? get() = cards.getOrNull(index)
     val progress: Float get() = if (cards.isEmpty()) 0f else (index + 1f) / cards.size
@@ -101,12 +113,25 @@ class StudyViewModel(
         }
         viewModelScope.launch {
             settingsRepository.settings.collect { settings ->
-                _state.value = _state.value.copy(ttsRate = settings.ttsRate)
+                _state.value = _state.value.copy(
+                    ttsRate = settings.ttsRate,
+                    autoSpeak = settings.autoSpeak
+                )
             }
         }
         viewModelScope.launch {
             tts.status.collect { status ->
+                val wasReady = _state.value.ttsStatus == TtsStatus.READY
                 _state.value = _state.value.copy(ttsStatus = status)
+                // 语音引擎首次就绪时补播当前词：首次进入页面时 TTS 初始化通常比取词慢。
+                if (!wasReady && status == TtsStatus.READY && _state.value.autoSpeak) speakWord()
+            }
+        }
+        viewModelScope.launch {
+            val todayKey = StatsCalculator.dayKey(System.currentTimeMillis())
+            studyRepository.observeDaily().collect { list ->
+                val count = list.firstOrNull { it.dayKey == todayKey }?.reviewedCount ?: 0
+                _state.value = _state.value.copy(todayCount = count)
             }
         }
         load()
@@ -139,8 +164,12 @@ class StudyViewModel(
                 split = cards.firstOrNull()?.let { SyllableSplitter.split(it.term) },
                 ttsRate = settings.ttsRate,
                 ttsStatus = tts.status.value,
+                autoSpeak = settings.autoSpeak,
+                todayCount = _state.value.todayCount,
                 units = _state.value.units
             )
+            // 切到新单元/新批次时自动朗读第一个词（设置里可关）。
+            if (settings.autoSpeak && cards.isNotEmpty()) speakWord()
         }
     }
 
@@ -156,8 +185,10 @@ class StudyViewModel(
             split = SyllableSplitter.split(card.term),
             exampleVariant = 0,
             highlightedRange = null,
-            lastMarked = null
+            lastGrade = null
         )
+        // 换词后自动朗读，省去每次手动点「朗读」。
+        if (state.autoSpeak) speakWord()
     }
 
     fun next() {
@@ -194,6 +225,10 @@ class StudyViewModel(
         tts.speak(text, rate = _state.value.ttsRate)
     }
 
+    fun refreshTts() = tts.refresh()
+
+    fun openTtsSettings() = tts.openTtsSettings()
+
     fun cycleExample() {
         val state = _state.value
         if (state.examples.size <= 1) return
@@ -215,16 +250,16 @@ class StudyViewModel(
         viewModelScope.launch { studyRepository.toggleStar(current.id) }
     }
 
-    /** 只记录掌握程度，不自动切词——上下切换完全由底部按钮控制。 */
-    fun mark(correct: Boolean) {
+    /** 三档反馈只记录掌握程度，不自动切词——上下切换完全由底部按钮控制。 */
+    fun mark(grade: StudyGrade) {
         val state = _state.value
         val current = state.current ?: return
-        _state.value = state.copy(lastMarked = correct)
+        _state.value = state.copy(lastGrade = grade)
         viewModelScope.launch {
-            withContext(Dispatchers.IO) { studyRepository.markStudy(current.id, correct) }
+            withContext(Dispatchers.IO) { studyRepository.markStudy(current.id, grade) }
             delay(1200)
-            if (_state.value.lastMarked == correct) {
-                _state.value = _state.value.copy(lastMarked = null)
+            if (_state.value.lastGrade == grade) {
+                _state.value = _state.value.copy(lastGrade = null)
             }
         }
     }
@@ -248,6 +283,20 @@ fun StudyScreen(bookId: Long, onBack: () -> Unit) {
         )
     }
     val state by viewModel.state.collectAsStateWithLifecycle()
+
+    val awaitingTtsSettings = remember { mutableStateOf(false) }
+    val lifecycleOwner = LocalLifecycleOwner.current
+    // 从系统语音设置回来时重新扫描引擎，缺语音包的提示会自动刷新。
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME && awaitingTtsSettings.value) {
+                awaitingTtsSettings.value = false
+                viewModel.refreshTts()
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         SimpleTopBar(
@@ -326,7 +375,11 @@ fun StudyScreen(bookId: Long, onBack: () -> Unit) {
                         onCycleExample = viewModel::cycleExample,
                         onMark = viewModel::mark,
                         onPrevious = viewModel::previous,
-                        onNext = viewModel::next
+                        onNext = viewModel::next,
+                        onOpenTtsSettings = {
+                            awaitingTtsSettings.value = true
+                            viewModel.openTtsSettings()
+                        }
                     )
                 }
             }
@@ -345,9 +398,10 @@ private fun StudyCardArea(
     onSpeakExample: (String) -> Unit,
     onToggleStar: () -> Unit,
     onCycleExample: () -> Unit,
-    onMark: (Boolean) -> Unit,
+    onMark: (StudyGrade) -> Unit,
     onPrevious: () -> Unit,
-    onNext: () -> Unit
+    onNext: () -> Unit,
+    onOpenTtsSettings: () -> Unit
 ) {
     Column(
         modifier = modifier
@@ -355,7 +409,7 @@ private fun StudyCardArea(
             .padding(horizontal = 12.dp, vertical = 8.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        StudyProgressBlock(state = state)
+        StudyProgressBlock(state = state, onOpenTtsSettings = onOpenTtsSettings)
 
         Card(
             modifier = Modifier
@@ -449,12 +503,30 @@ private fun StudyCardArea(
 
         Row(
             modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            OutlinedButton(onClick = { onMark(false) }, modifier = Modifier.weight(1f)) {
+            val compactPadding = PaddingValues(horizontal = 4.dp, vertical = 8.dp)
+            OutlinedButton(
+                onClick = { onMark(StudyGrade.FORGOT) },
+                modifier = Modifier.weight(1f),
+                contentPadding = compactPadding
+            ) {
                 Text("不认识", color = SemanticColors.wrong)
             }
-            Button(onClick = { onMark(true) }, modifier = Modifier.weight(1f)) { Text("认识") }
+            OutlinedButton(
+                onClick = { onMark(StudyGrade.FUZZY) },
+                modifier = Modifier.weight(1f),
+                contentPadding = compactPadding
+            ) {
+                Text("模糊", color = SemanticColors.star)
+            }
+            Button(
+                onClick = { onMark(StudyGrade.KNOWN) },
+                modifier = Modifier.weight(1f),
+                contentPadding = compactPadding
+            ) {
+                Text("认识")
+            }
         }
 
         Row(
@@ -469,7 +541,7 @@ private fun StudyCardArea(
 }
 
 @Composable
-private fun StudyProgressBlock(state: StudyState) {
+private fun StudyProgressBlock(state: StudyState, onOpenTtsSettings: () -> Unit) {
     Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 4.dp)) {
         ThinProgressBar(ratio = state.progress)
         Spacer(Modifier.size(4.dp))
@@ -482,22 +554,34 @@ private fun StudyProgressBlock(state: StudyState) {
                 style = MaterialTheme.typography.labelSmall,
                 color = SemanticColors.muted
             )
-            val feedback = when (state.lastMarked) {
-                true -> "已记录：认识"
-                false -> "已记录：不认识"
+            val feedback = when (state.lastGrade) {
+                StudyGrade.KNOWN -> "已记录：认识"
+                StudyGrade.FUZZY -> "已记录：模糊"
+                StudyGrade.FORGOT -> "已记录：不认识"
                 null -> null
             }
             when {
                 feedback != null -> Text(
                     text = feedback,
                     style = MaterialTheme.typography.labelSmall,
-                    color = if (state.lastMarked == true) SemanticColors.correct else SemanticColors.wrong
+                    color = when (state.lastGrade) {
+                        StudyGrade.KNOWN -> SemanticColors.correct
+                        StudyGrade.FUZZY -> SemanticColors.star
+                        else -> SemanticColors.wrong
+                    }
                 )
 
                 state.ttsStatus == TtsStatus.MISSING_VOICE || state.ttsStatus == TtsStatus.FAILED -> Text(
-                    text = "缺少英语语音包",
+                    text = "缺少英语语音包 · 点此设置",
                     style = MaterialTheme.typography.labelSmall,
-                    color = SemanticColors.wrong
+                    color = SemanticColors.wrong,
+                    modifier = Modifier.clickable(onClick = onOpenTtsSettings)
+                )
+
+                state.todayCount > 0 -> Text(
+                    text = "今日已学 ${state.todayCount} 次",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = SemanticColors.muted
                 )
             }
         }

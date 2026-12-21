@@ -19,13 +19,18 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import com.wordchunk.core.audio.TtsSpeaker
@@ -52,6 +57,19 @@ class SettingsViewModel(
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), AppSettings())
 
     val ttsStatus: StateFlow<TtsStatus> = tts.status
+    val ttsEngineLabel: StateFlow<String?> = tts.engineLabel
+
+    fun refreshTts() {
+        tts.refresh()
+    }
+
+    fun openTtsSettings() {
+        tts.openTtsSettings()
+    }
+
+    fun installVoiceData() {
+        tts.installVoiceData()
+    }
 
     fun setAccent(tag: String) {
         tts.setAccent(tag)
@@ -70,6 +88,10 @@ class SettingsViewModel(
         viewModelScope.launch { settingsRepository.setDailyNewTarget(count) }
     }
 
+    fun setAutoSpeak(enabled: Boolean) {
+        viewModelScope.launch { settingsRepository.setAutoSpeak(enabled) }
+    }
+
     fun resetProgress(bookId: Long) {
         viewModelScope.launch { bookRepository.resetProgress(bookId) }
     }
@@ -82,7 +104,22 @@ fun SettingsScreen(onBack: () -> Unit) {
     }
     val settings by viewModel.settings.collectAsStateWithLifecycle()
     val ttsStatus by viewModel.ttsStatus.collectAsStateWithLifecycle()
+    val engineLabel by viewModel.ttsEngineLabel.collectAsStateWithLifecycle()
     var confirmReset by remember { mutableStateOf(false) }
+    val awaitingTtsSettings = remember { mutableStateOf(false) }
+    val lifecycleOwner = LocalLifecycleOwner.current
+
+    // 从系统 TTS 设置返回后自动重新检测，不用手动杀进程重开。
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME && awaitingTtsSettings.value) {
+                awaitingTtsSettings.value = false
+                viewModel.refreshTts()
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         SimpleTopBar(title = "设置", onBack = onBack)
@@ -116,19 +153,71 @@ fun SettingsScreen(onBack: () -> Unit) {
                     valueRange = 0.6f..1.4f,
                     steps = 7
                 )
+                Spacer(Modifier.size(6.dp))
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text("切词自动发音", style = MaterialTheme.typography.bodyMedium)
+                    AccentChip("开", settings.autoSpeak) { viewModel.setAutoSpeak(true) }
+                    AccentChip("关", !settings.autoSpeak) { viewModel.setAutoSpeak(false) }
+                }
+                Spacer(Modifier.size(6.dp))
+                Text(
+                    text = "开启后，背单词页换到新词会自动朗读整词；点击单词和音节块仍可随时发音。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = SemanticColors.muted
+                )
+                Spacer(Modifier.size(6.dp))
+                if (!engineLabel.isNullOrBlank() && ttsStatus != TtsStatus.INITIALIZING) {
+                    Text(
+                        text = "当前引擎：$engineLabel",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = SemanticColors.muted
+                    )
+                }
                 when (ttsStatus) {
-                    TtsStatus.MISSING_VOICE -> Text(
-                        text = "系统缺少英语语音包：请到「设置 → 无障碍 → 文字转语音」里安装英语数据。",
-                        color = SemanticColors.wrong,
+                    TtsStatus.MISSING_VOICE -> {
+                        Text(
+                            text = "未找到支持英语的语音引擎。请先在系统「文字转语音」里启用自带英语的引擎" +
+                                "（如 Google 语音服务 / Speech Recognition & Synthesis、讯飞语音等），" +
+                                "或安装对应引擎的英语语音数据，再把英语设为首选语言。",
+                            color = SemanticColors.wrong,
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                        Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                            TextButton(onClick = {
+                                awaitingTtsSettings.value = true
+                                viewModel.openTtsSettings()
+                            }) { Text("系统语音设置") }
+                            TextButton(onClick = {
+                                awaitingTtsSettings.value = true
+                                viewModel.installVoiceData()
+                            }) { Text("安装语音数据") }
+                            TextButton(onClick = viewModel::refreshTts) { Text("重新检测") }
+                        }
+                    }
+                    TtsStatus.FAILED -> {
+                        Text(
+                            text = "语音引擎初始化失败。请检查系统「文字转语音」里的首选引擎，或点下方按钮重新检测。",
+                            color = SemanticColors.wrong,
+                            style = MaterialTheme.typography.bodyMedium
+                        )
+                        Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                            TextButton(onClick = {
+                                awaitingTtsSettings.value = true
+                                viewModel.openTtsSettings()
+                            }) { Text("系统语音设置") }
+                            TextButton(onClick = viewModel::refreshTts) { Text("重新检测") }
+                        }
+                    }
+                    TtsStatus.READY -> Text(
+                        text = "使用系统 TTS，全程离线，不联网也不申请网络权限；已自动选择支持英语的引擎。",
+                        color = SemanticColors.muted,
                         style = MaterialTheme.typography.bodyMedium
                     )
-                    TtsStatus.FAILED -> Text(
-                        text = "语音引擎初始化失败，朗读功能不可用。",
-                        color = SemanticColors.wrong,
-                        style = MaterialTheme.typography.bodyMedium
-                    )
-                    else -> Text(
-                        text = "使用系统 TTS，全程离线，不联网也不申请网络权限。",
+                    TtsStatus.INITIALIZING -> Text(
+                        text = "正在检测可用的语音引擎…",
                         color = SemanticColors.muted,
                         style = MaterialTheme.typography.bodyMedium
                     )
@@ -141,7 +230,7 @@ fun SettingsScreen(onBack: () -> Unit) {
                 )
             }
 
-            SectionCard(title = "每组新词上限") {
+            SectionCard(title = "每日学习目标") {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     listOf(10, 20, 30, 40).forEach { value ->
                         AccentChip("$value 词", settings.dailyNewTarget == value) {
@@ -151,7 +240,7 @@ fun SettingsScreen(onBack: () -> Unit) {
                 }
                 Spacer(Modifier.size(6.dp))
                 Text(
-                    text = "只影响学习时一次取多少个新词，不会删除已有进度。",
+                    text = "控制「只看待学」一次取多少词（到期复习优先，再补新词），同时作为首页今日任务的目标参考；不会删除已有进度。",
                     style = MaterialTheme.typography.bodyMedium,
                     color = SemanticColors.muted
                 )
@@ -173,10 +262,17 @@ fun SettingsScreen(onBack: () -> Unit) {
             }
 
             SectionCard(title = "关于") {
-                Text("词块 v0.6.0 · 纯离线 · 无账号 · 无网络权限")
+                Text("词块 v0.7.2 · 纯离线 · 无账号 · 无网络权限")
                 Text(
                     text = "拼读切分按「一元一辅切」规则实现，属于字母层面的辅助工具；" +
                         "多音节词的重音与弱读请以音标和整词发音为准。",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = SemanticColors.muted
+                )
+                Spacer(Modifier.size(6.dp))
+                Text(
+                    text = "学习反馈参考主流背单词软件的三档回忆（认识 / 模糊 / 不认识）；" +
+                        "连续 3 次点「认识」记为已掌握。学习统计只保存在本机。",
                     style = MaterialTheme.typography.bodyMedium,
                     color = SemanticColors.muted
                 )

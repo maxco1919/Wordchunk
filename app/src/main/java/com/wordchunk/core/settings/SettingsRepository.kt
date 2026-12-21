@@ -18,7 +18,8 @@ data class AppSettings(
     val ttsAccent: String = "US",
     val ttsRate: Float = 1.0f,
     val dailyNewTarget: Int = 20,
-    val currentBookId: Long? = null
+    val currentBookId: Long? = null,
+    val autoSpeak: Boolean = true
 )
 
 private val Context.settingsStore: DataStore<Preferences> by preferencesDataStore(name = "wordchunk_settings")
@@ -33,7 +34,8 @@ class SettingsRepository(context: Context) {
             ttsAccent = prefs[KEY_ACCENT] ?: "US",
             ttsRate = prefs[KEY_RATE] ?: 1.0f,
             dailyNewTarget = prefs[KEY_DAILY_NEW] ?: 20,
-            currentBookId = prefs[KEY_CURRENT_BOOK]
+            currentBookId = prefs[KEY_CURRENT_BOOK],
+            autoSpeak = prefs[KEY_AUTO_SPEAK] ?: true
         )
     }
 
@@ -44,6 +46,8 @@ class SettingsRepository(context: Context) {
     suspend fun setDailyNewTarget(count: Int) = store.edit { it[KEY_DAILY_NEW] = count }
 
     suspend fun setCurrentBook(bookId: Long) = store.edit { it[KEY_CURRENT_BOOK] = bookId }
+
+    suspend fun setAutoSpeak(enabled: Boolean) = store.edit { it[KEY_AUTO_SPEAK] = enabled }
 
     suspend fun clearCurrentBook() = store.edit { it.remove(KEY_CURRENT_BOOK) }
 
@@ -57,6 +61,7 @@ class SettingsRepository(context: Context) {
         val KEY_RATE = floatPreferencesKey("tts_rate")
         val KEY_DAILY_NEW = intPreferencesKey("daily_new_target")
         val KEY_CURRENT_BOOK = longPreferencesKey("current_book_id")
+        val KEY_AUTO_SPEAK = booleanPreferencesKey("auto_speak")
         val KEY_EXAMPLES_UPGRADED = booleanPreferencesKey("examples_upgraded_v040")
     }
 }

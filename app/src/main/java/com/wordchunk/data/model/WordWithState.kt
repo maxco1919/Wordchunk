@@ -34,5 +34,6 @@ data class BookProgress(
     val studied: Int,
     val wrong: Int,
     val starred: Int,
-    val due: Int
+    val due: Int,
+    val mastered: Int = 0
 )

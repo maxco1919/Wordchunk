@@ -6,6 +6,7 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Transaction
 import androidx.room.Upsert
+import com.wordchunk.data.db.entity.DailyStatEntity
 import com.wordchunk.data.db.entity.DictationRecordEntity
 import com.wordchunk.data.db.entity.WordStateEntity
 import com.wordchunk.data.model.BookProgress
@@ -162,10 +163,46 @@ interface StudyDao {
             "COALESCE(SUM(CASE WHEN s.lastResult <> 0 THEN 1 ELSE 0 END), 0) AS studied, " +
             "COALESCE(SUM(CASE WHEN s.wrongCount > 0 THEN 1 ELSE 0 END), 0) AS wrong, " +
             "COALESCE(SUM(CASE WHEN s.isStarred = 1 THEN 1 ELSE 0 END), 0) AS starred, " +
-            "COALESCE(SUM(CASE WHEN s.dueAt IS NOT NULL AND s.dueAt <= :now THEN 1 ELSE 0 END), 0) AS due " +
+            "COALESCE(SUM(CASE WHEN s.dueAt IS NOT NULL AND s.dueAt <= :now THEN 1 ELSE 0 END), 0) AS due, " +
+            "COALESCE(SUM(CASE WHEN s.streak >= 3 THEN 1 ELSE 0 END), 0) AS mastered " +
             "FROM words w INNER JOIN word_states s ON s.wordId = w.id GROUP BY w.bookId"
     )
     fun observeProgress(now: Long): Flow<List<BookProgress>>
+
+    @Query("SELECT * FROM daily_stats WHERE dayKey = :dayKey LIMIT 1")
+    suspend fun findDaily(dayKey: String): DailyStatEntity?
+
+    @Query("SELECT * FROM daily_stats ORDER BY dayKey DESC LIMIT 400")
+    fun observeDaily(): Flow<List<DailyStatEntity>>
+
+    @Upsert
+    suspend fun upsertDaily(stat: DailyStatEntity)
+
+    /**
+     * 累加某天的学习记录。
+     *
+     * 不用 SQLite 的 UPSERT 语法（Android 8 自带的 SQLite 版本不支持），
+     * 改为事务内「读-改-写」，在 minSdk 26 上也能稳定工作。
+     */
+    @Transaction
+    suspend fun recordDaily(
+        dayKey: String,
+        isNew: Boolean,
+        correct: Boolean,
+        wrong: Boolean,
+        fuzzy: Boolean
+    ) {
+        val existing = findDaily(dayKey) ?: DailyStatEntity(dayKey = dayKey)
+        upsertDaily(
+            existing.copy(
+                reviewedCount = existing.reviewedCount + 1,
+                newCount = existing.newCount + if (isNew) 1 else 0,
+                correctCount = existing.correctCount + if (correct) 1 else 0,
+                wrongCount = existing.wrongCount + if (wrong) 1 else 0,
+                fuzzyCount = existing.fuzzyCount + if (fuzzy) 1 else 0
+            )
+        )
+    }
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertRecord(record: DictationRecordEntity): Long

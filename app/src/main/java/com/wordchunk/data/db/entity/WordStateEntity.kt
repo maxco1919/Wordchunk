@@ -9,6 +9,7 @@ object StudyResult {
     const val UNSEEN = 0
     const val CORRECT = 1
     const val WRONG = 2
+    const val FUZZY = 3
 }
 
 /**

@@ -1,6 +1,7 @@
 package com.wordchunk
 
 import com.wordchunk.core.review.ReviewScheduler
+import com.wordchunk.core.review.StudyGrade
 import com.wordchunk.data.db.entity.StudyResult
 import com.wordchunk.data.db.entity.WordStateEntity
 import org.junit.Test
@@ -58,6 +59,47 @@ class ReviewSchedulerTest {
         val fail = ReviewScheduler.applyDictation(WordStateEntity(wordId = 2L), correct = false, now = now)
         assertEquals(1, fail.dictationFail)
         assertEquals(0, fail.dictationPass)
+    }
+
+    @Test
+    fun `模糊不清零连续次数并短间隔复习`() {
+        val state = WordStateEntity(wordId = 1L, streak = 2, correctCount = 5)
+        val next = ReviewScheduler.onFuzzy(state, now)
+        assertEquals(2, next.streak)
+        assertEquals(StudyResult.FUZZY, next.lastResult)
+        assertEquals(now + day, next.dueAt)
+        assertEquals(5, next.correctCount)
+    }
+
+    @Test
+    fun `模糊首次出现六小时后回访`() {
+        val next = ReviewScheduler.onFuzzy(WordStateEntity(wordId = 1L), now)
+        assertEquals(0, next.streak)
+        assertEquals(now + ReviewScheduler.FUZZY_MIN_INTERVAL_MS, next.dueAt)
+    }
+
+    @Test
+    fun `模糊连续一次后十二小时回访`() {
+        val next = ReviewScheduler.onFuzzy(WordStateEntity(wordId = 1L, streak = 1), now)
+        assertEquals(1, next.streak)
+        assertEquals(now + day / 2, next.dueAt)
+    }
+
+    @Test
+    fun `三档反馈分别对应认识模糊与不认识`() {
+        val base = WordStateEntity(wordId = 1L, streak = 1)
+        assertEquals(
+            ReviewScheduler.onCorrect(base, now),
+            ReviewScheduler.apply(base, StudyGrade.KNOWN, now)
+        )
+        assertEquals(
+            ReviewScheduler.onFuzzy(base, now),
+            ReviewScheduler.apply(base, StudyGrade.FUZZY, now)
+        )
+        assertEquals(
+            ReviewScheduler.onWrong(base, now),
+            ReviewScheduler.apply(base, StudyGrade.FORGOT, now)
+        )
     }
 
     @Test

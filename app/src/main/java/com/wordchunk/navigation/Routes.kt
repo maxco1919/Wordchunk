@@ -5,6 +5,7 @@ object Routes {
     const val LIBRARY = "library"
     const val IMPORT = "import"
     const val SETTINGS = "settings"
+    const val STATS = "stats"
 
     const val BOOK_DETAIL = "book/{bookId}"
     const val STUDY = "study/{bookId}"

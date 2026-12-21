@@ -3,11 +3,14 @@ package com.wordchunk.data.repo
 import com.wordchunk.data.db.dao.StudyDao
 import com.wordchunk.data.db.dao.WordBookDao
 import com.wordchunk.data.db.dao.WordDao
+import com.wordchunk.data.db.entity.DailyStatEntity
 import com.wordchunk.data.db.entity.DictationRecordEntity
 import com.wordchunk.data.db.entity.StudyResult
 import com.wordchunk.data.db.entity.WordBookEntity
 import com.wordchunk.data.db.entity.WordEntity
 import com.wordchunk.core.review.ReviewScheduler
+import com.wordchunk.core.review.StatsCalculator
+import com.wordchunk.core.review.StudyGrade
 import com.wordchunk.data.model.BookProgress
 import com.wordchunk.data.model.UnitInfo
 import com.wordchunk.data.model.WordWithState
@@ -97,9 +100,17 @@ class StudyRepository(private val studyDao: StudyDao) {
         return filtered.take(limit)
     }
 
-    suspend fun markStudy(wordId: Long, correct: Boolean, now: Long = System.currentTimeMillis()) {
+    suspend fun markStudy(wordId: Long, grade: StudyGrade, now: Long = System.currentTimeMillis()) {
         val state = studyDao.findState(wordId) ?: ReviewScheduler.defaultState(wordId)
-        studyDao.upsertState(ReviewScheduler.apply(state, correct, now))
+        val isNew = state.lastResult == StudyResult.UNSEEN
+        studyDao.upsertState(ReviewScheduler.apply(state, grade, now))
+        studyDao.recordDaily(
+            dayKey = StatsCalculator.dayKey(now),
+            isNew = isNew,
+            correct = grade == StudyGrade.KNOWN,
+            wrong = grade == StudyGrade.FORGOT,
+            fuzzy = grade == StudyGrade.FUZZY
+        )
     }
 
     suspend fun markDictation(
@@ -109,7 +120,15 @@ class StudyRepository(private val studyDao: StudyDao) {
         now: Long = System.currentTimeMillis()
     ) {
         val state = studyDao.findState(word.id) ?: ReviewScheduler.defaultState(word.id)
+        val isNew = state.lastResult == StudyResult.UNSEEN
         studyDao.upsertState(ReviewScheduler.applyDictation(state, correct, now))
+        studyDao.recordDaily(
+            dayKey = StatsCalculator.dayKey(now),
+            isNew = isNew,
+            correct = correct,
+            wrong = !correct,
+            fuzzy = false
+        )
         studyDao.insertRecord(
             DictationRecordEntity(
                 wordId = word.id,
@@ -120,6 +139,9 @@ class StudyRepository(private val studyDao: StudyDao) {
             )
         )
     }
+
+    /** 每日学习汇总，供首页今日任务、连续打卡与学习统计页观察。 */
+    fun observeDaily(): Flow<List<DailyStatEntity>> = studyDao.observeDaily()
 
     suspend fun toggleStar(wordId: Long) {
         val state = studyDao.findState(wordId) ?: ReviewScheduler.defaultState(wordId)

@@ -31,6 +31,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import com.wordchunk.core.audio.TtsSpeaker
+import com.wordchunk.core.review.StudyGrade
 import com.wordchunk.data.model.WordWithState
 import com.wordchunk.data.repo.StudyRepository
 import com.wordchunk.ui.components.EmptyState
@@ -135,11 +136,11 @@ class ReviewViewModel(
 
     fun speakWord(term: String) = tts.speak(term)
 
-    fun mark(correct: Boolean) {
+    fun mark(grade: StudyGrade) {
         val s = _state.value
         val card = s.queue.getOrNull(s.index) ?: return
         viewModelScope.launch {
-            withContext(Dispatchers.IO) { studyRepository.markStudy(card.id, correct) }
+            withContext(Dispatchers.IO) { studyRepository.markStudy(card.id, grade) }
             _state.value = _state.value.copy(
                 index = _state.value.index + 1,
                 revealed = false
@@ -202,7 +203,7 @@ fun ReviewScreen(bookId: Long, onBack: () -> Unit) {
                 EmptyState(
                     title = "这一栏是空的",
                     message = when (state.bucket) {
-                        ReviewBucket.DUE -> "当前没有到期的词。学习或听写过后，答对的词会按 1/2/4/7/15/30 天排期回来。"
+                        ReviewBucket.DUE -> "当前没有到期的词。答对的词会按 1/2/4/7/15/30 天排期回来，标「模糊」的词会在 6 小时到 1 天内回访。"
                         ReviewBucket.WRONG -> "还没有错词。听写写错或在卡片上点「不认识」的词会进来。"
                         ReviewBucket.STARRED -> "还没有标星的难词。学习时点「☆ 标为难词」即可加入。"
                     }
@@ -317,16 +318,24 @@ private fun PracticeArea(state: ReviewState, viewModel: ReviewViewModel) {
         } else {
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                val compactPadding = PaddingValues(horizontal = 4.dp, vertical = 8.dp)
                 OutlinedButton(
-                    onClick = { viewModel.mark(false) },
-                    modifier = Modifier.weight(1f)
-                ) { Text("还是不认识", color = SemanticColors.wrong) }
+                    onClick = { viewModel.mark(StudyGrade.FORGOT) },
+                    modifier = Modifier.weight(1f),
+                    contentPadding = compactPadding
+                ) { Text("不认识", color = SemanticColors.wrong) }
+                OutlinedButton(
+                    onClick = { viewModel.mark(StudyGrade.FUZZY) },
+                    modifier = Modifier.weight(1f),
+                    contentPadding = compactPadding
+                ) { Text("模糊", color = SemanticColors.star) }
                 Button(
-                    onClick = { viewModel.mark(true) },
-                    modifier = Modifier.weight(1f)
-                ) { Text("记住了") }
+                    onClick = { viewModel.mark(StudyGrade.KNOWN) },
+                    modifier = Modifier.weight(1f),
+                    contentPadding = compactPadding
+                ) { Text("认识") }
             }
         }
 
