@@ -1,5 +1,6 @@
 package com.wordchunk.ui.screen.study
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -15,9 +16,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
@@ -31,10 +37,12 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.ViewModel
@@ -59,7 +67,6 @@ import com.wordchunk.ui.components.EmptyState
 import com.wordchunk.ui.components.SelectChip
 import com.wordchunk.ui.components.SimpleTopBar
 import com.wordchunk.ui.components.SyllableHeadline
-import com.wordchunk.ui.components.TagChip
 import com.wordchunk.ui.components.ThinProgressBar
 import com.wordchunk.ui.rememberViewModel
 import com.wordchunk.ui.theme.SemanticColors
@@ -82,6 +89,7 @@ data class StudyState(
     val split: SplitResult? = null,
     val exampleVariant: Int = 0,
     val highlightedRange: IntRange? = null,
+    val highlightedChunkIndex: Int? = null,
     val ttsRate: Float = 1f,
     val ttsStatus: TtsStatus = TtsStatus.INITIALIZING,
     val lastGrade: StudyGrade? = null,
@@ -185,6 +193,7 @@ class StudyViewModel(
             split = SyllableSplitter.split(card.term),
             exampleVariant = 0,
             highlightedRange = null,
+            highlightedChunkIndex = null,
             lastGrade = null
         )
         // 换词后自动朗读，省去每次手动点「朗读」。
@@ -208,17 +217,29 @@ class StudyViewModel(
         state.current?.let { tts.speak(it.term, rate = state.ttsRate) }
     }
 
+    /**
+     * 点音节块时朗读整词并稍放慢，同时高亮被点的音节。
+     *
+     * 系统 TTS 会把 re/ber/mem 这类非单词音节读成字母拼读，
+     * 因此这里不读音节文本，而是读整词，用视觉高亮指出用户点的是哪一段。
+     */
     fun speakChunk(chunk: SyllableChunk) {
         val state = _state.value
-        tts.speak(chunk.text, rate = (state.ttsRate * 0.85f).coerceIn(0.5f, 2f))
+        val item = state.current ?: return
+        tts.speak(item.term, rate = (state.ttsRate * 0.85f).coerceIn(0.5f, 2f))
         val example = currentExample()
-        val item = state.current
-        val range = if (example != null && item != null) {
+        val range = if (example != null) {
             TargetFinder.mapChunkRange(example.en, item.term, chunk.start, chunk.end)
         } else {
             null
         }
-        _state.value = state.copy(highlightedRange = range)
+        val chunkIndex = state.split?.chunks?.indexOfFirst {
+            it.start == chunk.start && it.end == chunk.end
+        }?.takeIf { it >= 0 }
+        _state.value = state.copy(
+            highlightedRange = range,
+            highlightedChunkIndex = chunkIndex
+        )
     }
 
     fun speakExample(text: String) {
@@ -234,7 +255,8 @@ class StudyViewModel(
         if (state.examples.size <= 1) return
         _state.value = state.copy(
             exampleVariant = (state.exampleVariant + 1) % state.examples.size,
-            highlightedRange = null
+            highlightedRange = null,
+            highlightedChunkIndex = null
         )
     }
 
@@ -302,22 +324,34 @@ fun StudyScreen(bookId: Long, onBack: () -> Unit) {
         SimpleTopBar(
             title = "背单词",
             onBack = onBack,
-            trailing = { TextButton(onClick = viewModel::speakWord) { Text("朗读") } }
+            trailing = {
+                TextButton(onClick = viewModel::speakWord) {
+                    Text("朗读", style = MaterialTheme.typography.titleSmall)
+                }
+            }
         )
 
+        // 单元列表横向滚动；「只看待学」固定在右侧，不用翻完整排单元才能点到。
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .horizontalScroll(rememberScrollState())
                 .padding(horizontal = 16.dp),
+            verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            SelectChip(text = "整册", selected = state.selectedUnit == null) {
-                viewModel.selectUnit(null)
-            }
-            state.units.forEach { unit ->
-                SelectChip(text = unit, selected = state.selectedUnit == unit) {
-                    viewModel.selectUnit(unit)
+            Row(
+                modifier = Modifier
+                    .weight(1f)
+                    .horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                SelectChip(text = "整册", selected = state.selectedUnit == null) {
+                    viewModel.selectUnit(null)
+                }
+                state.units.forEach { unit ->
+                    SelectChip(text = unit, selected = state.selectedUnit == unit) {
+                        viewModel.selectUnit(unit)
+                    }
                 }
             }
             SelectChip(text = "只看待学", selected = state.pendingOnly) {
@@ -406,96 +440,185 @@ private fun StudyCardArea(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .padding(horizontal = 12.dp, vertical = 8.dp),
+            .padding(horizontal = 12.dp, vertical = 6.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         StudyProgressBlock(state = state, onOpenTtsSettings = onOpenTtsSettings)
 
+        // 单词卡：单词居中展示，底部左右分别放「上一个 / 下一个」，贴近拇指操作区。
         Card(
             modifier = Modifier
-                .weight(1.05f)
+                .weight(1.12f)
                 .fillMaxWidth(),
-            shape = RoundedCornerShape(18.dp),
+            shape = RoundedCornerShape(20.dp),
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
-            elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+            elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.10f))
         ) {
-            SyllableHeadline(
-                word = split.word,
-                chunks = split.chunks,
-                fallback = split.fallback,
-                phonetic = current.phonetic,
-                isStarred = current.isStarred,
-                onSpeak = onSpeakWord,
-                onChunkSpeak = onSpeakChunk,
-                onToggleStar = onToggleStar,
-                compact = true,
-                modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp)
-            )
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(horizontal = 10.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                SyllableHeadline(
+                    word = split.word,
+                    chunks = split.chunks,
+                    fallback = split.fallback,
+                    phonetic = current.phonetic,
+                    isStarred = current.isStarred,
+                    onSpeak = onSpeakWord,
+                    onChunkSpeak = onSpeakChunk,
+                    onToggleStar = onToggleStar,
+                    compact = true,
+                    highlightedChunkIndex = state.highlightedChunkIndex,
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                )
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 2.dp, vertical = 2.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    OutlinedButton(
+                        onClick = onPrevious,
+                        shape = RoundedCornerShape(14.dp),
+                        border = BorderStroke(
+                            1.dp,
+                            MaterialTheme.colorScheme.primary.copy(alpha = 0.45f)
+                        ),
+                        colors = ButtonDefaults.outlinedButtonColors(
+                            containerColor = MaterialTheme.colorScheme.surface,
+                            contentColor = MaterialTheme.colorScheme.primary
+                        ),
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp)
+                        )
+                        Spacer(Modifier.size(4.dp))
+                        Text("上一个", style = MaterialTheme.typography.labelLarge)
+                    }
+                    Button(
+                        onClick = onNext,
+                        shape = RoundedCornerShape(14.dp),
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp)
+                    ) {
+                        Text("下一个", style = MaterialTheme.typography.labelLarge)
+                        Spacer(Modifier.size(4.dp))
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                            contentDescription = null,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
+                }
+            }
         }
 
         val examples = state.examples
         val example = examples.getOrNull(state.exampleVariant.coerceAtMost(maxOf(examples.size - 1, 0)))
-        CompactStudyCard(
-            title = "例句",
+        // 例句卡：标题与朗读/换句同一行，正文更大并在剩余空间内垂直居中。
+        Card(
             modifier = Modifier
-                .weight(1.1f)
-                .fillMaxWidth()
+                .weight(1.0f)
+                .fillMaxWidth(),
+            shape = RoundedCornerShape(18.dp),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+            elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.10f))
         ) {
-            if (example != null && example.en.isNotBlank()) {
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(horizontal = 14.dp, vertical = 8.dp)
+            ) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    horizontalArrangement = Arrangement.SpaceBetween
                 ) {
-                    TagChip(text = "example")
-                    TextButton(onClick = { onSpeakExample(example.en) }) {
-                        Text("朗读", style = MaterialTheme.typography.labelMedium)
-                    }
-                    if (examples.size > 1) {
-                        TextButton(onClick = onCycleExample) {
-                            Text("换一句", style = MaterialTheme.typography.labelMedium)
+                    Text(
+                        text = "例句",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = SemanticColors.muted
+                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        if (example != null && example.en.isNotBlank()) {
+                            TextButton(
+                                onClick = { onSpeakExample(example.en) },
+                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
+                            ) { Text("朗读", style = MaterialTheme.typography.labelLarge) }
+                        }
+                        if (examples.size > 1) {
+                            TextButton(
+                                onClick = onCycleExample,
+                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
+                            ) { Text("换一句", style = MaterialTheme.typography.labelLarge) }
                         }
                     }
                 }
-                ExampleText(
-                    sentence = example.en,
-                    term = current.term,
-                    highlight = state.highlightedRange,
-                    maxLines = 2
-                )
-                if (example.zh.isNotBlank()) {
-                    Text(
-                        text = example.zh,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = SemanticColors.muted,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth(),
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    if (example != null && example.en.isNotBlank()) {
+                        ExampleText(
+                            sentence = example.en,
+                            term = current.term,
+                            highlight = state.highlightedRange,
+                            maxLines = 2
+                        )
+                        if (example.zh.isNotBlank()) {
+                            Spacer(Modifier.size(6.dp))
+                            Text(
+                                text = example.zh,
+                                style = MaterialTheme.typography.bodyMedium.copy(
+                                    fontSize = 15.sp,
+                                    lineHeight = 21.sp
+                                ),
+                                color = SemanticColors.muted,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                    } else {
+                        Text(
+                            text = "这一词暂无例句，可直接看释义记忆。",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = SemanticColors.muted
+                        )
+                    }
                 }
-            } else {
-                Text(
-                    text = "这一词暂无例句，可直接看释义记忆。",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = SemanticColors.muted
-                )
             }
         }
 
         CompactStudyCard(
             title = "中文释义",
             modifier = Modifier
-                .weight(0.55f)
+                .weight(0.56f)
                 .fillMaxWidth()
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            Box(
+                modifier = Modifier.fillMaxSize(),
+                contentAlignment = Alignment.CenterStart
             ) {
-                TagChip(text = "释义")
                 Text(
-                    text = current.meaning,
-                    style = MaterialTheme.typography.bodyLarge,
-                    maxLines = 1,
+                    text = current.meaning.ifBlank { "暂无释义" },
+                    style = MaterialTheme.typography.titleMedium.copy(
+                        fontSize = 20.sp,
+                        lineHeight = 27.sp,
+                        fontWeight = FontWeight.Medium
+                    ),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 2,
                     overflow = TextOverflow.Ellipsis
                 )
             }
@@ -505,37 +628,31 @@ private fun StudyCardArea(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            val compactPadding = PaddingValues(horizontal = 4.dp, vertical = 8.dp)
+            val gradePadding = PaddingValues(horizontal = 4.dp, vertical = 12.dp)
+            val gradeStyle = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.Medium)
             OutlinedButton(
                 onClick = { onMark(StudyGrade.FORGOT) },
                 modifier = Modifier.weight(1f),
-                contentPadding = compactPadding
+                border = BorderStroke(1.dp, SemanticColors.wrong.copy(alpha = 0.45f)),
+                contentPadding = gradePadding
             ) {
-                Text("不认识", color = SemanticColors.wrong)
+                Text("不认识", style = gradeStyle, color = SemanticColors.wrong)
             }
             OutlinedButton(
                 onClick = { onMark(StudyGrade.FUZZY) },
                 modifier = Modifier.weight(1f),
-                contentPadding = compactPadding
+                border = BorderStroke(1.dp, SemanticColors.star.copy(alpha = 0.5f)),
+                contentPadding = gradePadding
             ) {
-                Text("模糊", color = SemanticColors.star)
+                Text("模糊", style = gradeStyle, color = SemanticColors.star)
             }
             Button(
                 onClick = { onMark(StudyGrade.KNOWN) },
                 modifier = Modifier.weight(1f),
-                contentPadding = compactPadding
+                contentPadding = gradePadding
             ) {
-                Text("认识")
+                Text("认识", style = gradeStyle)
             }
-        }
-
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            TextButton(onClick = onPrevious) { Text("上一个") }
-            TextButton(onClick = onNext) { Text("下一个") }
         }
     }
 }
@@ -549,9 +666,10 @@ private fun StudyProgressBlock(state: StudyState, onOpenTtsSettings: () -> Unit)
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
+            val metaStyle = MaterialTheme.typography.labelMedium.copy(fontSize = 13.sp)
             Text(
                 text = "${state.index + 1} / ${state.cards.size}",
-                style = MaterialTheme.typography.labelSmall,
+                style = metaStyle,
                 color = SemanticColors.muted
             )
             val feedback = when (state.lastGrade) {
@@ -563,7 +681,7 @@ private fun StudyProgressBlock(state: StudyState, onOpenTtsSettings: () -> Unit)
             when {
                 feedback != null -> Text(
                     text = feedback,
-                    style = MaterialTheme.typography.labelSmall,
+                    style = metaStyle,
                     color = when (state.lastGrade) {
                         StudyGrade.KNOWN -> SemanticColors.correct
                         StudyGrade.FUZZY -> SemanticColors.star
@@ -573,14 +691,14 @@ private fun StudyProgressBlock(state: StudyState, onOpenTtsSettings: () -> Unit)
 
                 state.ttsStatus == TtsStatus.MISSING_VOICE || state.ttsStatus == TtsStatus.FAILED -> Text(
                     text = "缺少英语语音包 · 点此设置",
-                    style = MaterialTheme.typography.labelSmall,
+                    style = metaStyle,
                     color = SemanticColors.wrong,
                     modifier = Modifier.clickable(onClick = onOpenTtsSettings)
                 )
 
                 state.todayCount > 0 -> Text(
                     text = "今日已学 ${state.todayCount} 次",
-                    style = MaterialTheme.typography.labelSmall,
+                    style = metaStyle,
                     color = SemanticColors.muted
                 )
             }
@@ -596,19 +714,20 @@ private fun CompactStudyCard(
 ) {
     Card(
         modifier = modifier,
-        shape = RoundedCornerShape(14.dp),
+        shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp)
+        elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.10f))
     ) {
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = 12.dp, vertical = 8.dp),
+                .padding(horizontal = 14.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
             Text(
                 text = title,
-                style = MaterialTheme.typography.labelSmall,
+                style = MaterialTheme.typography.labelLarge,
                 color = SemanticColors.muted
             )
             content()
@@ -643,7 +762,8 @@ private fun ExampleText(
     }
     Text(
         text = text,
-        style = MaterialTheme.typography.bodyMedium,
+        style = MaterialTheme.typography.bodyLarge.copy(fontSize = 17.sp, lineHeight = 25.sp),
+        fontFamily = FontFamily.Serif,
         maxLines = maxLines,
         overflow = TextOverflow.Ellipsis
     )

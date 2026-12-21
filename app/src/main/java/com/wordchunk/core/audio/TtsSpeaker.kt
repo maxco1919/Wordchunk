@@ -7,8 +7,14 @@ import android.os.Looper
 import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
 import java.util.Locale
 
 enum class TtsStatus {
@@ -59,6 +65,16 @@ class TtsSpeaker(context: Context) {
     /** 当前选中的 TTS 引擎名称，设置页用于展示诊断信息。 */
     val engineLabel: StateFlow<String?> = _engineLabel
 
+    /** 内置神经语音：美声，离线合成；英语朗读优先走它，失败才回退系统 TTS。 */
+    private val neural = SherpaTts(appContext)
+    private val neuralScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
+
+    private val _neuralStatus = MutableStateFlow(NeuralStatus.INITIALIZING)
+    val neuralStatus: StateFlow<NeuralStatus> = _neuralStatus
+
+    /** 内置神经语音加载失败时的原因，设置页用于诊断。 */
+    val neuralError: StateFlow<String?> = neural.error
+
     private var onDone: (() -> Unit)? = null
 
     private val utteranceListener = object : UtteranceProgressListener() {
@@ -77,6 +93,10 @@ class TtsSpeaker(context: Context) {
 
     init {
         startScan()
+        neuralScope.launch {
+            neural.initialize()
+            _neuralStatus.value = neural.status.value
+        }
     }
 
     /**
@@ -311,7 +331,40 @@ class TtsSpeaker(context: Context) {
         }
     }
 
+    /**
+     * 英语朗读：内置神经语音优先，成功时直接返回；引擎未就绪或失败时回退系统 TTS。
+     * 这样设备没有英语语音包时也能正常发音。
+     */
     fun speak(text: String, rate: Float = 1.0f, done: (() -> Unit)? = null) {
+        val current = _neuralStatus.value
+        if (current == NeuralStatus.READY) {
+            neuralScope.launch {
+                if (neural.speak(text, rate)) {
+                    done?.invoke()
+                } else {
+                    speakWithSystem(text, rate, done)
+                }
+            }
+            return
+        }
+        if (current == NeuralStatus.INITIALIZING) {
+            // 首次启动可能还在复制/加载模型，等它就绪后再发音，避免第一下没声音。
+            neuralScope.launch {
+                val ready = withTimeoutOrNull(NEURAL_WAIT_MS) {
+                    neural.status.first { it != NeuralStatus.INITIALIZING } == NeuralStatus.READY
+                } ?: false
+                if (ready && neural.speak(text, rate)) {
+                    done?.invoke()
+                } else {
+                    speakWithSystem(text, rate, done)
+                }
+            }
+            return
+        }
+        speakWithSystem(text, rate, done)
+    }
+
+    private fun speakWithSystem(text: String, rate: Float, done: (() -> Unit)? = null) {
         if (_status.value != TtsStatus.READY) return
         val target = engine ?: return
         // 中文朗读可能临时切换过语言，每次英语朗读前显式切回所选口音。
@@ -360,6 +413,7 @@ class TtsSpeaker(context: Context) {
 
     fun stop() {
         onDone = null
+        neural.stop()
         engine?.stop()
     }
 
@@ -368,6 +422,7 @@ class TtsSpeaker(context: Context) {
         releaseEngine()
         clearFallback()
         engine = null
+        neural.shutdown()
     }
 
     companion object {
@@ -376,6 +431,7 @@ class TtsSpeaker(context: Context) {
         private const val UTTERANCE_ID = "wordchunk-utterance"
         private const val DEFAULT_ENGINE = "__default__"
         private const val INIT_TIMEOUT_MS = 5000L
+        private const val NEURAL_WAIT_MS = 8000L
         private val PREFERRED_ENGINES = listOf(
             "com.google.android.tts",
             "com.iflytek.speechcloud",

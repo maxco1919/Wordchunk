@@ -35,6 +35,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
 import com.wordchunk.core.audio.TtsSpeaker
 import com.wordchunk.core.audio.TtsStatus
+import com.wordchunk.core.audio.NeuralStatus
 import com.wordchunk.core.settings.AppSettings
 import com.wordchunk.core.settings.SettingsRepository
 import com.wordchunk.data.repo.WordBookRepository
@@ -58,6 +59,8 @@ class SettingsViewModel(
 
     val ttsStatus: StateFlow<TtsStatus> = tts.status
     val ttsEngineLabel: StateFlow<String?> = tts.engineLabel
+    val neuralStatus: StateFlow<NeuralStatus> = tts.neuralStatus
+    val neuralError: StateFlow<String?> = tts.neuralError
 
     fun refreshTts() {
         tts.refresh()
@@ -105,6 +108,8 @@ fun SettingsScreen(onBack: () -> Unit) {
     val settings by viewModel.settings.collectAsStateWithLifecycle()
     val ttsStatus by viewModel.ttsStatus.collectAsStateWithLifecycle()
     val engineLabel by viewModel.ttsEngineLabel.collectAsStateWithLifecycle()
+    val neuralStatus by viewModel.neuralStatus.collectAsStateWithLifecycle()
+    val neuralError by viewModel.neuralError.collectAsStateWithLifecycle()
     var confirmReset by remember { mutableStateOf(false) }
     val awaitingTtsSettings = remember { mutableStateOf(false) }
     val lifecycleOwner = LocalLifecycleOwner.current
@@ -132,6 +137,21 @@ fun SettingsScreen(onBack: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             SectionCard(title = "发音") {
+                val neuralText = when (neuralStatus) {
+                    NeuralStatus.READY -> "内置美声已就绪：英语单词与例句优先用它朗读，完全离线。"
+                    NeuralStatus.INITIALIZING -> "正在加载内置美声模型…"
+                    NeuralStatus.FAILED -> "内置美声加载失败（${neuralError ?: "未知原因"}），英语朗读已回退系统语音。"
+                }
+                Text(
+                    text = neuralText,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = if (neuralStatus == NeuralStatus.FAILED) {
+                        SemanticColors.wrong
+                    } else {
+                        SemanticColors.muted
+                    }
+                )
+                Spacer(Modifier.size(8.dp))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     AccentChip("美音", settings.ttsAccent == TtsSpeaker.TAG_US) {
                         viewModel.setAccent(TtsSpeaker.TAG_US)
@@ -262,7 +282,7 @@ fun SettingsScreen(onBack: () -> Unit) {
             }
 
             SectionCard(title = "关于") {
-                Text("词块 v0.7.2 · 纯离线 · 无账号 · 无网络权限")
+                Text("词块 v0.8.2 · 纯离线 · 无账号 · 无网络权限")
                 Text(
                     text = "拼读切分按「一元一辅切」规则实现，属于字母层面的辅助工具；" +
                         "多音节词的重音与弱读请以音标和整词发音为准。",

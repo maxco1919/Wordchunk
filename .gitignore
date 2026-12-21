@@ -13,3 +13,4 @@ app/build
 build.log
 build-*.log
 /tools/unmatched.txt
+/tools/models/

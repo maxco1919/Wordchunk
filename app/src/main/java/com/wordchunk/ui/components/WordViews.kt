@@ -7,6 +7,7 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -78,7 +79,8 @@ fun WordHeadline(
 
 /**
  * 学习卡片的单词主区：出现时直接按音节展示（re·mem·ber）。
- * 每个音节可点发音；fallback 时退回整词，不宣称切分可靠。
+ * 点音节会放慢朗读整词并高亮该音节（系统 TTS 对非单词音节会读成字母拼读，故不读音节本身）；
+ * fallback 时退回整词，不宣称切分可靠。
  */
 @Composable
 fun SyllableHeadline(
@@ -91,13 +93,41 @@ fun SyllableHeadline(
     onChunkSpeak: (SyllableChunk) -> Unit,
     onToggleStar: () -> Unit,
     compact: Boolean = false,
+    highlightedChunkIndex: Int? = null,
     modifier: Modifier = Modifier
 ) {
-    val wordStyle = if (compact) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.displayLarge
-    val separatorStyle = if (compact) MaterialTheme.typography.titleLarge else MaterialTheme.typography.displaySmall
+    // 按词长自适应字号：短词放大填满卡片，长词自动收一点避免音节块横向溢出。
+    val wordSize = when {
+        !compact -> 46.sp
+        fallback -> when {
+            word.length > 20 -> 26.sp
+            word.length > 12 -> 30.sp
+            else -> 36.sp
+        }
+        word.length >= 13 -> 28.sp
+        word.length >= 11 -> 32.sp
+        else -> 38.sp
+    }
+    val wordStyle = MaterialTheme.typography.displayLarge.copy(
+        fontSize = wordSize,
+        lineHeight = (wordSize.value * 1.2f).sp,
+        fontWeight = FontWeight.SemiBold,
+        letterSpacing = 0.5.sp
+    )
+    val separatorStyle = wordStyle.copy(
+        fontSize = (wordSize.value * 0.62f).sp,
+        fontWeight = FontWeight.Normal,
+        letterSpacing = 0.sp
+    )
+    val actionStyle = if (compact) {
+        MaterialTheme.typography.labelLarge.copy(fontSize = 15.sp)
+    } else {
+        MaterialTheme.typography.labelLarge
+    }
     Column(
         modifier = modifier.fillMaxWidth(),
-        horizontalAlignment = Alignment.CenterHorizontally
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
     ) {
         if (fallback || chunks.isEmpty()) {
             Text(
@@ -117,33 +147,56 @@ fun SyllableHeadline(
                             text = "·",
                             style = separatorStyle,
                             color = SemanticColors.muted,
-                            modifier = Modifier.padding(horizontal = 2.dp)
+                            modifier = Modifier.padding(horizontal = 1.dp)
                         )
                     }
+                    val highlighted = highlightedChunkIndex == index
                     Text(
                         text = chunk.text,
                         style = wordStyle,
                         fontFamily = FontFamily.Serif,
-                        color = MaterialTheme.colorScheme.onSurface,
-                        modifier = Modifier.clickable { onChunkSpeak(chunk) }
+                        color = if (highlighted) {
+                            MaterialTheme.colorScheme.primary
+                        } else {
+                            MaterialTheme.colorScheme.onSurface
+                        },
+                        modifier = Modifier
+                            .background(
+                                if (highlighted) MaterialTheme.colorScheme.primaryContainer
+                                else Color.Transparent,
+                                RoundedCornerShape(10.dp)
+                            )
+                            .clickable { onChunkSpeak(chunk) }
+                            .padding(horizontal = 2.dp, vertical = 2.dp)
                     )
                 }
             }
         }
         if (!phonetic.isNullOrBlank()) {
-            Spacer(Modifier.size(if (compact) 2.dp else 6.dp))
+            Spacer(Modifier.size(if (compact) 4.dp else 6.dp))
             Text(
                 text = phonetic,
-                style = if (compact) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyLarge,
+                style = if (compact) {
+                    MaterialTheme.typography.bodyMedium.copy(fontSize = 15.sp)
+                } else {
+                    MaterialTheme.typography.bodyLarge
+                },
                 color = SemanticColors.muted
             )
         }
-        Spacer(Modifier.size(if (compact) 4.dp else 8.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            TextButton(onClick = onSpeak) { Text("朗读") }
-            TextButton(onClick = onToggleStar) {
+        Spacer(Modifier.size(if (compact) 2.dp else 8.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+            TextButton(
+                onClick = onSpeak,
+                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
+            ) { Text("朗读", style = actionStyle) }
+            TextButton(
+                onClick = onToggleStar,
+                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
+            ) {
                 Text(
                     text = if (isStarred) "★ 难词" else "☆ 难词",
+                    style = actionStyle,
                     color = if (isStarred) SemanticColors.star else SemanticColors.muted
                 )
             }
@@ -152,7 +205,7 @@ fun SyllableHeadline(
             Spacer(Modifier.size(2.dp))
             Text(
                 text = "含特殊拼读，先按整词记",
-                style = MaterialTheme.typography.labelSmall,
+                style = MaterialTheme.typography.bodySmall.copy(fontSize = 13.sp),
                 color = SemanticColors.muted
             )
         }
