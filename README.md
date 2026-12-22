@@ -47,7 +47,7 @@ gradle testDebugUnitTest    # 跑核心算法单测（69 个）
 
 > 注意：Compose BOM 2025.12 与 navigation-compose 2.10.x 的 AAR 元数据要求 **AGP 9.1+ 和 compileSdk 37**，与本项目当前的 AGP 8 线不兼容。升级这三个版本时必须同步升级 AGP 与 compileSdk，否则会在 `checkDebugAarMetadata` 阶段失败。
 
-`settings.gradle.kts` 把阿里云 Maven 镜像放在官方仓库之前：直连 `dl.google.com` / `repo1.maven.org` 时偶发下载中断（表现为构建卡在 `kspDebugKotlin`，线程栈停在 TLS read）。CI 上跑可以按需删掉这两行镜像。
+`settings.gradle.kts` 在本地开发机默认把阿里云 Maven 镜像放在官方仓库之前：直连 `dl.google.com` / `repo1.maven.org` 时偶发下载中断（表现为构建卡在 `kspDebugKotlin`，线程栈停在 TLS read）。在设置 `CI=true` 的环境（如 GitHub Actions）中会自动跳过国内镜像、改用官方仓库。
 
 本仓库**不带 `gradle-wrapper.jar`**（开发机无 Gradle，无法生成该二进制）。`.github/workflows/android.yml` 用 `gradle/actions/setup-gradle` 直接调用 `gradle` 命令，不依赖 wrapper。若要用 Android Studio 打开：
 

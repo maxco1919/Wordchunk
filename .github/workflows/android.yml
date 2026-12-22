@@ -43,7 +43,17 @@ jobs:
           gradle-version: ${{ env.GRADLE_VERSION }}
 
       - name: Assemble debug and run unit tests
-        run: gradle --no-daemon --stacktrace assembleDebug testDebugUnitTest
+        run: |
+          set -o pipefail
+          gradle --no-daemon --stacktrace --console=plain assembleDebug testDebugUnitTest 2>&1 | tee build.log
+
+      - name: Report build failure
+        if: failure()
+        run: |
+          if [ -f build.log ]; then
+            msg=$(tail -n 40 build.log | tr '\n' ' ' | cut -c1-8000)
+            echo "::error title=Gradle build failed::${msg}"
+          fi
 
       - name: Upload unit test report
         if: failure()
