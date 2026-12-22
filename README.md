@@ -1,27 +1,38 @@
 # 词块 WordChunk
 
-一个纯离线的安卓背单词应用。核心特点：**词库自己导入，背单词围绕「一元一辅切」拼读 + 例句展开，整页尽量一屏显示**。
+一个纯离线的安卓背单词应用。核心特点：**内置人教版初中英语词库，围绕「一元一辅切」拼读、例句和三档回忆展开，整页尽量一屏显示，英语发音不依赖系统语音包**。
 
-- 技术栈：Kotlin + Jetpack Compose + Room + 系统 TTS
+- 当前版本：**v0.8.4**（versionCode 15）
+- 技术栈：Kotlin + Jetpack Compose + Room + sherpa-onnx（离线神经语音）+ 系统 TTS 回退
 - 权限：**不申请任何系统敏感权限**（无 INTERNET，无存储权限；文件读取走系统文件选择器）。APK 里唯一一条 `uses-permission` 是 androidx 自动生成的 `com.wordchunk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` 内部签名权限，不涉及用户数据
 - 最低版本：Android 8.0（API 26），编译 SDK 36
-- 实测：在本机（Windows + JDK 17 + Android SDK 36）`assembleDebug` 与 `testDebugUnitTest` 均通过，产出 13MB debug APK，69 个单测全绿
+- 构建产物：`assembleDebug` 产出约 65MB 的 debug APK（含约 19MB 离线语音模型资产）；`testDebugUnitTest` 的 69 个单测全部通过
+
+## 下载安装
+
+到 GitHub 仓库的 **Releases** 页面下载最新安装包：
+
+- `https://github.com/maxco1919/wordchunk/releases`
+
+Release 附件由 GitHub Actions 在推送 `v*` 标签时自动构建并上传，文件名为 `wordchunk-vX.Y.Z-debug.apk`；也可以从 Actions 的构建产物中下载。
 
 ## 功能
 
 | 模块 | 说明 |
 | --- | --- |
-| 词库导入与管理 | CSV / TXT 导入，自动识别 UTF-8 与 GBK、自动探测分隔符与表头、列映射预览、重复词跳过或覆盖；支持「单元」列，可多词库并存、搜索、删词、删库 |
+| 首页 | 「今日任务」进度环、当前词书选择、三档学习统计卡；**背单词 / 听写测试 / 复习**三个入口改为三行上下排列的等宽卡片（图标 + 标题 + 副标题 + 右箭头），另有学习统计与设置入口 |
+| 词库导入与管理 | CSV / TXT 导入，自动识别 UTF-8 与 GBK、自动探测分隔符与表头、列映射预览、重复词跳过或覆盖；支持「单元」列，可多词库并存、搜索；**删除词书入口只放在词书详情页**（紧跟在「设为当前词书」之后，二次确认后删除），词库列表和单词行不再出现删除按钮，避免误删 |
 | 内置人教版词库 | 人教版初中英语五册（七上/七下/八上/八下/九年级）按教材单元切分，共 2263 词，其中 2229 词带英中对照例句，一键导入 |
-| 背单词（合并页） | 单元 chips 横向滚动 + 「只看待学」固定右侧 + 进度；单词出现即按「一元一辅切」切成 `re·mem·ber`，字号按词长自适应，点音节块会放慢朗读整词并高亮该音节，例句同步高亮对应片段；切词自动发音（可在设置关闭）；例句大字号展示、可朗读/换句；中文释义直接显示；**三档回忆反馈「不认识 / 模糊 / 认识」**（模糊不清零连续次数，6 小时到 1 天内回访）；「上一个 / 下一个」放在单词卡底部左右；「只看待学」切到每日学习量批次。页面按剩余高度分配卡片，去掉纵向滚动，长例句/释义自动截断 |
-| 学习计划与统计 | 首页「今日任务」显示今日新学进度、今日已学次数与连续打卡天数；「学习统计」页展示连续打卡、累计学习次数、正确率、近 7 天学习柱状图，以及当前词书「未学 / 学习中 / 已掌握」分布（连续 3 次点「认识」记为已掌握） |
+| 背单词（合并页） | 单元 chips 横向滚动 + 进度 + 「只看待学」；单词出现即按「一元一辅切」切成 `re·mem·ber`，字号按词长自适应，点音节块放慢朗读整词并高亮该音节；**单词卡和例句卡各带「朗读 / 慢速」按钮**，慢速为当前语速的 0.6 倍；切词自动发音（可在设置关闭）；例句大字号展示、可朗读/换句并高亮目标词片段；**单词卡 → 中文释义 → 例句 → 三档反馈**按剩余高度分配卡片，去掉纵向滚动；「上一个 / 下一个」放在单词卡底部左右；三档反馈「不认识 / 模糊 / 认识」（模糊不清零连续次数，6 小时到 1 天内回访） |
+| 发音引擎 | 英语单词与例句优先使用内置 Piper `lessac-low` 美声模型，经 sherpa-onnx 在设备本地合成，不需要系统英语语音包；内置模型未就绪、加载失败或合成失败时自动回退系统 TTS。中文题干、系统回退语音与口音设置走系统 TTS；设置页展示神经引擎状态、当前系统引擎与失败原因，并提供语速（0.6x–1.4x）、切词自动发音、美音/英音与重新检测入口 |
+| 学习计划与统计 | 首页「今日任务」显示今日新学进度、今日已学次数与连续打卡天数；「学习统计」页展示连续打卡、累计学习次数、正确率、近 7 天学习柱状图，以及当前词书「未学 / 学习中 / 已掌握」分布（连续 3 次点「认识」记为已掌握）；设置页可调每日学习目标 10 / 20 / 30 / 40 词 |
 | 辅助记忆 | 难词星标、认识/模糊/不认识三档评分、错词自动归集、待复习/错词/难词三档列表，任选一档可重复练习 |
 | 听写测试 | 默认朗读中文释义、看中文写英文；题目旁「英文读音」按钮点一次播一次；每个字母一个下划线空格且居中；底部「上一个 / 下一个」循环切题并恢复该题作答；可慢速重听、忽略大小写判定、逐字差异反馈、错词清单与一键重练；范围可选整册 / 指定单元 / 错词 / 难词 |
-| 外观 | 全局护眼浅豆绿背景；全面屏适配（edge-to-edge + `safeDrawing` 边距，顶栏不再与状态栏重叠）；首页重做为「今日任务进度环 + 当前词书 + 三档统计 + 主行动卡 + 工具入口」；统一圆形返回按钮、卡片描边与圆角；自适应圆角应用图标（书页 + 音节块 + 发音波形） |
+| 外观 | 全局护眼浅豆绿背景；全面屏适配（edge-to-edge + `safeDrawing` 边距，顶栏不再与状态栏重叠）；统一圆形返回按钮、卡片描边与圆角；自适应圆角应用图标（书页 + 音节块 + 发音波形） |
 
 > 听写题干的中文朗读依赖设备已安装中文 TTS 语音包；缺失时题干文字仍会显示在屏幕上，可直接看文字作答。内置例句来自公开开源词库，来源与许可见 [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)。
 >
-> 发音引擎：英语单词与例句优先使用内置的 Piper lessac-low 美声模型，经 sherpa-onnx 在设备本地合成，不需要系统英语语音包；首次启动会把约 19MB 模型资产从 APK 复制到应用私有目录再以绝对路径加载（espeak-ng 需要真实文件路径）。英音与中文题干仍走系统 TTS；内置模型未就绪或失败时英语自动回退系统引擎。应用会扫描系统默认引擎与其它已安装 TTS 引擎，缺语音包时设置页和背单词页会提示并给出「系统语音设置 / 安装语音数据 / 重新检测」入口。Android 11+ 已在 Manifest 的 `<queries>` 中声明 `android.intent.action.TTS_SERVICE`。模型与引擎许可见 [docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md)。
+> 离线神经语音首次启动会把约 19MB 的模型资产从 APK 复制到应用私有目录（`noBackupFilesDir/tts`），校验完整后以绝对路径加载，因为 espeak-ng 的音素数据需要真实文件路径。应用会扫描系统默认引擎与其它已安装 TTS 引擎，缺语音包时设置页和背单词页会提示并给出「系统语音设置 / 安装语音数据 / 重新检测」入口。Android 11+ 已在 Manifest 的 `<queries>` 中声明 `android.intent.action.TTS_SERVICE`。模型与引擎许可见 [docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md)。
 
 ## 构建
 
@@ -32,7 +43,7 @@ gradle assembleDebug        # 产出 app/build/outputs/apk/debug/app-debug.apk
 gradle testDebugUnitTest    # 跑核心算法单测（69 个）
 ```
 
-版本矩阵固定在 `gradle/libs.versions.toml`：AGP 8.13.2 / Kotlin 2.2.21 / KSP 2.2.21-2.0.5 / Compose BOM 2025.09.00 / Room 2.8.5 / Gradle 8.14.3。
+版本矩阵固定在 `gradle/libs.versions.toml`：AGP 8.13.2 / Kotlin 2.2.21 / KSP 2.2.21-2.0.5 / Compose BOM 2025.09.00 / Room 2.8.5 / Gradle 8.14.3。离线语音依赖仓库内的本地 AAR `libs/sherpa-onnx-static-link-onnxruntime-1.13.8.aar`，模型资产位于 `app/src/main/assets/tts/`。
 
 > 注意：Compose BOM 2025.12 与 navigation-compose 2.10.x 的 AAR 元数据要求 **AGP 9.1+ 和 compileSdk 37**，与本项目当前的 AGP 8 线不兼容。升级这三个版本时必须同步升级 AGP 与 compileSdk，否则会在 `checkDebugAarMetadata` 阶段失败。
 
@@ -43,6 +54,15 @@ gradle testDebugUnitTest    # 跑核心算法单测（69 个）
 1. 在 Actions 页手动触发一次 workflow，会额外产出 `gradle-wrapper` artifact，下载后提交回仓库；
 2. 或任意装有 Gradle 的机器执行 `gradle wrapper --gradle-version 8.14.3`；
 3. 或在 Android Studio 里设置 Gradle 为本地安装（Settings → Build Tools → Gradle → Use Gradle from: Local installation）。
+
+### 发布新版本
+
+推送 `v*` 标签会触发 `Android CI`：先跑单测并构建 debug APK，再由 `release` job 自动创建 GitHub Release 并上传 `wordchunk-<标签>-debug.apk`。
+
+```bash
+git tag v0.8.4
+git push origin v0.8.4
+```
 
 ## 工程结构
 
@@ -59,7 +79,7 @@ app/src/main/java/com/wordchunk/
 │  ├─ phonics/              一元一辅切切分算法与规则表
 │  ├─ importer/             编码嗅探、分隔符探测、表头映射、解析校验
 │  ├─ review/               复习调度（三档反馈）、学习统计计算与听写判定
-│  ├─ audio/                系统 TTS 封装
+│  ├─ audio/                内置神经语音（sherpa-onnx）与系统 TTS 封装
 │  └─ settings/             DataStore 设置
 └─ ui/
    ├─ theme/ components/    主题与复用组件
@@ -72,6 +92,8 @@ app/src/main/java/com/wordchunk/
 
 - [docs/wordbank-format.md](docs/wordbank-format.md)：词库文件规范与示例
 - [docs/phonics-rules.md](docs/phonics-rules.md)：一元一辅切规则、实现细节与已知边界
+- [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)：内置词库与例句来源
+- [docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md)：第三方模型与引擎许可
 
 ## 内置人教版词库
 
@@ -95,11 +117,11 @@ app/src/main/java/com/wordchunk/
 ## 已知边界
 
 1. **拼读切分是字母层面的辅助工具**，不保证与音标逐音节对齐。多音节词里元音弱读成 /ə/ 这种情况，只看字母是看不出来的。
-2. **分块发音是系统 TTS 对音节的近似读法**，重音与弱读以整词发音为准，界面已明确标注。
+2. **分块发音依赖整词或音节合成**；内置神经语音只保留一个美声（lessac-low）音色，不区分英音/美音口音，切换系统口音只影响回退的系统 TTS。
 3. **复习间隔是固定阶梯**（1/2/4/7/15/30 天），不是 SM-2/FSRS；「模糊」反馈不清零连续次数，间隔限制在 6 小时到 1 天之间。算法集中在 `ReviewScheduler`，替换实现即可升级。
 4. **示例词库为自编释义**，仅用于跑通流程，不替代任何正式词表。
 5. 导入目前支持 CSV / TXT；XLSX 需要引入 OOXML 解析，PDF 需要额外引擎，均留在 `WordBankParser` 之外，后续按接口扩展。
-6. 英语发音依赖系统 TTS 引擎及英语语音包。若设备上所有引擎都不支持英语（部分国行系统只内置中文引擎），需要先在系统「文字转语音」里启用支持英语的引擎，或安装一个带英语语音的引擎应用。
+6. **中文题干朗读与神经语音回退仍依赖系统 TTS**。若设备上所有引擎都不支持英语（部分国行系统只内置中文引擎），内置神经模型可以正常承担英语朗读；但内置模型加载失败时仍需在系统「文字转语音」里启用支持英语的引擎，或安装带英语语音的引擎应用。
 
 ## License
 
