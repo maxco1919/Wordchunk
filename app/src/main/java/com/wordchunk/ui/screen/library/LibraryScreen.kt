@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -20,9 +19,6 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -124,7 +120,6 @@ fun LibraryScreen(
     val rows by viewModel.rows.collectAsStateWithLifecycle()
     val seeding by viewModel.seeding.collectAsStateWithLifecycle()
     val notice by viewModel.notice.collectAsStateWithLifecycle()
-    var pendingDelete by remember { mutableStateOf<LibraryRow?>(null) }
 
     Column(modifier = Modifier.fillMaxSize()) {
         SimpleTopBar(
@@ -195,44 +190,15 @@ fun LibraryScreen(
                             Spacer(Modifier.size(10.dp))
                             ThinProgressBar(ratio = row.ratio)
                             Spacer(Modifier.size(6.dp))
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.SpaceBetween
-                            ) {
-                                Text(
-                                    text = "${row.studied} / ${row.total} 词",
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = SemanticColors.muted
-                                )
-                                Text(
-                                    text = "删除",
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = SemanticColors.wrong,
-                                    modifier = Modifier.clickable { pendingDelete = row }
-                                )
-                            }
+                            Text(
+                                text = "${row.studied} / ${row.total} 词",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = SemanticColors.muted
+                            )
                         }
                     }
                 }
             }
         }
-    }
-
-    val target = pendingDelete
-    if (target != null) {
-        AlertDialog(
-            onDismissRequest = { pendingDelete = null },
-            title = { Text("删除词库？") },
-            text = { Text("「${target.name}」及其学习记录会一起删除，无法恢复。") },
-            confirmButton = {
-                TextButton(onClick = {
-                    viewModel.delete(target.id)
-                    pendingDelete = null
-                }) { Text("删除", color = SemanticColors.wrong) }
-            },
-            dismissButton = {
-                TextButton(onClick = { pendingDelete = null }) { Text("取消") }
-            }
-        )
     }
 }

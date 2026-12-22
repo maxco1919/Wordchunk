@@ -217,6 +217,13 @@ class StudyViewModel(
         state.current?.let { tts.speak(it.term, rate = state.ttsRate) }
     }
 
+    /** 慢速朗读单词：在当前语速基础上放慢，便于听清每个音节。 */
+    fun speakWordSlow() {
+        val state = _state.value
+        val slowRate = (state.ttsRate * SLOW_RATE_FACTOR).coerceIn(0.5f, 2f)
+        state.current?.let { tts.speak(it.term, rate = slowRate) }
+    }
+
     /**
      * 点音节块时朗读整词并稍放慢，同时高亮被点的音节。
      *
@@ -244,6 +251,12 @@ class StudyViewModel(
 
     fun speakExample(text: String) {
         tts.speak(text, rate = _state.value.ttsRate)
+    }
+
+    /** 慢速朗读例句：在当前语速基础上放慢。 */
+    fun speakExampleSlow(text: String) {
+        val slowRate = (_state.value.ttsRate * SLOW_RATE_FACTOR).coerceIn(0.5f, 2f)
+        tts.speak(text, rate = slowRate)
     }
 
     fun refreshTts() = tts.refresh()
@@ -290,6 +303,11 @@ class StudyViewModel(
         val state = _state.value
         val examples = state.examples
         return examples.getOrNull(state.exampleVariant.coerceAtMost(maxOf(examples.size - 1, 0)))
+    }
+
+    companion object {
+        /** 慢速朗读相对当前语速的倍率。 */
+        private const val SLOW_RATE_FACTOR = 0.6f
     }
 }
 
@@ -403,8 +421,10 @@ fun StudyScreen(bookId: Long, onBack: () -> Unit) {
                         current = current,
                         split = split,
                         onSpeakWord = viewModel::speakWord,
+                        onSpeakWordSlow = viewModel::speakWordSlow,
                         onSpeakChunk = viewModel::speakChunk,
                         onSpeakExample = viewModel::speakExample,
+                        onSpeakExampleSlow = viewModel::speakExampleSlow,
                         onToggleStar = viewModel::toggleStar,
                         onCycleExample = viewModel::cycleExample,
                         onMark = viewModel::mark,
@@ -428,8 +448,10 @@ private fun StudyCardArea(
     current: WordWithState,
     split: SplitResult,
     onSpeakWord: () -> Unit,
+    onSpeakWordSlow: () -> Unit,
     onSpeakChunk: (SyllableChunk) -> Unit,
     onSpeakExample: (String) -> Unit,
+    onSpeakExampleSlow: (String) -> Unit,
     onToggleStar: () -> Unit,
     onCycleExample: () -> Unit,
     onMark: (StudyGrade) -> Unit,
@@ -468,6 +490,7 @@ private fun StudyCardArea(
                     phonetic = current.phonetic,
                     isStarred = current.isStarred,
                     onSpeak = onSpeakWord,
+                    onSpeakSlow = onSpeakWordSlow,
                     onChunkSpeak = onSpeakChunk,
                     onToggleStar = onToggleStar,
                     compact = true,
@@ -521,6 +544,31 @@ private fun StudyCardArea(
             }
         }
 
+        // 中文释义放在例句上方：先看词义，再看例句巩固用法。
+        CompactStudyCard(
+            title = "中文释义",
+            modifier = Modifier
+                .weight(0.56f)
+                .fillMaxWidth()
+        ) {
+            Box(
+                modifier = Modifier.fillMaxSize(),
+                contentAlignment = Alignment.CenterStart
+            ) {
+                Text(
+                    text = current.meaning.ifBlank { "暂无释义" },
+                    style = MaterialTheme.typography.titleMedium.copy(
+                        fontSize = 20.sp,
+                        lineHeight = 27.sp,
+                        fontWeight = FontWeight.Medium
+                    ),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+
         val examples = state.examples
         val example = examples.getOrNull(state.exampleVariant.coerceAtMost(maxOf(examples.size - 1, 0)))
         // 例句卡：标题与朗读/换句同一行，正文更大并在剩余空间内垂直居中。
@@ -554,6 +602,10 @@ private fun StudyCardArea(
                                 onClick = { onSpeakExample(example.en) },
                                 contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
                             ) { Text("朗读", style = MaterialTheme.typography.labelLarge) }
+                            TextButton(
+                                onClick = { onSpeakExampleSlow(example.en) },
+                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
+                            ) { Text("慢速", style = MaterialTheme.typography.labelLarge) }
                         }
                         if (examples.size > 1) {
                             TextButton(
@@ -597,30 +649,6 @@ private fun StudyCardArea(
                         )
                     }
                 }
-            }
-        }
-
-        CompactStudyCard(
-            title = "中文释义",
-            modifier = Modifier
-                .weight(0.56f)
-                .fillMaxWidth()
-        ) {
-            Box(
-                modifier = Modifier.fillMaxSize(),
-                contentAlignment = Alignment.CenterStart
-            ) {
-                Text(
-                    text = current.meaning.ifBlank { "暂无释义" },
-                    style = MaterialTheme.typography.titleMedium.copy(
-                        fontSize = 20.sp,
-                        lineHeight = 27.sp,
-                        fontWeight = FontWeight.Medium
-                    ),
-                    color = MaterialTheme.colorScheme.onSurface,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
             }
         }
 

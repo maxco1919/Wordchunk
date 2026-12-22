@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -23,6 +24,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -48,6 +50,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class BookDetailViewModel(
     private val bookId: Long,
@@ -104,8 +107,12 @@ class BookDetailViewModel(
         }
     }
 
-    fun deleteWord(wordId: Long) {
-        viewModelScope.launch { bookRepository.deleteWord(wordId) }
+    /** 删除整本词书；完成后由界面返回词库列表。 */
+    fun deleteBook(onDeleted: () -> Unit) {
+        viewModelScope.launch {
+            withContext(Dispatchers.IO) { bookRepository.deleteBook(bookId) }
+            onDeleted()
+        }
     }
 
     fun consumeMessage() {
@@ -124,6 +131,7 @@ fun BookDetailScreen(bookId: Long, onBack: () -> Unit) {
     val message by viewModel.message.collectAsStateWithLifecycle()
     val queryState = androidx.compose.runtime.remember { mutableStateOf("") }
     val selectedUnit = androidx.compose.runtime.remember { mutableStateOf<String?>(null) }
+    var pendingDelete by androidx.compose.runtime.remember { mutableStateOf(false) }
 
     Column(modifier = Modifier.fillMaxSize()) {
         SimpleTopBar(title = name.ifEmpty { "词库详情" }, onBack = onBack)
@@ -147,6 +155,9 @@ fun BookDetailScreen(bookId: Long, onBack: () -> Unit) {
             ) {
                 StatPill("词条数", words.size.toString())
                 Button(onClick = { viewModel.setAsCurrent() }) { Text("设为当前词书") }
+                TextButton(onClick = { pendingDelete = true }) {
+                    Text("删除词库", color = SemanticColors.wrong)
+                }
             }
             if (message != null) {
                 Text(
@@ -241,15 +252,29 @@ fun BookDetailScreen(bookId: Long, onBack: () -> Unit) {
                                     )
                                 }
                                 TextButton(onClick = { viewModel.speak(word.term) }) { Text("读") }
-                                TextButton(onClick = { viewModel.deleteWord(word.id) }) {
-                                    Text("删", color = SemanticColors.wrong)
-                                }
                             }
                         }
                     }
                 }
             }
         }
+    }
+
+    if (pendingDelete) {
+        AlertDialog(
+            onDismissRequest = { pendingDelete = false },
+            title = { Text("删除词库？") },
+            text = { Text("「$name」及其全部词条、学习记录会一起删除，无法恢复。") },
+            confirmButton = {
+                TextButton(onClick = {
+                    pendingDelete = false
+                    viewModel.deleteBook(onDeleted = onBack)
+                }) { Text("删除", color = SemanticColors.wrong) }
+            },
+            dismissButton = {
+                TextButton(onClick = { pendingDelete = false }) { Text("取消") }
+            }
+        )
     }
 }
 

@@ -90,6 +90,7 @@ fun SyllableHeadline(
     phonetic: String?,
     isStarred: Boolean,
     onSpeak: () -> Unit,
+    onSpeakSlow: () -> Unit,
     onChunkSpeak: (SyllableChunk) -> Unit,
     onToggleStar: () -> Unit,
     compact: Boolean = false,
@@ -190,6 +191,10 @@ fun SyllableHeadline(
                 onClick = onSpeak,
                 contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
             ) { Text("朗读", style = actionStyle) }
+            TextButton(
+                onClick = onSpeakSlow,
+                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)
+            ) { Text("慢速", style = actionStyle) }
             TextButton(
                 onClick = onToggleStar,
                 contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp)

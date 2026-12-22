@@ -20,6 +20,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.DateRange
@@ -216,23 +217,27 @@ fun HomeScreen(
                         StatPill("难词", state.starred.toString(), Modifier.weight(1f), SemanticColors.star)
                     }
 
-                    StudyActionCard(onClick = { onOpenStudy(state.bookId) })
-
-                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        SecondaryActionCard(
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        HomeActionCard(
+                            title = "背单词",
+                            subtitle = "音节切分 · 例句 · 三档回忆",
+                            icon = Icons.Filled.PlayArrow,
+                            tint = MaterialTheme.colorScheme.primary,
+                            highlighted = true,
+                            onClick = { onOpenStudy(state.bookId) }
+                        )
+                        HomeActionCard(
                             title = "听写测试",
                             subtitle = "听中文写英文",
                             icon = Icons.Filled.Edit,
                             tint = MaterialTheme.colorScheme.secondary,
-                            modifier = Modifier.weight(1f),
                             onClick = { onOpenDictation(state.bookId) }
                         )
-                        SecondaryActionCard(
+                        HomeActionCard(
                             title = "复习",
                             subtitle = "待复习 · 错词 · 难词",
                             icon = Icons.Filled.Refresh,
                             tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.weight(1f),
                             onClick = { onOpenReview(state.bookId) }
                         )
                     }
@@ -458,99 +463,82 @@ private fun CurrentBookCard(state: HomeState, onOpenLibrary: () -> Unit) {
 }
 
 @Composable
-private fun StudyActionCard(onClick: () -> Unit) {
-    Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable(onClick = onClick),
-        shape = RoundedCornerShape(22.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer),
-        elevation = CardDefaults.cardElevation(defaultElevation = 0.dp)
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 18.dp, vertical = 16.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = "背单词",
-                    style = MaterialTheme.typography.titleLarge,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer
-                )
-                Spacer(Modifier.size(2.dp))
-                Text(
-                    text = "音节切分 · 例句 · 三档回忆",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.72f)
-                )
-            }
-            Box(
-                modifier = Modifier
-                    .size(42.dp)
-                    .background(MaterialTheme.colorScheme.primary, CircleShape),
-                contentAlignment = Alignment.Center
-            ) {
-                Icon(
-                    imageVector = Icons.Filled.PlayArrow,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.onPrimary,
-                    modifier = Modifier.size(24.dp)
-                )
-            }
-        }
-    }
-}
-
-@Composable
-private fun SecondaryActionCard(
+private fun HomeActionCard(
     title: String,
     subtitle: String,
     icon: ImageVector,
     tint: Color,
-    modifier: Modifier = Modifier,
+    highlighted: Boolean = false,
     onClick: () -> Unit
 ) {
+    val containerColor = if (highlighted) {
+        MaterialTheme.colorScheme.primaryContainer
+    } else {
+        MaterialTheme.colorScheme.surface
+    }
+    val contentColor = if (highlighted) {
+        MaterialTheme.colorScheme.onPrimaryContainer
+    } else {
+        MaterialTheme.colorScheme.onSurface
+    }
     Card(
-        modifier = modifier.clickable(onClick = onClick),
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick),
         shape = RoundedCornerShape(20.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        colors = CardDefaults.cardColors(containerColor = containerColor),
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.10f))
+        border = if (highlighted) {
+            null
+        } else {
+            BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.10f))
+        }
     ) {
-        Column(
+        Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(14.dp)
+                .padding(horizontal = 16.dp, vertical = 13.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             Box(
                 modifier = Modifier
-                    .size(36.dp)
-                    .background(tint.copy(alpha = 0.14f), CircleShape),
+                    .size(44.dp)
+                    .background(tint.copy(alpha = 0.16f), CircleShape),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
                     imageVector = icon,
                     contentDescription = null,
                     tint = tint,
-                    modifier = Modifier.size(20.dp)
+                    modifier = Modifier.size(24.dp)
                 )
             }
-            Spacer(Modifier.size(10.dp))
-            Text(
-                text = title,
-                style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.SemiBold,
-                color = MaterialTheme.colorScheme.onSurface
-            )
-            Spacer(Modifier.size(2.dp))
-            Text(
-                text = subtitle,
-                style = MaterialTheme.typography.labelSmall,
-                color = SemanticColors.muted,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.SemiBold,
+                    color = contentColor
+                )
+                Spacer(Modifier.size(2.dp))
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = if (highlighted) {
+                        contentColor.copy(alpha = 0.72f)
+                    } else {
+                        SemanticColors.muted
+                    },
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                contentDescription = null,
+                tint = contentColor.copy(alpha = 0.6f),
+                modifier = Modifier.size(20.dp)
             )
         }
     }

@@ -13,8 +13,8 @@ android {
         applicationId = "com.wordchunk"
         minSdk = 26
         targetSdk = 36
-        versionCode = 13
-        versionName = "0.8.2"
+        versionCode = 15
+        versionName = "0.8.4"
 
         // 神经 TTS 引擎只提供 ARM 库；排除 x86 系列，避免 APK 无谓增大。
         ndk {
