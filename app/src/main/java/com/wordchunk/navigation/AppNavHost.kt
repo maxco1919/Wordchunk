@@ -10,6 +10,9 @@ import com.wordchunk.ui.screen.home.HomeScreen
 import com.wordchunk.ui.screen.importword.ImportScreen
 import com.wordchunk.ui.screen.library.BookDetailScreen
 import com.wordchunk.ui.screen.library.LibraryScreen
+import com.wordchunk.ui.screen.nce.NceBookScreen
+import com.wordchunk.ui.screen.nce.NceHomeScreen
+import com.wordchunk.ui.screen.nce.NceLessonScreen
 import com.wordchunk.ui.screen.review.ReviewScreen
 import com.wordchunk.ui.screen.settings.SettingsScreen
 import com.wordchunk.ui.screen.stats.StatsScreen
@@ -29,7 +32,8 @@ fun AppNavHost() {
                 onOpenStudy = { nav.navigate(Routes.study(it)) },
                 onOpenDictation = { nav.navigate(Routes.dictation(it)) },
                 onOpenReview = { nav.navigate(Routes.review(it)) },
-                onOpenStats = { nav.navigate(Routes.STATS) }
+                onOpenStats = { nav.navigate(Routes.STATS) },
+                onOpenNce = { nav.navigate(Routes.NCE_HOME) }
             )
         }
 
@@ -77,8 +81,36 @@ fun AppNavHost() {
         composable(Routes.STATS) {
             StatsScreen(onBack = { nav.popBackStack() })
         }
+
+        composable(Routes.NCE_HOME) {
+            NceHomeScreen(
+                onBackToWordChunk = { nav.popBackStack() },
+                onOpenSettings = { nav.navigate(Routes.SETTINGS) },
+                onOpenBook = { nav.navigate(Routes.nceBook(it)) },
+                onOpenLesson = { bookId, unitIndex -> nav.navigate(Routes.nceLesson(bookId, unitIndex)) }
+            )
+        }
+
+        composable(Routes.NCE_BOOK) { entry ->
+            NceBookScreen(
+                bookId = entry.stringArg("bookId"),
+                onBack = { nav.popBackStack() },
+                onOpenLesson = { bookId, unitIndex -> nav.navigate(Routes.nceLesson(bookId, unitIndex)) }
+            )
+        }
+
+        composable(Routes.NCE_LESSON) { entry ->
+            NceLessonScreen(
+                bookId = entry.stringArg("bookId"),
+                unitIndex = entry.stringArg("unitIndex").toIntOrNull() ?: 1,
+                onBack = { nav.popBackStack() }
+            )
+        }
     }
 }
 
 private fun NavBackStackEntry.bookId(): Long =
     arguments?.getString("bookId")?.toLongOrNull() ?: 0L
+
+private fun NavBackStackEntry.stringArg(name: String): String =
+    arguments?.getString(name).orEmpty()

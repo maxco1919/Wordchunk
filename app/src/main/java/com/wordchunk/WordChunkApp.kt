@@ -8,6 +8,8 @@ import com.wordchunk.core.settings.SettingsRepository
 import com.wordchunk.data.db.AppDatabase
 import com.wordchunk.data.repo.BuiltInLibrarySeeder
 import com.wordchunk.data.repo.ImportRepository
+import com.wordchunk.data.repo.NceProgressRepository
+import com.wordchunk.data.repo.NceRepository
 import com.wordchunk.data.repo.StudyRepository
 import com.wordchunk.data.repo.WordBookRepository
 
@@ -47,6 +49,10 @@ class AppContainer(context: Context) {
     )
 
     val builtInSeeder = BuiltInLibrarySeeder(context, importRepository, bookRepository, settingsRepository)
+
+    val nceRepository = NceRepository(context)
+
+    val nceProgressRepository = NceProgressRepository(context)
 }
 
 class WordChunkApp : Application() {

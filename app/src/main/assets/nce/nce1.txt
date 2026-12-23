@@ -1,0 +1,2257 @@
+BOOK	nce1	新概念英语第一册	First Things First	英语初阶
+U	1	Lesson 1–2	Excuse Me
+W	excuse	[ik'skju:z]	v. 原谅
+W	me	[mi:, mi]	pron. 我(宾格)
+W	yes	[jes]	adv. 是的
+W	is	[iz, s, z, əz]	v. be动词现在时第三人称单数
+W	this	[ðis]	pron. 这
+W	your	[jə:, jɔ:, jər, jɔ:r]	det. 你的，你们的
+W	handbag	['hændbæg]	n. (女用)手提包
+W	pardon	['pɑ:dən]	int. 原谅，请再说一遍
+W	it	[it]	pron. 它
+W	thank you		phr. 感谢你(们)
+W	very much		phr. 非常地
+W	pen	[pen]	n. 钢笔
+W	pencil	['pensl]	n. 铅笔
+W	book	[buk]	n. 书
+W	watch	[wɔtʃ]	n. 手表
+W	coat	[kəut]	n. 上衣，外衣
+W	dress	[dres]	n. 连衣裙
+W	skirt	[skə:t]	n. 裙子
+W	shirt	[ʃə:t]	n. 衬衣
+W	car	[kɑ:]	n. 小汽车
+W	house	[haus]	n. 房子
+S	Excuse me!	打扰一下！
+S	Whose handbag is it?	这是谁的手提包？
+S	Excuse me!	请问！
+S	Yes?	怎么了？
+S	Is this your handbag?	这是你的手提包吗？
+S	Pardon?	抱歉？
+S	Is this your handbag?	这是你的手提包吗？
+S	Yes it is.	是的，是我的。
+S	Thank you very much.	非常感谢。
+U	2	Lesson 3–4	Sorry, Sir
+W	umbrella	[ʌm'brelə]	n. 伞
+W	please	[pli:z]	int. 请
+W	here	[hiə]	adv. 这里
+W	my	[mai]	det. 我的
+W	ticket	['tikit]	n. 票
+W	number	['nʌmbə]	n. 号码
+W	five	[faiv]	num. 五
+W	sorry	['sɔri]	adj. 对不起的
+W	sir	[sə:]	n. 先生
+W	cloakroom	['kləukru:m]	n. 衣帽存放处
+W	suit	[su:t, sju:t]	n. 一套衣服
+W	school	[sku:l]	n. 学校
+W	teacher	['ti:tʃə]	n. 老师
+W	son	[sʌn]	n. 儿子
+W	daughter	['dɔ:tə]	n. 女儿
+S	Sorry sir.	对不起，先生。
+S	Does the man get his umbrella back?	这位男士找回他的伞了吗？
+S	My coat and my umbrella please.	请把我的大衣和雨伞给我。
+S	Here is my ticket.	这是我的票。
+S	Thank you sir.	谢谢您，先生。
+S	Number five.	五号。
+S	Here's your umbrella and your coat.	这是您的伞和大衣。
+S	This is not my umbrella.	这不是我的伞。
+S	Sorry sir.	对不起，先生。
+S	Is this your umbrella?	这是您的伞吗？
+S	No it isn't.	不，它不是。
+S	Is this it?	是这把吗？
+S	Yes it is.	是的，就是它。
+S	Thank you very much.	非常感谢。
+U	3	Lesson 5–6	Nice to Meet You
+W	Mr	['mistə]	n. 先生
+W	good	[gud]	adj. 好
+W	morning	['mɔ:niŋ]	n. 早晨
+W	Miss	[mis]	n. 小姐
+W	new	[nju:]	adj. 新的
+W	student	['stju:dənt]	n. 学生
+W	French	[frentʃ]	a.& n. 法国人
+W	German	['dʒə:mən]	a.& n. 德国人
+W	nice	['nais]	adj. 美好的
+W	meet	[mi:t]	v. 遇见
+W	Japanese	[ˌdʒæpə'ni:z]	a.& n. 日本人
+W	Korean	[kə'riən]	a.& n. 韩国人
+W	Chinese	[ˌtʃai'ni:z]	a.& n. 中国人
+W	too	[tu:]	adv. 也
+W	make	[meik]	n. (产品的)牌号
+W	Swedish	['swi:diʃ]	adj. 瑞典的
+W	English	['iŋgliʃ]	adj. 英国的
+W	American	[ə'merikən]	adj. 美国的
+W	Italian	[i'tæliən]	adj. 意大利的
+W	Volvo	['vɔlvəʊ]	n. 沃尔沃
+W	Peugeot		n. 标致
+W	Mercedes	['mə:sidi:z]	n. 梅赛德斯
+W	Toyota	['təʊjəʊtə]	n. 丰田
+W	Daewoo		n. 大宇
+W	Mini	['mini]	n. 迷你
+W	Ford	[fɔ:d]	n. 福特
+W	Fiat	['faiæt, -ət]	n. 菲亚特
+S	Nice to meet you.	很高兴认识你。
+S	Is Chang-woo Chinese?	昌宇是中国人吗？
+S	Good morning.	早上好。
+S	Good morning Mr. Blake.	布莱克先生，早上好。
+S	This is Miss Sophie Dupont.	这是索菲·杜邦小姐。
+S	Sophie is a new student.	索菲是新学生。
+S	She is French.	她是法国人。
+S	Sophie this is Hans.	索菲，这是汉斯。
+S	He is German.	他是德国人。
+S	Nice to meet you.	很高兴认识你。
+S	And this is Naoko.	这是直子。
+S	She's Japanese.	她是日本人。
+S	Nice to meet you.	很高兴认识你。
+S	And this is Chang-woo.	这是昌宇。
+S	He's Korean.	他是韩国人。
+S	Nice to meet you.	很高兴认识你。
+S	And this is Luming.	这是鲁明。
+S	He's Chinese.	他是中国人。
+S	Nice to meet you.	很高兴认识你。
+S	And this is Xiaohui.	这是晓惠。
+S	She is Chinese too.	她也是中国人。
+S	Nice to meet you.	很高兴认识你。
+U	4	Lesson 7–8	Are You a Teacher
+W	I	[ai]	pron. 我
+W	am	[m, əm, æm]	v. be动词现在时第一人称单数
+W	are	[ɑ:]	v. be动词现在时复数
+W	name	['neim]	n. 名字
+W	what	[wɔt, wɑ:t]	a.& pron. 什么
+W	nationality	[ˌnæʃə'næliti]	n. 国籍
+W	job	[dʒɔb]	n. 工作
+W	keyboard	['ki:bɔ:d]	n. 电脑键盘
+W	operator	['ɔpəreitə]	n. 操作人员
+W	engineer	[ˌendʒi'niə]	n. 工程师
+W	policeman	[pə'li:smən]	n. 警察
+W	policewoman	[pə'li:s,wumən]	n. 女警察
+W	taxi driver		n. 出租汽车司机
+W	air hostess		n. 空中小姐
+W	postman	['pəustmən]	n. 邮递员
+W	nurse	[nə:s]	n. 护士
+W	mechanic	[mi'kænik]	n. 机械师
+W	hairdresser	['heəˌdresə]	n. 理发师
+W	housewife	['hauswaif]	n. 家庭妇女
+W	milkman	['milkmən]	n. 送牛奶的人
+S	Are you a teacher?	你是老师吗？
+S	What is Rober's job?	罗伯特的工作是什么？
+S	I am a new student.	我是新学生。
+S	My name's Robert.	我名叫罗伯特。
+S	Nice to meet you.	很高兴见到你。
+S	My name's Sophie.	我名叫索菲。
+S	Are you French?	你是法国人吗？
+S	Yes I am.	是，我是。
+S	Are you French too?	你也是法国人吗？
+S	No I am not.	不，我不是。
+S	What nationality are you?	你是哪国人？
+S	I'm Italian.	我是意大利人。
+S	Are you a teacher?	你是老师吗？
+S	No I'm not.	不，我不是。
+S	What's your job?	你是做什么工作的？
+S	I'm a keyboard operator.	我是打字员。
+S	What's your job?	你是做什么工作的？
+S	I'm an engineer.	我是工程师。
+U	5	Lesson 9–10	How Are You Today
+W	hello	[hə'ləu]	int. 喂(表示问候)
+W	hi	[hai]	int. 喂，嗨
+W	how	[hau]	adv. 怎样
+W	today	[tə'dei]	adv. 今天
+W	well	[wel]	adj. 身体好
+W	fine	[fain]	adj. 美好的
+W	thanks	[θæŋks]	int. 谢谢
+W	goodbye	[ˌgud'bai]	int. 再见
+W	see	[si:]	v. 见
+W	fat	[fæt]	adj. 胖的
+W	woman	['wumən]	n. 女人
+W	thin	[θin]	adj. 瘦的
+W	tall	[tɔ:l]	adj. 高的
+W	short	[ʃɔ:t]	adj. 矮的
+W	dirty	['də:ti]	adj. 脏的
+W	clean	[kli:n]	adj. 干净的
+W	hot	[hɔt]	adj. 热的
+W	cold	[kəuld]	adj. 冷的
+W	old	[əuld]	adj. 老的
+W	young	[jʌŋ]	adj. 年轻的
+W	busy	['bizi]	adj. 忙的
+W	lazy	['leizi]	adj. 懒的
+S	How are you today?	你今天好吗？
+S	How is Emma?	艾玛好吗？
+S	Hello Helen.	你好，海伦。
+S	Hi Steven.	嗨，史蒂文。
+S	How are you today?	你今天好吗？
+S	I'm very well thank you.	我很好，谢谢。
+S	And you?	你呢？
+S	I'm fine thanks.	我很好，谢谢。
+S	How is Tony?	托尼好吗？
+S	He's fine thanks.	他很好，谢谢。
+S	How's Emma?	艾玛好吗？
+S	She's very well too Helen.	她也很好，海伦。
+S	Goodbye Helen.	再见，海伦。
+S	Nice to see you.	很高兴见到你。
+S	Nice to see you too Steven.	史蒂文，我也很高兴见到你。
+S	Goodbye.	再见。
+U	6	Lesson 11–12	Is This Your Shirt
+W	whose	[hu:z]	pron. 谁的
+W	blue	[blu:]	adj. 蓝色的
+W	perhaps	[pə'hæps]	adv. 大概
+W	white	[wait]	adj. 白色的
+W	catch	[kætʃ]	v. 抓住
+W	father	['fɑ:ðə]	n. 父亲
+W	mother	['mʌðə]	n. 母亲
+W	blouse	[blauz]	n. 女衬衫
+W	sister	[sistə]	n. 姐，妹
+W	tie	[tai]	n. 领带
+W	brother	['brʌðə]	n. 兄，弟
+W	his	[hiz]	det. 他的
+W	her	[hə:]	det. 她的
+S	Is this your shirt?	这是你的衬衫吗？
+S	Whose shirt is white?	谁的衬衫是白色的？
+S	Whose shirt is that?	那是谁的衬衫？
+S	Is this your shirt Dave?	戴夫，这是你的衬衫吗？
+S	No. Sir.	不，先生。
+S	It's not my shirt.	它不是我的衬衫。
+S	This is my shirt.	这是我的衬衫。
+S	My shirt's blue.	我的衬衫是蓝色的。
+S	Is this shirt Tim's?	这件衬衫是蒂姆的吗？
+S	Perhaps it is sir.	也许是，先生。
+S	Tim's shirt's white.	蒂姆的衬衫是白色的。
+S	Tim!	蒂姆！
+S	Yes sir?	是，先生？
+S	Is this your shirt?	这是你的衬衫吗？
+S	Yes sir.	是的，先生。
+S	Here you are.	给你。
+S	Catch!	接住！
+S	Thank you sir.	谢谢您，先生。
+U	7	Lesson 13–14	A New Dress
+W	colour	['kʌlə]	n. 颜色
+W	green	[gri:n]	adj. 绿色
+W	come	[kʌm]	v. 来
+W	upstairs	[ˌʌp'steəz]	adv. 楼上
+W	smart	[smɑ:t]	adj. 时髦的，巧妙的
+W	hat	[hæt]	n. 帽子
+W	same	[seim]	adj. 相同的
+W	lovely	['lʌvli]	adj. 可爱的，秀丽的
+W	case	[keis]	n. 箱子
+W	carpet	['kɑ:pit]	n. 地毯
+W	dog	[dɔg]	n. 狗
+S	What colour is Anna's hat?	安娜的帽子是什么颜色的？
+S	What colour's your new dress?	你的新连衣裙是什么颜色的？
+S	It's green.	是绿色的。
+S	Come upstairs and see it.	到楼上来看看吧。
+S	Thank you.	谢谢。
+S	Look!	看！
+S	Here it is!	在这儿呢！
+S	That's a nice dress.	这件连衣裙真漂亮。
+S	It's very smart.	它很时髦。
+S	My hat's new too.	我的帽子也是新的。
+S	What colour is it?	它是什么颜色的？
+S	It's the same colour.	是同样的颜色。
+S	It's green too.	也是绿色的。
+S	That is a lovely hat!	那真是一顶可爱的帽子！
+U	8	Lesson 15–16	Your Passports, Please
+W	Customs	['kʌstəmz]	n. 海关
+W	officer	['ɔfisə]	n. 官员
+W	girl	[gə:l]	n. 女孩，姑娘
+W	Danish	['deiniʃ]	a.& n. 丹麦人
+W	friend	['frend]	a.& n. 朋友
+W	Norwegian	[nɔ:'wi:dʒən]	a.& n. 挪威人
+W	passport	['pɑ:spɔ:t]	n. 护照
+W	brown	[braun]	adj. 棕色的
+W	tourist	['tuərist]	n. 旅游者
+W	Russian	['rʌʃən]	a.& n. 俄罗斯人
+W	Dutch	[dʌtʃ]	a.& n. 荷兰人
+W	these	[ði:z]	pron. 这些(this的复数)
+W	red	[red]	adj. 红色的
+W	grey	[grei]	adj. 灰色的
+W	yellow	['jeləu]	adj. 黄色的
+W	black	[blæk]	adj. 黑色的
+W	orange	['ɔrindʒ]	adj. 橘黄色的
+S	Your passports please.	请出示您的护照。
+S	Is there a problem with the Customs officer?	海关官员有什么问题吗？
+S	Are you Swedish?	你们是瑞典人吗？
+S	No we are not.	不，我们不是。
+S	We are Danish.	我们是丹麦人。
+S	Are your friends Danish too?	你们的朋友也是丹麦人吗？
+S	No they aren't.	不，他们不是。
+S	They are Norwegian.	他们是挪威人。
+S	Your passports please.	请出示您的护照。
+S	Here they are.	都在这儿呢。
+S	Are these your cases?	这些是你们的箱子吗？
+S	No they aren't.	不，它们不是。
+S	Our cases are brown.	我们的箱子是棕色的。
+S	Here they are.	都在这儿呢。
+S	Are you tourists?	你们是游客吗？
+S	Yes we are.	是的，我们是。
+S	Are your friends tourists too?	你们的朋友也是游客吗？
+S	Yes they are.	是的，他们是。
+S	That's fine.	很好。
+S	Thank you very much.	非常感谢。
+U	9	Lesson 17–18	How do you do
+W	employee	[im'plɔi-i:]	n. 雇员
+W	hard-working	['hɑ:dwə:kiŋ]	adj. 勤奋的
+W	sales reps		n. 推销员
+W	man	[mæn]	n. 男人
+W	office	['ɔfis]	n. 办公室
+W	assistant	[ə'sistənt]	n. 助手
+S	How do you do?	你好！
+S	What are Michael Baker and Jeremy Short's jobs?	迈克尔·贝克和杰里米·肖特的职业是什么？
+S	Come and meet our employees Mr.Richards.	理查兹先生，来见见我们的员工。
+S	Thank you Mr. Jackson.	谢谢你，杰克逊先生。
+S	This is Nicola Grey	这是尼古拉·格雷
+S	and this is Claire Taylor.	这是克莱尔·泰勒。
+S	How do you do?	你好！
+S	Those women are very hard-working.	那些女士们非常勤奋。
+S	What are their jobs?	她们的职业是什么？
+S	They're keyboard operators.	她们是键盘操作员。
+S	This is Michael Baker	这是迈克尔·贝克
+S	and this is Jeremy Short.	这是杰里米·肖特。
+S	How do you do?	你好！
+S	They aren't very busy!	他们不太忙！
+S	What are their jobs?	他们的职业是什么？
+S	They're sales reps.	他们是销售代表。
+S	They're very lazy.	他们很懒惰。
+S	Who is this young man?	这个年轻人是谁？
+S	This is Jim.	这是吉姆。
+S	He's our office assistant.	他是我们的办公室助理。
+U	10	Lesson 19–20	Tired and Thirsty
+W	matter	['mætə]	n. 事情
+W	children	['tʃildrən]	n. 孩子们(child 的复数)
+W	tired	['taiəd]	adj. 累，疲乏
+W	boy	[bɔi]	n. 男孩
+W	thirsty	['θə:sti]	adj. 渴
+W	mum	['mʌm]	n. 妈妈(儿语)
+W	sit down	[ˌsit'daun]	phr. 坐下
+W	right	[rait]	adj. 好，可以
+W	ice cream	[ˌais'kri:m]	n. 冰淇淋
+W	big	[big]	adj. 大的
+W	small	[smɔ:l]	adj. 小的
+W	open	['əupən]	adj. 开着的
+W	shut	[ʃʌt]	adj. 关着的
+W	light	[lait]	adj. 轻的
+W	heavy	['hevi]	adj. 重的
+W	long	[lɔŋ]	adj. 长的
+W	shoe	[ʃu:]	n. 鞋子
+W	grandfather	['grændˌfɑ:ðə]	n. 祖父，外祖父
+W	grandmother	['grænˌmʌðə]	n. 祖母，外祖母
+S	Why do the children thank their mother?	孩子们为什么感谢他们的妈妈？
+S	What's the matter children?	孩子们，怎么了？
+S	We're tired ...	我们累了……
+S	... and thirsty Mum.	……而且渴了，妈妈。
+S	Sit down here.	坐到这儿来。
+S	Are you all right now?	你们现在好了吗？
+S	No we aren't.	不，我们没有。
+S	Look!	看！
+S	There's an ice cream man.	有个卖冰淇淋的。
+S	Two ice cream please.	请来两个冰淇淋。
+S	Here you are children.	孩子们，给你们。
+S	Thanks Mum.	谢谢妈妈。
+S	These ice creams are nice.	这些冰淇淋真好吃。
+S	Are you all right now?	你们现在好了吗？
+S	Yes we are thank you!	是的，我们好了，谢谢！
+U	11	Lesson 21–22	Which Book
+W	give	[giv]	v. 给
+W	one	[wʌn]	pron. 一个
+W	which	[witʃ]	pron. 哪一个
+W	empty	['empti]	adj. 空的
+W	full	[ful]	adj. 满的
+W	large	[lɑ:dʒ]	adj. 大的
+W	little	['litl]	adj. 小的
+W	sharp	[ʃɑ:p]	adj. 尖的，锋利的
+W	blunt	[blʌnt]	adj. 钝的
+W	box	[bɔks]	n. 盒子，箱子
+W	glass	[glɑ:s]	n. 杯子
+W	cup	[kʌp]	n. 茶杯
+W	bottle	['bɔtl]	n. 瓶子
+W	tin	[tin]	n. 罐头
+W	knife	[naif]	n. 刀子
+W	fork	[fɔ:k]	n. 叉子
+S	Which book?	哪本书？
+S	Which book does the man want?	这位男士想要哪本书？
+S	Give me a book please, Jane.	给我一本书，简。
+S	Which book?	哪本书？
+S	This one?	这本吗？
+S	No, not that one. The red one.	不，不是那本。是红色的那本。
+S	This one?	这本吗？
+S	Yes, please.	是的，谢谢。
+S	Here you are.	给你。
+S	Thank you.	谢谢你。
+U	12	Lesson 23–24	Which Glasses
+W	on	[ɔn]	prep. 在…之上
+W	shelf	[ʃelf]	n. 架子，搁板
+W	desk	[desk]	n. 课桌
+W	table	['teibəl]	n. 桌子
+W	plate	[pleit]	n. 盘子
+W	cupboard	['kʌbəd]	n. 食橱
+W	cigarette	[ˌsigə'ret]	n. 香烟
+W	television	['teliˌviʒən, ˌteli'viʒən]	n. 电视机
+W	floor	[flɔ:]	n. 地板
+W	dressing table		n. 梳妆台
+W	magazine	[ˌmægə'zi:n]	n. 杂志
+W	bed	[bed]	n. 床
+W	newspaper	['nju:sˌpeipə]	n. 报纸
+W	stereo	['steriəu, 'stiər-]	n. 立体声音响
+S	Which glasses?	哪几只杯子？
+S	Which glasses does the man want?	这位男士要哪些杯子？
+S	Give me some glasses please, Jane.	请拿给我几只玻璃杯，简。
+S	Which glasses?	哪几只？
+S	These glasses?	是这几只吗？
+S	No, not those.	不，不是那几只。
+S	The ones on the shelf.	是架子上的那几只。
+S	These?	这几只？
+S	Yes, please.	是的，请拿给我。
+S	Here you are.	给你。
+S	Thanks.	谢谢。
+U	13	Lesson 25–26	Mrs. Smith's Kitchen
+W	Mrs	['misiz]	n. 夫人
+W	kitchen	['kitʃin]	n. 厨房
+W	refrigerator	[ri'fridʒəreitə]	n. 电冰箱
+W	electric	[i'lektrik]	adj. 带电的，可通电的
+W	left	[left]	n. 左边
+W	cooker	['kukə]	n. 炉子，炊具
+W	middle	['midl]	n. 中间
+W	of	[əv, ə, ɔv]	prep. (属于)…的
+W	room	[ru:m]	n. 房间
+W	where	[weə]	adv. 在哪里
+W	in	[in]	prep. 在…里
+S	What colour is the electric cooker?	电炉是什么颜色的？
+S	Mrs. Smith's kitchen is small.	史密斯太太的厨房很小。
+S	There is a refrigerator in the kitchen.	厨房里有台冰箱。
+S	The refrigerator is white.	冰箱是白色的。
+S	It is on the right.	它在右边。
+S	There is an electric cooker in the kitchen.	厨房里有个电炉。
+S	The cooker is blue.	电炉是蓝色的。
+S	It is on the left.	它在左边。
+S	There is a table in the middle of the room.	房间的中间有张桌子。
+S	There is a bottle on the table.	桌子上有个瓶子。
+S	The bottle is empty.	瓶子是空的。
+S	There is a cup on the table, too.	桌子上也有个杯子。
+S	The cup is clean.	杯子是干净的。
+U	14	Lesson 27–28	Mrs. Smith's Living Room
+W	living room	['liviŋ ru:m]	n. 客厅
+W	near	[niə]	prep. 靠近
+W	window	['windəu]	n. 窗户
+W	armchair	['ɑ:mtʃeə]	n. 手扶椅
+W	door	[dɔ:]	n. 门
+W	picture	['piktʃə]	n. 图画
+W	wall	[wɔ:l]	n. 墙
+W	trousers	['trauzəz]	n. 〔复数〕长裤
+S	Where are the books?	书在哪里？
+S	Mrs. Smith's living room is large.	史密斯夫人的客厅很大。
+S	There is a television in the room.	房间里有一台电视机。
+S	The television is near the window.	电视机在窗户旁边。
+S	There are some magazines on the television.	电视机上有一些杂志。
+S	There is a table in the room.	房间里有一张桌子。
+S	There are some newspapers on the table.	桌子上有一些报纸。
+S	There are some armchairs in the room.	房间里有一些扶手椅。
+S	The armchairs are near the table.	扶手椅在桌子旁边。
+S	There is a stereo in the room.	房间里有一台立体声音响。
+S	The stereo is near the door.	立体声音响在门旁边。
+S	There are some books on the stereo.	立体声音响上有一些书。
+S	There are some pictures in the room.	房间里有一些画。
+S	The pictures are on the wall.	这些画在墙上。
+U	15	Lesson 29–30	Come In, Amy
+W	bedroom	['bedrum, -ru:m]	n. 卧室
+W	untidy	[ˌʌn'taidi]	adj. 乱，不整齐
+W	must	[mʌst]	modal v. 必须，应该
+W	air	[eə]	v. 使…通风，换换空气
+W	put	[put]	v. 放置
+W	clothes	[kləuðz]	n. 衣服
+W	wardrobe	['wɔ:drəub]	n. 大衣柜
+W	dust	[dʌst]	v. 掸掉灰尘
+W	sweep	[swi:p]	v. 扫
+W	read	[ri:d]	v. 读
+W	sharpen	['ʃɑ:pən]	v. 削尖，使锋利
+W	put on	[ˌput'ɔn]	phr. 穿上
+W	take off		phr. 脱掉
+W	turn on	[tə:n ɔn]	phr 开(电灯)
+W	turn off		phr 关(电灯)
+S	Come in, Amy.	进来吧，艾米。
+S	How must Amy clean the floor?	艾米必须怎样打扫地板？
+S	Come in, Amy.	进来吧，艾米。
+S	Shut the door, please.	请把门关上。
+S	This bedroom's very untidy.	这间卧室真不整洁。
+S	What must I do, Mrs. Jones?	琼斯夫人，我必须做什么？
+S	Open the window and air the room.	把窗户打开，让房间通通风。
+S	Then put these clothes in the wardrobe.	然后把这些衣服放进衣柜里。
+S	Then make the bed.	然后铺床。
+S	Dust the dressing table.	擦拭梳妆台。
+S	Then sweep the floor.	然后扫地。
+U	16	Lesson 31–32	Where's Sally
+W	garden	['gɑ:dn]	n. 花园
+W	under	['ʌndə]	prep. 在…之下
+W	tree	[tri:]	n. 树
+W	climb	[klaim]	v. 爬，攀登
+W	who	[hu:]	pron. 谁
+W	run	[rʌn]	v. 跑
+W	grass	[grɑ:s]	n. 草，草地
+W	after	['ɑ:ftə]	prep. 在…之后
+W	cat	[kæt]	n. 猫
+W	type	[taip]	v. 打字
+W	letter	['letə]	n. 信
+W	basket	['bɑ:skit]	n. 篮子
+W	eat	[i:t]	v. 吃
+W	bone	[bəun]	n. 骨头
+W	tooth	[tu:θ]	n. 牙齿
+W	cook	[kuk]	v. 做(饭菜)
+W	milk	[milk]	n. 牛奶
+W	meal	[mi:l]	n. 饭，一顿饭
+W	drink	[driŋk]	v. 喝
+W	tap	[tæp]	n. (水)龙头
+S	Where's Sally?	萨莉在哪儿？
+S	Is the cat climbing the tree?	猫在爬树吗？
+S	Where's Sally, Jack?	杰克，萨莉在哪儿？
+S	She's in the garden, Jean.	她在花园里，琼。
+S	What's she doing?	她在做什么？
+S	She's sitting under the tree.	她坐在树下。
+S	Is Tim in the garden, too?	蒂姆也在花园里吗？
+S	Yes, he is.	是的，他在。
+S	He's climbing the tree.	他在爬树。
+S	I beg your pardon?	请再说一遍？
+S	Who's climbing the tree?	谁在爬树？
+S	Tim is.	蒂姆在爬。
+S	What about the dog?	那狗呢？
+S	The dog's in the garden, too.	狗也在花园里。
+S	It's running across the grass.	它正在草地上跑。
+S	It's running after a cat.	它在追一只猫。
+U	17	Lesson 33–34	A Fine Day
+W	day	[dei]	n. 日子
+W	cloud	[klaud]	n. 云
+W	sky	[skai]	n. 天空
+W	sun	[sʌn]	n. 太阳
+W	shine	[ʃain]	v. 照耀
+W	with	[wið, wiθ]	prep. 和…在一起
+W	family	['fæməli]	n. 家庭(成员)
+W	walk	[wɔ:k]	v. 走路，步行
+W	over	['əuvə]	prep. 跨越，在…之上
+W	bridge	[bridʒ]	n. 桥
+W	boat	[bəut]	n. 船
+W	river	['rivə]	n. 河
+W	ship	[ʃip]	n. 轮船
+W	aeroplane	['eərəplein]	n. 飞机
+W	fly	[flai]	v. 飞
+W	sleep	[sli:p]	v. 睡觉
+W	shave	[ʃeiv]	v. 刮脸
+W	cry	[krai]	v. 哭，喊
+W	wash	[wɔʃ]	v. 洗
+W	wait	[weit]	v. 等
+W	jump	[dʒʌmp]	v. 跳
+S	Where is the Jones family?	琼斯一家在哪里？
+S	It is a fine day today.	今天天气很好。
+S	There are some clouds in the sky,	天空中有些云，
+S	but the sun is shining.	但是阳光普照。
+S	Mr. Jones is with his family.	琼斯先生和家人在一起。
+S	They are walking over the bridge.	他们正走过桥。
+S	There are some boats on the river.	河上有一些船。
+S	Mr. Jones and his wife are looking at them.	琼斯先生和他的妻子正在看它们。
+S	Sally is looking at a big ship.	萨莉正在看一艘大船。
+S	The ship is going under the bridge.	船正在从桥下穿过。
+S	Tim is looking at an aeroplane.	蒂姆正在看一架飞机。
+S	The aeroplane is flying over the river.	飞机正在河上空飞过。
+U	18	Lesson 35–36	Our Village
+W	photograph	['fəutəgrɑ:f]	n. 照片
+W	village	['vilidʒ]	n. 村庄
+W	valley	['væli]	n. 山谷
+W	between	[bi'twi:n]	prep. 在…之间
+W	hill	[hil]	n. 小山
+W	another	[ə'nʌðə]	det.. 另一个
+W	wife	[waif]	n. 妻子
+W	along	[ə'lɔŋ]	prep. 沿着
+W	bank	[bæŋk]	n. 河岸
+W	water	['wɔ:tə]	n. 水
+W	swim	[swim]	v. 游泳
+W	across	[ə'krɔs]	prep. 横过
+W	building	['bildiŋ]	n. 大楼，建筑物
+W	park	[pɑ:k]	n. 公园
+W	into	['intu, 'intə]	prep. 进入
+W	beside	[bi'said]	prep. 在…旁
+W	off	[ɔf]	prep. 离开
+S	Are the children coming out of the park or going into it?	孩子们是走出公园还是走进公园？
+S	This is a photograph of our village.	这是我们村庄的一张照片。
+S	Our village is in a valley.	我们的村庄坐落在山谷里。
+S	It is between two hills.	它在两座山之间。
+S	The village is on a river.	村庄在一条河边。
+S	Here is another photograph of the village.	这是村庄的另一张照片。
+S	My wife and I are walking along the banks of the river.	我妻子和我在河岸边散步。
+S	We are on the left.	我们在左边。
+S	There is a boy in the water.	水里有个男孩。
+S	He is swimming across the river.	他正在横渡河流。
+S	Here is another photograph.	这是另一张照片。
+S	This is the school building.	这是学校教学楼。
+S	It is beside a park.	它在公园旁边。
+S	The park is on the right.	公园在右边。
+S	Some children are coming out of the building.	一些孩子正从教学楼里出来。
+S	Some of them are going into the park.	他们中的一些人正走进公园。
+U	19	Lesson 37–38	Making a Bookcase
+W	work	[wə:k]	v. 工作
+W	hard	['hɑ:d]	adv. 努力地
+W	bookcase	['buk-keis]	n. 书橱，书架
+W	hammer	['hæmə]	n. 锤子
+W	paint	[peint]	v. 上漆，涂
+W	pink	[piŋk]	n.& a. 粉红色
+W	favourite	['feivərit]	adj. 最喜欢的
+W	homework	['həumwə:k]	n. 作业
+W	listen	['lisən]	v. 听
+W	dish	[diʃ]	n. 盘子，碟子
+S	What is Susan's favourite colour?	苏珊最喜欢的颜色是什么？
+S	You're working hard, George.	你工作得很努力啊，乔治。
+S	What are you doing?	你在做什么？
+S	I'm making a bookcase.	我正在做一个书架。
+S	Give me that hammer please, Dan.	丹，请把那个锤子给我。
+S	Which hammer?	哪个锤子？
+S	This one?	这个吗？
+S	No, not that one.	不，不是那个。
+S	The big one.	那个大的。
+S	Here you are.	给你。
+S	Thanks, Dan.	谢谢，丹。
+S	What are you going to do now, George?	乔治，你现在要做什么？
+S	I'm going to paint it.	我要把它漆一下。
+S	What colour are you going to paint it?	你打算把它漆成什么颜色？
+S	I'm going to paint it pink.	我要把它漆成粉红色。
+S	Pink!	粉红色！
+S	This bookcase isn't for me.	这个书架不是给我的。
+S	It's for my daughter, Susan.	是给我女儿苏珊的。
+S	Pink's her favourite colour.	粉红色是她最喜欢的颜色。
+U	20	Lesson 39–40	Don't Drop It
+W	front	[frʌnt]	n. 前面
+W	in front of		prep. 在…之前
+W	careful	['keəful]	adj. 小心的，仔细的
+W	vase	[vɑ:z, veis, veiz]	n. 花瓶
+W	drop	[drɔp]	v. 掉下
+W	flower	['flauə]	n. 花
+W	show	[ʃəu]	v. 给…看
+W	send	[send]	v. 送给
+W	take	[teik]	v. 带给
+S	Don't drop it!	不要摔掉它！
+S	Where does Sam put the vase in the end?	萨姆最后把花瓶放在了哪里？
+S	What are you going to do with that vase, Penny?	你打算怎样处置那个花瓶，彭妮？
+S	I'm going to put it on this table, Sam.	萨姆，我准备把它放在这张桌子上。
+S	Don't do that.	不要那样做。
+S	Give it to me.	把它给我。
+S	What are you going to do with it?	你打算怎么处置它？
+S	I'm going to put it here, in front of the window.	我准备把它放在这儿，窗户前面。
+S	Be careful! Don't drop it!	小心！别把它摔了！
+S	Don't put it there, Sam.	萨姆，别把它放在那儿。
+S	Put it here, on this shelf.	把它放在这儿，这个架子上。
+S	There we are!	好了！
+S	It's a lovely vase.	这是一个漂亮的花瓶。
+S	Those flowers are lovely, too.	那些花也很漂亮。
+U	21	Lesson 41–42	Penny's Bag
+W	cheese	[tʃi:z]	n. 乳酪，干酪
+W	bread	[bred]	n. 面包
+W	soap	[səup]	n. 肥皂
+W	chocolate	['tʃɔklit]	n. 巧克力
+W	sugar	['ʃugə]	n. 糖
+W	coffee	['kɔfi]	n. 咖啡
+W	tea	[ti:]	n. 茶
+W	tobacco	[tə'bækəu]	n. 烟草，烟丝
+W	bird	[bə:d]	n. 鸟
+W	any	['eni]	det. 一些
+W	some	[sʌm]	det. 一些
+S	Who is the tin of tobacco for?	这听烟丝是给谁的？
+S	Is that bag heavy, Penny?	彭妮，那个包重吗？
+S	Not very.	不太重。
+S	Here!	好了！
+S	Put it on this chair.	把它放在这把椅子上吧。
+S	What's in it?	里面是什么？
+S	A piece of cheese.	一块奶酪，
+S	A loaf of bread.	一条面包，
+S	A bar of soap.	一块肥皂，
+S	A bar of chocolate.	一块巧克力，
+S	A bottle of milk.	一瓶牛奶，
+S	A pound of sugar.	一磅糖，
+S	Half a pound of coffee.	半磅咖啡，
+S	A quarter of a pound of tea.	四分之一磅茶叶，
+S	And a tin of tobacco.	和一听烟丝。
+S	Is that tin of tobacco for me?	那听烟丝是给我的吗？
+S	Well, it's certainly not for me!	嗯，那当然不是给我的！
+U	22	Lesson 43–44	Hurry Up
+W	of course	[əv'kɔ:s]	phr. 当然
+W	kettle	['ketl]	n. 水壶
+W	behind	[bi'haind]	prep. 在…后面
+W	teapot	['ti:pɔt]	n. 茶壶
+W	now	[nau]	adv. 现在，此刻
+W	find	[faind]	v. 找到
+W	boil	[bɔil]	v. 沸腾，开
+S	English	英语
+S	Hurry up!	快点！
+S	How do you know Sam doesn't make the tea very often?	你怎么知道山姆不经常泡茶？
+S	Can you make the tea, Sam?	山姆，你会泡茶吗？
+S	Yes, of course I can, Penny.	是的，我当然会，潘妮。
+S	Is there any water in this kettle?	这个水壶里有水吗？
+S	Yes, there is.	是的，有水。
+S	Where's the tea?	茶在哪里？
+S	It's over there, behind the teapot.	它在那边，茶壶后面。
+S	Can you see it?	你能看到吗？
+S	I can see the teapot, but I can't see the tea.	我能看到茶壶，但我看不到茶。
+S	There it is!	它在那儿！
+S	It's in front of you!	就在你面前！
+S	Ah yes, I can see it now.	啊，是的，我现在看到了。
+S	Where are the cups?	杯子在哪里？
+S	There are some in the cupboard.	橱柜里有一些。
+S	Can you find them?	你能找到它们吗？
+S	Yes. Here they are.	是的。它们在这里。
+S	Hurry up, Sam!	快点，山姆！
+S	The kettle's boiling!	水壶开了！
+U	23	Lesson 45–46	The Boss's Letter
+W	can	[kæn]	modal v. 能够
+W	boss	[bɔs]	n. 老板，上司
+W	minute	['minit]	n. 分(钟)
+W	ask	[ɑ:sk]	v. 请求，要求
+W	handwriting	['hændˌraitiŋ]	n. 书写
+W	terrible	['terəbəl]	adj. 糟糕的，可怕的
+W	lift	[lift]	v. 拿起，搬起，举起
+W	cake	[keik]	n. 饼，蛋糕
+W	biscuit	['biskit]	n. 饼干
+S	Why can't Pamela type the letter?	为什么帕梅拉不能打这封信？
+S	Can you come here a minute please, Bob?	鲍勃，请你过来一下好吗？
+S	Yes, sir?	好的，先生。
+S	Where's Pamela?	帕梅拉在哪儿？
+S	She's next door.	她在隔壁。
+S	She's in her office, sir.	她在她的办公室，先生。
+S	Can she type this letter for me?	她能替我打这封信吗？
+S	Ask her please.	请你去问问她。
+S	Yes, sir.	好的，先生。
+S	Can you type this letter for the boss please, Pamela?	帕梅拉，请你替老板打这封信好吗？
+S	Yes, of course I can.	好的，我当然能。
+S	Here you are.	给你。
+S	Thank you, Bob.	谢谢你，鲍勃。
+S	Bob!	鲍勃！
+S	Yes?	什么事？
+S	What's the matter?	怎么回事？
+S	I can't type this letter.	我打不了这封信。
+S	I can't read it!	我看不懂！
+S	The boss's handwriting is terrible!	老板的笔迹太糟糕了！
+U	24	Lesson 47–48	A Cup of Coffee
+W	like	[laik]	v. 喜欢，想要
+W	want	[wɔnt, wɑ:nt]	v. 想
+W	fresh	[freʃ]	adj. 新鲜的
+W	egg	[eg]	n. 鸡蛋
+W	butter	['bʌtə]	n. 黄油
+W	pure	[pjuə]	adj. 纯净的
+W	honey	['hʌni]	n. 蜂蜜
+W	ripe	[raip]	adj. 成熟的
+W	banana	[bə'nɑ:nə]	n. 香蕉
+W	jam	[dʒæm]	n. 果酱
+W	sweet	[swi:t]	adj. 甜的
+W	Scotch whisky		n. 苏格兰威士忌
+W	choice	[tʃɔis]	adj. 上等的，精选的
+W	apple	['æpəl]	n. 苹果
+W	wine	[wain]	n. 酒，果酒
+W	beer	[biə]	n. 啤酒
+W	blackboard	['blækbɔ:d]	n. 黑板
+S	How does Ann like her coffee?	安喜欢她的咖啡里放什么？
+S	Do you like coffee, Ann?	安，你喜欢喝咖啡吗？
+S	Yes, I do.	是的，我喜欢。
+S	Do you want a cup?	你想来一杯吗？
+S	Yes, please, Christine.	好的，谢谢，克里斯廷。
+S	Do you want any sugar?	你想放糖吗？
+S	Yes, please.	好的，谢谢。
+S	Do you want any milk?	你想放牛奶吗？
+S	No, thank you.	不，谢谢。
+S	I don't like milk in my coffee.	我不喜欢咖啡里放牛奶。
+S	I like black coffee.	我喜欢黑咖啡。
+S	Do you like biscuits?	你喜欢饼干吗？
+S	Yes, I do.	是的，我喜欢。
+S	Do you want one?	你想来一块吗？
+S	Yes, please.	好的，谢谢。
+U	25	Lesson 49–50	At the Butcher's
+W	butcher	['butʃə]	n. 卖肉的
+W	meat	[mi:t]	n. (食用)肉
+W	beef	[bi:f]	n. 牛肉
+W	lamb	[læm]	n. 羔羊肉
+W	husband	['hʌzbənd]	n. 丈夫
+W	steak	[steik]	n. 牛排
+W	mince	[mins]	n. 肉馅，绞肉
+W	chicken	['tʃikin]	n. 鸡
+W	tell	[tel]	v. 告诉
+W	truth	[tru:θ]	n. 实情
+W	either	['aiðə]	adv. 也(用于否定句)
+W	tomato	[tə'mɑ:təu]	n. 西红柿
+W	potato	[pə'teitəu]	n. 土豆
+W	cabbage	['kæbidʒ]	n. 卷心菜
+W	lettuce	['letis]	n. 莴苣
+W	pea	[pi:]	n. 豌豆
+W	bean	[bi:n]	n. 豆角
+W	pear	[peə]	n. 梨
+W	grape	[greip]	n. 葡萄
+W	peach	[pi:tʃ]	n. 桃
+S	What does Mr. Bird like?	伯德先生喜欢什么？
+S	Do you want any meat today, Mrs. Bird?	伯德夫人，您今天想买些肉吗？
+S	Yes, please.	是的，请给我。
+S	Do you want beef or lamb?	您想要牛肉还是羊肉？
+S	Beef, please.	请给我牛肉。
+S	This lamb's very good.	这羊肉很好。
+S	I like lamb, but my husband doesn't.	我喜欢羊肉，但我丈夫不喜欢。
+S	What about some steak?	来点牛排怎么样？
+S	This is a nice piece.	这块很好。
+S	Give me that piece, please.	请把那块给我。
+S	And a pound of mince, too.	还有一磅肉末。
+S	Do you want a chicken, Mrs. Bird?	伯德夫人，您要只鸡吗？
+S	They're very nice.	这些鸡很好。
+S	No, thank you.	不，谢谢。
+S	My husband likes steak,	我丈夫喜欢牛排，
+S	but he doesn't like chicken.	但他不喜欢鸡肉。
+S	To tell you the truth, Mrs. Bird,	说实话，伯德夫人，
+S	I don't like chicken either!	我也不喜欢鸡肉！
+U	26	Lesson 51–52	A Pleasant Climate
+W	Greece	[gri:s]	n. 希腊
+W	climate	['klaimit]	n. 气候
+W	country	['kʌntri]	n. 国家
+W	pleasant	['plezənt]	adj. 宜人的
+W	weather	['weðə]	n. 天气
+W	spring	[spriŋ]	n. 春季
+W	windy	['windi]	adj. 有风的
+W	warm	[wɔ:m]	adj. 温暖的
+W	rain	[rein]	v. 下雨
+W	sometimes	['sʌmtaimz]	adv. 有时
+W	summer	['sʌmə]	n. 夏天
+W	autumn	['ɔ:təm]	n. 秋天
+W	winter	['wintə]	n. 冬天
+W	snow	[snəu]	v. 下雪
+W	January	['dʒænjuəri]	n. 一月
+W	February	['februəri]	n. 二月
+W	March	[mɑ:tʃ]	n. 三月
+W	April	['eiprəl]	n. 四月
+W	May	[mei]	n. 五月
+W	June	[dʒu:n]	n. 六月
+W	July	[dʒu'lai]	n. 七月
+W	August	['ɔ:gəst]	n. 八月
+W	September	[sep'tembə]	n. 九月
+W	October	[ɔk'təubə]	n. 十月
+W	November	[nəu'vembə]	n. 十一月
+W	December	[di'sembə]	n. 十二月
+W	the US		n. 美国
+W	Brazil	[brə'zil]	n. 巴西
+W	Holland	['hɔlənd]	n. 荷兰
+W	England	['iŋglənd]	n. 英国
+W	France	['fræns]	n. 法国
+W	Germany	['dʒə:məni]	n. 德国
+W	Italy	['itəli]	n. 意大利
+W	Norway	['nɔ:wei]	n. 挪威
+W	Russia	['rʌʃə]	n. 俄罗斯
+W	Spain	[spein]	n. 西班牙
+W	Sweden	['swi:dn]	n. 瑞典
+S	Does it ever snow in Greece?	希腊下雪吗？
+S	Where do you come from?	你来自哪里？
+S	I come from Greece.	我来自希腊。
+S	What's the climate like in your country?	你们国家的气候怎么样？
+S	It's very pleasant.	非常宜人。
+S	What's the weather like in spring?	春天的天气怎么样？
+S	It's often windy in March.	三月经常刮风。
+S	It's always warm in April and May, but it rains sometimes.	四月和五月总是很暖和，但有时会下雨。
+S	What's it like in summer?	夏天怎么样？
+S	It's always hot in June, July and August.	六月、七月和八月总是很热。
+S	The sun shines every day.	每天阳光普照。
+S	Is it cold or warm in autumn?	秋天是冷还是暖和？
+S	It's always warm in September and October.	九月和十月总是很暖和。
+S	It's often cold in November and it rains sometimes.	十一月经常很冷，有时会下雨。
+S	Is it very cold in winter?	冬天很冷吗？
+S	It's often cold in December, January and February.	十二月、一月和二月经常很冷。
+S	It snows sometimes.	有时会下雪。
+U	27	Lesson 53–54	An Interesting Climate
+W	mild	[maild]	adj. 温和的，温暖的
+W	always	['ɔ:lweiz]	adv. 总是
+W	north	[nɔ:θ]	n. 北方
+W	east	[i:st]	n. 东方
+W	wet	[wet]	adj. 潮湿的
+W	west	[west]	n. 西方
+W	south	[sauθ]	n. 南方
+W	season	['si:zən]	n. 季节
+W	best	[best]	adv. 最
+W	night	[nait]	n. 夜晚
+W	rise	[raiz]	v. 升起
+W	early	['ə:li]	adv. 早
+W	set	[set]	v. (太阳)落下去
+W	late	[leit]	adv. 晚，迟
+W	interesting	['intristiŋ]	adj. 有趣的，有意思的
+W	subject	['sʌbdʒikt]	n. 话题
+W	conversation	[ˌkɔnvə'seiʃən]	n. 谈话
+W	Australia	[ɔ'streiliə]	n. 澳大利亚
+W	Australian	[ɔ'streiliən]	n. 澳大利亚人
+W	Austria	['ɔstriə]	n. 奥地利
+W	Austrian	['ɔstriən]	n. 奥地利人
+W	Canada	['kænədə]	n. 加拿大
+W	Canadian	[kə'neidiən]	n. 加拿大人
+W	China	['tʃainə]	n. 中国
+W	Finland	['finlənd]	n. 芬兰
+W	Finnish	['finiʃ]	n. 芬兰人
+W	India	['indiə]	n. 印度
+W	Indian	['indiən]	n. 印度人
+W	Japan	[dʒə'pæn]	n. 日本
+W	Nigeria	[nai'dʒiəriə]	n. 尼日利亚
+W	Nigerian	[nai'dʒiəriən]	n. 尼日利亚人
+W	Turkey	['tə:ki]	n. 土耳其
+W	Turkish	['tə:kiʃ]	n. 土耳其人
+W	Korea	[kə'riə, kɔ(:)'riə]	n. 韩国
+W	Polish	['pəuliʃ]	n. 波兰人
+W	Poland	['pəulənd]	n. 波兰
+W	Thai	[tai]	n. 泰国人
+W	Thailand	['tailænd]	n. 泰国
+S	What is the favourite subject of conversation in England?	在英国，人们最喜欢谈论什么？
+S	Where do you come from?	你来自哪里？
+S	I come from England.	我来自英格兰。
+S	What's the climate like in your country?	你们国家的气候怎么样？
+S	It's mild, but it's not always pleasant.	气候温和，但并非总是宜人的。
+S	The weather's often cold in the North and windy in the East.	北部常寒冷，东部常刮风。
+S	It's often wet in the West and sometimes warm in the South.	西部常潮湿，南部有时温暖。
+S	Which seasons do you like best?	你最喜欢哪个季节？
+S	I like spring and summer.	我喜欢春天和夏天。
+S	The days are long and the nights are short.	白天长，夜晚短。
+S	The sun rises early and sets late.	太阳升得早，落得晚。
+S	I don't like autumn and winter.	我不喜欢秋天和冬天。
+S	The days are short and the nights are long.	白天短，夜晚长。
+S	The sun rises late and sets early.	太阳升得晚，落得早。
+S	Our climate is not very good, but it's certainly interesting.	我们的气候不怎么样，但确实很有趣。
+S	It's our favourite subject of conversation.	这是我们最喜欢谈论的话题。
+U	28	Lesson 55–56	The Sawyer Family
+W	live	[liv]	v. 住，生活
+W	stay	[stei]	v. 呆在，停留
+W	home	[həum]	n. ad. 家 在家，到家
+W	housework	['hauswə:k]	n. 家务
+W	lunch	[lʌntʃ]	n. 午饭
+W	afternoon	[ˌɑ:ftə'nu:n]	n. 下午
+W	usually	['ju:ʒuəli]	adv. 通常
+W	together	[tə'geðə]	adv. 一起
+W	evening	['i:vniŋ]	n. 晚上
+W	arrive	[ə'raiv]	v. 到达
+S	When do the children do their homework?	孩子们什么时候做家庭作业？
+S	The Sawyers live at 87 King Street.	索耶一家住在国王街87号。
+S	In the morning, Mr. Sawyer goes to work and the children go to school.	早上，索耶先生去上班，孩子们去上学。
+S	Their father takes them to school every day.	他们的父亲每天送他们上学。
+S	Mrs. Sawyer stays at home every day.	索耶夫人每天待在家里。
+S	She does the housework.	她做家务。
+S	She always eats her lunch at noon.	她总是在中午吃午饭。
+S	In the afternoon, she usually sees her friends.	下午，她通常会见朋友。
+S	They often drink tea together.	他们经常一起喝茶。
+S	In the evening, the children come home from school.	晚上，孩子们从学校回家。
+S	They arrive home early.	他们早早到家。
+S	Mr. Sawyer comes home from work.	索耶先生下班回家。
+S	He arrives home late.	他很晚才到家。
+S	At night, the children always do their homework.	晚上，孩子们总是做家庭作业。
+S	Then they go to bed.	然后他们去睡觉。
+S	Mr. Sawyer usually reads his newspaper, but sometimes he and his wife watch television.	索耶先生通常看报纸，但有时他和妻子会看电视。
+U	29	Lesson 57–58	An Unusual Day
+W	o'clock	[ə'klɔk]	adv. 点钟
+W	shop	[ʃɔp]	n. 商店
+W	moment	['məumənt]	n. 片刻，瞬间
+S	What is Mr. Sawyer doing tonight?	萨维尔先生今晚在做什么？
+S	It is eight o'clock.	八点了。
+S	The children go to school by car every day,	孩子们每天都乘车上学，
+S	but today, they are going to school on foot.	但今天他们步行上学。
+S	It is ten o'clock.	十点了。
+S	Mrs. Sawyer usually stays at home in the morning,	萨维尔夫人通常上午呆在家里，
+S	but this morning, she is going to the shops.	但今天上午她要去商店。
+S	It is four o'clock.	四点了。
+S	In the afternoon, Mrs. Sawyer usually drinks tea in the living room.	下午，萨维尔夫人通常在客厅里喝茶。
+S	But this afternoon, she is drinking tea in the garden.	但今天下午，她在花园里喝茶。
+S	It is six o'clock.	六点了。
+S	In the evening, the children usually do their homework,	晚上，孩子们通常做作业，
+S	but this evening, they are not doing their homework.	但今晚他们没有做作业。
+S	At the moment, they are playing in the garden.	此刻，他们正在花园里玩耍。
+S	It is nine o'clock.	九点了。
+S	Mr. Sawyer usually reads his newspaper at night.	萨维尔先生通常晚上看报纸。
+S	But he's not reading his newspaper tonight.	但今晚他没有看报纸。
+S	At the moment, he's reading an interesting book.	此刻，他正在读一本有趣的书。
+U	30	Lesson 59–60	Is That All
+W	envelope	['envələup]	n. 信封
+W	writing paper		n. 信纸
+W	shop assistant		n. 售货员
+W	size	[saiz]	n. 尺寸，尺码，大小
+W	pad	[pæd]	n. 信笺簿
+W	glue	[glu:]	n. 胶水
+W	chalk	[tʃɔ:k]	n. 粉笔
+W	change	[tʃeindʒ]	n. 零钱，找给的钱
+S	Is that all?	就这些吗？
+S	Does the lady buy any chalk?	这位女士买粉笔了吗？
+S	I want some envelopes, please.	我要一些信封。
+S	Do you want the large size or the small size?	您要大的还是小的？
+S	The large size, please.	请给我大的。
+S	Do you have any writing paper?	您有信纸吗？
+S	Yes, we do.	有，我们有。
+S	I don't have any small pads.	我没有小本的。
+S	I only have large ones.	我只有大本的。
+S	Do you want a pad?	您要一本吗？
+S	Yes, please.	是的，谢谢。
+S	And I want some glue.	我还要一些胶水。
+S	A bottle of glue.	一瓶胶水。
+S	And I want a large box of chalk, too.	我还要一大盒粉笔。
+S	I only have small boxes.	我只有小盒的。
+S	Do you want one?	您要一盒吗？
+S	No, thank you.	不，谢谢。
+S	Is that all?	就这些吗？
+S	That's all, thank you.	就这些，谢谢。
+S	What else do you want?	您还想要什么？
+S	I want my change.	我要我的零钱。
+U	31	Lesson 61–62	A Bad Cold
+W	feel	[fi:l]	v. 感觉
+W	look	[luk]	v. 看(起来)
+W	call	[kɔ:l]	v. 叫，请
+W	doctor	['dɔktə]	n. 医生
+W	telephone	['telifəun]	n. 电话
+W	remember	[ri'membə]	v. 记得，记住
+W	mouth	[mauθ]	n. 嘴
+W	tongue	[tʌŋ]	n. 舌头
+W	bad	[bæd]	adj. 坏的，严重的
+W	news	[nju:z]	n. 消息
+W	headache	['hedeik]	n. 头痛
+W	aspirin	['æspərin]	n. 阿斯匹林
+W	earache	['iəreik]	n. 耳痛
+W	toothache	['tu:θeik]	n. 牙痛
+W	dentist	['dentist]	n. 牙医
+W	stomach ache		n. 胃痛
+W	medicine	['medsən]	n. 药
+W	temperature	['tempərətʃə]	n. 温度
+W	flu	[flu:]	n. 流行性感冒
+W	measles	['mi:zəlz]	n. 麻疹
+W	mumps	[mʌmps]	n. 腮腺炎
+S	What is good news for Jimmy?	对吉米来说什么是好消息？
+S	Where's Jimmy?	吉米在哪里？
+S	He's in bed.	他在床上。
+S	What's the matter with him?	他怎么了？
+S	He feels ill.	他感觉不舒服。
+S	He looks ill.	他看起来不舒服。
+S	We must call the doctor.	我们必须叫医生。
+S	Yes, we must.	是的，我们必须。
+S	Can you remember the doctor's telephone number?	你记得医生的电话号码吗？
+S	Yes. It's 09754.	是的。是09754。
+S	Open your mouth, Jimmy.	张开你的嘴，吉米。
+S	Show me your tongue. Say, 'Ah'.	给我看看你的舌头。说，“啊”。
+S	What's the matter with him, doctor?	医生，他怎么了？
+S	He has a bad cold, Mr. Williams, so he must stay in bed for a week.	他得了重感冒，威廉姆斯先生，所以他必须卧床一周。
+S	That's good news for Jimmy.	那对吉米来说是个好消息。
+S	Good news? Why?	好消息？为什么？
+S	Because he doesn't like school!	因为他不喜欢上学！
+U	32	Lesson 63–64	Thank You, Doctor
+W	better	['betə]	adj. 形容词well的比较级
+W	certainly	['sə:tənli]	adv. 当然
+W	get up	[get ʌp]	phr. 起床
+W	yet	[jet]	adv. 还，仍
+W	rich	[ritʃ]	adj. 油腻的
+W	food	[fu:d]	n. 食物
+W	remain	[ri'mein]	v. 保持，继续
+W	play	[plei]	v. 玩
+W	match	[mætʃ]	n. 火柴
+W	talk	[tɔ:k]	v. 谈话
+W	library	['laibrəri]	n. 图书馆
+W	drive	[draiv]	v. 开车
+W	so	[səu]	adv. 如此地
+W	quickly	['kwikli]	adv. 快地
+W	lean out of		phr. 身体探出
+W	break	[breɪk]	v. 打破
+S	Thank you, doctor.	谢谢您，医生。
+S	Who else is in bed today? Why?	今天还有谁躺在床上？为什么？
+S	How's Jimmy today?	吉米今天怎么样了？
+S	Better.	好多了。
+S	Thank you, doctor.	谢谢您，医生。
+S	Can I see him please, Mrs. Williams?	我能看看他吗，威廉斯夫人？
+S	Certainly, doctor.	当然可以，医生。
+S	Come upstairs.	上楼来吧。
+S	You look very well, Jimmy.	你看上去很好，吉米。
+S	You are better now, but you mustn't get up yet.	你现在好些了，但是还不能起床。
+S	You must stay in bed for another two days.	你必须再卧床两天。
+S	The boy mustn't go to school yet, Mrs. Williams.	这孩子还不能去上学，威廉斯夫人。
+S	And he mustn't eat rich food.	他也不能吃油腻的食物。
+S	Does he have a temperature, doctor?	他发烧吗，医生？
+S	No, he doesn't.	不，他没有。
+S	Must he stay in bed?	他必须卧床吗？
+S	Yes. He must remain in bed for another two days.	是的。他必须再卧床两天。
+S	He can get up for about two hours each day, but you must keep the room warm.	他每天可以起床大约两小时，但是你必须保持房间温暖。
+S	Where's Mr. Williams this evening?	威廉斯先生今晚在哪儿？
+S	He's in bed, doctor.	他在床上，医生。
+S	Can you see him please?	您能去看看他吗？
+S	He has a bad cold, too!	他也得了重感冒！
+U	33	Lesson 65–66	Not a Baby
+W	Dad	[dæd]	n. 爸(儿语)
+W	key	[ki:]	n. 钥匙
+W	baby	['beibi]	n. 婴儿
+W	hear	[hiə]	v. 听见
+W	enjoy	[in'dʒɔi]	v. 玩得快活
+W	yourself	[jə'self]	pron. 你自己
+W	ourselves	[auə'selvz]	pron. 我们自己
+W	myself	[mai'self]	pron. 我自己
+W	themselves	[ðəm'selvz]	pron. 他们自己
+W	himself	[him'self]	pron. 他自己
+W	herself	[hə:'self]	pron. 她自己
+S	Does Jill take the key to the front door?	吉尔拿走了前门的钥匙吗？
+S	What are you going to do this evening, Jill?	吉尔，你今晚打算做什么？
+S	I'm going to meet some friends, Dad.	爸爸，我打算去见几个朋友。
+S	You mustn't come home late.	你不许回来太晚。
+S	You must be home at half past ten.	你必须在十点半之前到家。
+S	I can't get home so early, Dad!	爸爸，我不能那么早回家！
+S	Can I have the key to the front door, please?	我能拿前门的钥匙吗？
+S	No, you can't.	不，你不能。
+S	Jill's eighteen years old, Tom.	吉尔已经十八岁了，汤姆。
+S	She's not a baby.	她不是小孩子。
+S	Give her the key.	把钥匙给她吧。
+S	She always comes home early.	她总是回家很早的。
+S	Oh, all right!	哦，好吧！
+S	Here you are.	给你。
+S	But you mustn't come home after a quarter past eleven.	但是你不能在十一点一刻之后回家。
+S	Do you hear?	听到了吗？
+S	Yes, Dad.	是的，爸爸。
+S	Thanks, Mum.	谢谢，妈妈。
+S	That's all right.	没关系。
+S	Goodbye.	再见。
+S	Enjoy yourself!	玩得开心！
+S	We always enjoy ourselves, Mum.	妈妈，我们总是玩得很开心的。
+S	Bye-bye.	再见。
+U	34	Lesson 67–68	The Weekend
+W	greengrocer	['gri:nˌgrəusə]	n. 蔬菜水果零售商
+W	absent	['æbsənt, əb'sent]	adj. 缺席的
+W	Monday	['mʌndi]	n. 星期一
+W	Tuesday	['tju:zdi:]	n. 星期二
+W	Wednesday	['wenzdi]	n. 星期三
+W	Thursday	['θə:zdi]	n. 星期四
+W	keep	[ki:p]	v. (身体健康)处于(状况)
+W	spend	[spend]	v. 度过
+W	weekend	['wi:kend, ˌwi:k'end]	n. 周末
+W	Friday	['fraidi]	n. 星期五
+W	Saturday	['sætədi]	n. 星期六
+W	Sunday	['sʌndi]	n. 星期日
+W	lucky	['lʌki]	adj. 幸运的
+W	church	[tʃə:tʃ]	n. 教堂
+W	dairy	['deəri]	n. 乳品店
+W	baker	['beikə]	n. 面包师傅
+W	grocer	['grəusə]	n. 食品杂货商
+S	What are the Johnsons going to do at the weekend?	约翰逊一家周末打算做什么？
+S	Hello. Were you at the butcher's?	你好。你刚才在肉店吗？
+S	Yes, I was.	是的，我在那里。
+S	Were you at the butcher's, too?	你也在肉店吗？
+S	No, I wasn't.	不，我不在。
+S	I was at the greengrocer's.	我在蔬菜店。
+S	How's Jimmy today?	吉米今天怎么样？
+S	He's very well, thank you.	他很好，谢谢你。
+S	Was he absent from school last week?	他上周没去上学吗？
+S	Yes, he was.	是的，他没去。
+S	He was absent on Monday, Tuesday, Wednesday and Thursday.	他周一、周二、周三和周四都没去。
+S	How are you all keeping?	你们都好吗？
+S	Very well, thank you.	我们都很好，谢谢。
+S	We're going to spend three days in the country!	我们要去乡下待三天！
+S	We're going to stay at my mother's for the weekend.	这个周末我们要待在我妈妈家。
+S	Friday, Saturday and Sunday in the country!	周五、周六和周日在乡下！
+S	Aren't you lucky!	你们真幸运！
+U	35	Lesson 69–70	The Car Race
+W	year	[jiə, jə:]	n. 年
+W	race	[reis]	n. 比赛
+W	town	[taun]	n. 城镇
+W	crowd	[kraud]	n. 人群
+W	stand	[stænd]	v. 站立
+W	exciting	[ik'saitiŋ]	adj. 使人激动的
+W	just	[dʒʌst]	adv. 正好，恰好
+W	finish	['finiʃ]	n. 结尾，结束
+W	winner	['winə]	n. 获胜者
+W	way	[wei]	n. 路途
+S	Which car was the winner in 1995?	哪辆车赢得了1995年的比赛？
+S	There is a car race near our town every year.	每年我们镇附近都有一场赛车比赛。
+S	In 1995, there was a very big race.	1995年，那里举行了一场非常盛大的比赛。
+S	There were hundreds of people there.	那里有数百人。
+S	My wife and I were at the race.	我妻子和我在赛场。
+S	Our friends Julie and Jack were there, too.	我们的朋友朱莉和杰克也在那里。
+S	You can see us in the crowd.	你可以在人群中看到我们。
+S	We are standing on the left.	我们站在左边。
+S	There were twenty cars in the race.	比赛中有二十辆车。
+S	There were English cars, French cars, German cars, Italian cars, American cars and Japanese cars.	有英国车、法国车、德国车、意大利车、美国车和日本车。
+S	It was an exciting finish.	那是一个激动人心的结局。
+S	The winner was Billy Stewart.	获胜者是比利·斯图尔特。
+S	He was in car number fifteen.	他在15号车里。
+S	Five other cars were just behind him.	其他五辆车紧随其后。
+S	On the way home, my wife said to me, 'Don't drive so quickly!	在回家的路上，我妻子对我说：“别开那么快！
+S	You're not Billy Stewart!'	你又不是比利·斯图尔特！”
+U	36	Lesson 71–72	He's Awful
+W	awful	['ɔ:ful]	adv. 让人讨厌的，坏的
+W	time	[taim]	n. 次(数)
+W	answer	['ɑ:nsə]	v. 接(电话)
+W	last	[lɑ:st]	adj. 最后的，前一次的
+W	phone	[fəun]	n. 电话(=telephone)
+W	again	[ə'gein]	adv. 又一次地
+W	say	[sei]	v. 说
+S	He's awful!	他太讨厌了！
+S	How did Pauline answer the telephone at nine o'clock?	9点钟时，波琳是怎样接电话的？
+S	What's Ron Marston like, Pauline?	罗恩·马斯顿是什么样的人，波琳？
+S	He's awful!	他太讨厌了！
+S	He telephoned me four times yesterday and three times the day before yesterday.	他昨天给我打了4次电话，前天打了3次。
+S	He telephoned the office yesterday morning and yesterday afternoon.	他昨天上午和昨天下午都把电话打到办公室去了。
+S	My boss answered the telephone.	我的老板接的电话。
+S	What did your boss say to him?	你老板对他说什么了？
+S	He said, 'Pauline is typing letters.	他说：“波琳正在打字。
+S	She can't speak to you now!'	她现在不能跟你讲话！”
+S	Then I arrived home at six o'clock yesterday evening.	昨天晚上6点我回到家。
+S	He telephoned again.	他又打电话来了。
+S	But I didn't answer the phone!	可我没接电话！
+S	Did he telephone again last night?	昨晚他又打电话了吗？
+S	Yes, he did.	是的，打了。
+S	He telephoned at nine o'clock.	他在9点钟打电话来了。
+S	What did you say to him?	你对他说了什么？
+S	I said, 'This is Pauline's mother.	我说：“我是波琳的妈妈。
+S	Please don't telephone my daughter again!'	请不要再给我女儿打电话了！”
+S	Did he telephone again?	他又打电话了吗？
+S	No, he didn't!	没有！
+U	37	Lesson 73–74	The Way to King Street
+W	week	[wi:k]	n. 周
+W	London	['lʌndən]	n. 伦敦
+W	suddenly	['sʌdnli]	adv. 突然地
+W	bus stop	['bʌstɔp]	n. 公共汽车车站
+W	smile	[smail]	v. 微笑
+W	pleasantly	['plezntli]	adv. 愉快地
+W	understand	[ˌʌndə'stænd]	v. 懂，明白
+W	speak	[spi:k]	v. 讲，说
+W	hand	[hænd]	n. 手
+W	pocket	['pɔkit]	n. 衣袋
+W	phrasebook		n. 短语手册，常用语手册
+W	phrase	[freiz]	n. 短语
+W	slowly	['sləuli]	adv. 缓慢地
+W	hurriedly	['hʌridli]	adv. 匆忙地
+W	cut	[kʌt]	v. 割，切
+W	thirstily	['θə:stili]	adv. 口渴地
+W	go	[gəu]	v. 走
+W	greet	[gri:t]	v. 问候，找招呼
+S	Why did the man need a phrasebook?	为什么那个男人需要一本常用语手册？
+S	Last week Mrs. Mills went to London.	上周，米尔斯夫人去了伦敦。
+S	She does not know London very well, and she lost her way.	她对伦敦不熟悉，迷路了。
+S	Suddenly, she saw a man near a bus stop.	突然，她看到一个男人在公交车站附近。
+S	'I can ask him the way,' she said to herself.	“我可以问他路，”她自言自语道。
+S	'Excuse me,' she said.	“打扰一下，”她说。
+S	'Can you tell me the way to King Street, please?'	“请问，你能告诉我国王街怎么走吗？”
+S	The man smiled pleasantly.	那个男人友好地笑了笑。
+S	He did not understand English!	他不懂英语！
+S	He spoke German.	他说德语。
+S	He was a tourist.	他是一名游客。
+S	Then he put his hand into his pocket, and took out a phrasebook.	然后他把手伸进口袋，掏出了一本常用语手册。
+S	He opened the book and found a phrase.	他翻开书，找到了一句话。
+S	He read the phrase slowly.	他慢慢地读着这句话。
+S	'I am sorry,' he said.	“对不起，”他说。
+S	'I do not speak English.'	“我不会说英语。”
+U	38	Lesson 75–76	Uncomfortable Shoes
+W	ago	[ə'gəu]	adv. 以前
+W	buy	[bai]	v. 买
+W	pair	[peə]	n. 双，对
+W	fashion	['fæʃən]	n. (服装的)流行式样
+W	uncomfortable	[ʌn'kʌmftəbəl]	adj. 不舒服的
+W	wear	[weə]	v. 穿着
+S	What's wrong with the fashionable shoes?	这些时髦的鞋有什么问题？
+S	Do you have any shoes like these?	你们有这种鞋吗？
+S	What size?	多少尺码？
+S	Size five.	5码。
+S	What colour?	什么颜色？
+S	Black.	黑色。
+S	I'm sorry.	很抱歉。
+S	We don't have any.	我们没有。
+S	But my sister bought this pair last month.	可是我姐姐上个月买了一双这种鞋。
+S	Did she buy them here?	她是在这儿买的吗？
+S	No, she bought them in the U. S.	不，她是在美国买的。
+S	We had some shoes like those a month ago, but we don't have any now.	一个月前我们有这种鞋，但现在没有了。
+S	Can you get a pair for me, please?	您能给我进一双吗？
+S	I'm afraid that I can't.	恐怕不能。
+S	They were in fashion last year and the year before last.	这种鞋去年和前年很流行。
+S	But they're not in fashion this year.	但今年不流行了。
+S	These shoes are in fashion now.	现在这种鞋很流行。
+S	They look very uncomfortable.	这种鞋看起来很不舒服。
+S	They are very uncomfortable.	它们是很不舒服。
+S	But women always wear uncomfortable shoes!	但是女士们总是穿不舒服的鞋！
+U	39	Lesson 77–78	Terrible Toothache
+W	appointment	[ə'pɔintmənt]	n. 约会，预约
+W	urgent	['ə:dʒənt]	adj. 紧急的，急迫的
+W	till	[til]	prep. 直到…为止
+S	What time of day is it, do you think? How do you know?	你认为现在是几点？你是怎么知道的？
+S	Good morning, Mr. Croft.	早上好，克罗夫特先生。
+S	Good morning, nurse.	早上好，护士。
+S	I want to see the dentist, please.	我想看牙医。
+S	Do you have an appointment?	你预约了吗？
+S	No, I don't.	没有。
+S	Is it urgent?	情况紧急吗？
+S	Yes, it is.	是的，很紧急。
+S	It's very urgent.	非常紧急。
+S	I feel awful.	我感觉糟透了。
+S	I have a terrible toothache.	我牙痛得厉害。
+S	Can you come at 10 a.m. on Monday, April 24th?	你能在4月24日星期一上午10点来吗？
+S	I must see the dentist now, nurse.	护士，我必须现在就看牙医。
+S	The dentist is very busy at the moment.	牙医现在很忙。
+S	Can you come at 2 p.m. ?	你能在下午2点来吗？
+S	That's very late.	那太晚了。
+S	Can the dentist see me now?	牙医现在能给我看病吗？
+S	I'm afraid that he can't, Mr. Croft.	克罗夫特先生，恐怕他不能。
+S	Can't you wait till this afternoon?	你不能等到今天下午吗？
+S	I can wait, but my toothache can't!	我能等，但我的牙痛不能等！
+U	40	Lesson 79–80	Carol's Shopping List
+W	shopping	['ʃɔpiŋ]	n. 购物
+W	list	[list]	n. 单子
+W	vegetable	['vedʒtəbəl]	n. 蔬菜
+W	need	[ni:d]	v. 需要
+W	hope	[həup]	v. 希望
+W	thing	[θiŋ]	n. 事情
+W	money	['mʌni]	n. 钱
+W	groceries	['grəusəriz]	n. 食品杂货
+W	fruit	[fru:t]	n. 水果
+W	stationery	['steiʃənəri, -neri]	n. 文具
+W	newsagent	['nju:zˌeidʒənt]	n. 报刊零售人
+W	chemist	['kemist]	n. 化剂师，化学家
+S	What is Carol not going to buy?	卡罗尔不打算买什么？
+S	What are you doing, Carol?	你在干什么，卡罗尔？
+S	I'm making a shopping list, Tom.	我正在列购物清单，汤姆。
+S	What do we need?	我们需要什么？
+S	We need a lot of things this week.	我们这周需要很多东西。
+S	I must go to the grocer's.	我必须去杂货店。
+S	We haven't got much tea or coffee, and we haven't got any sugar or jam.	我们没有多少茶叶和咖啡了，糖和果酱也没有了。
+S	What about vegetables?	蔬菜呢？
+S	I must go to the greengroce's.	我必须去蔬菜水果店。
+S	We haven't got many tomatoes, but we've got a lot of potatoes.	我们没有多少西红柿了，但我们有很多土豆。
+S	I must go to the butcher's, too.	我也必须去肉店。
+S	We need some meat.	我们需要一些肉。
+S	We haven't got any meat at all.	我们一点肉都没有了。
+S	Have we got any beer and wine?	我们有啤酒和葡萄酒吗？
+S	No, we haven't.	不，没有。
+S	And I'm not going to get any!	而且我也不打算买！
+S	I hope that you've got some money.	我希望你有点钱。
+S	I haven't got much.	我没有多少钱。
+S	Well, I haven't got much either!	嗯，我也没多少钱！
+U	41	Lesson 81–82	Roast Beef and Potatoes
+W	bath	[bɑ:θ]	n. 洗澡
+W	nearly	['niəli]	adv. 几乎，将近
+W	ready	['redi]	adj. 准备好的，完好的
+W	dinner	['dinə]	n. 正餐，晚餐
+W	restaurant	['restərɔnt]	n. 饭馆，餐馆
+W	roast	[rəust]	adj. 烤的
+W	breakfast	['brekfəst]	n. 早饭
+W	haircut	['heəkʌt]	n. 理发
+W	party	['pɑ:ti]	n. 聚会
+W	holiday	['hɔlidi]	n. 假日
+S	Why is Carol disappointed?	卡罗尔为什么感到失望？
+S	Hi, Carol! Where's Tom?	嗨，卡罗尔！汤姆在哪儿？
+S	He's upstairs.	他在楼上。
+S	He's having a bath.	他正在洗澡。
+S	Tom!	汤姆！
+S	Yes?	怎么了？
+S	Sam's here.	山姆来了。
+S	I'm nearly ready.	我快好了。
+S	Hello, Sam.	你好，山姆。
+S	Have a cigarette.	来根烟吧。
+S	No, thanks, Tom.	不了，谢谢你，汤姆。
+S	Have a glass of whisky then.	那来杯威士忌吧。
+S	OK.	好的。
+S	Thanks.	谢谢。
+S	Is dinner ready, Carol?	晚饭准备好了吗，卡罗尔？
+S	It's nearly ready.	差不多好了。
+S	We can have dinner at seven o'clock.	我们七点可以吃晚饭。
+S	Sam and I had lunch together today.	山姆和我今天一起吃了午饭。
+S	We went to a restaurant.	我们去了一家餐馆。
+S	What did you have?	你们吃了什么？
+S	We had roast beef and potatoes.	我们吃了烤牛肉和土豆。
+S	Oh!	哦！
+S	What's the matter, Carol?	怎么了，卡罗尔？
+S	Well, you're going to have roast beef and potatoes again tonight!	呃，你们今晚又要吃烤牛肉和土豆了！
+U	42	Lesson 83–84	Going on Holiday
+W	mess	[mes]	n. 杂乱，凌乱
+W	pack	[pæk]	v. 包装，打包，装箱
+W	suitcase	['su:tkeis, 'sju:t]	n. 手提箱
+W	leave	[li:v]	v. 离开
+W	already	[ɔ:l'redi]	adv. 已经
+S	Where did Sam go for his holiday this year?	萨姆今年去哪里度假了？
+S	Hello, Sam.	你好，萨姆。
+S	Come in.	进来。
+S	Hi, Sam.	嗨，萨姆。
+S	We're having lunch.	我们正在吃午饭。
+S	Do you want to have lunch with us?	你想和我们一起吃午饭吗？
+S	No, thank you, Tom.	不用了，谢谢你，汤姆。
+S	I've already had lunch.	我已经吃过午饭了。
+S	I had lunch at half past twelve.	我十二点半吃午饭的。
+S	Have a cup of coffee then.	那喝杯咖啡吧。
+S	I've just had a cup, thank you.	我刚喝了一杯，谢谢。
+S	I had one after my lunch.	我午饭后喝的。
+S	Let's go into the living room, Carol.	凯罗尔，我们去客厅吧。
+S	We can have our coffee there.	我们可以在那儿喝咖啡。
+S	Excuse the mess, Sam.	萨姆，请原谅这儿有点乱。
+S	This room's very untidy.	这房间太不整洁了。
+S	We're packing our suitcases.	我们正在打包行李箱。
+S	We're going to leave tomorrow.	我们明天要走了。
+S	Tom and I are going to have a holiday.	汤姆和我要去度假了。
+S	Aren't you lucky!	你们真幸运！
+S	When are you going to have a holiday, Sam?	萨姆，你什么时候去度假？
+S	I don't know.	我不知道。
+S	I've already had my holiday this year.	我今年已经度过假了。
+S	Where did you go?	你去哪儿了？
+S	I stayed at home!	我待在家里！
+U	43	Lesson 85–86	Paris in the Spring
+W	Paris	['pæris]	n. 巴黎
+W	cinema	['sinimə]	n. 电影院
+W	film	[film]	n. 电影
+W	beautiful	['bju:tifəl]	adj. 漂亮的
+W	city	['siti]	n. 城市
+W	never	['nevə]	adv. 从来没有
+W	ever	['evə]	adv. 在任何时候
+S	'Paris in the Spring'.	“春天的巴黎”。
+S	At what time of year did Ken visit Paris?	肯是在一年中的什么时候访问巴黎的？
+S	Hello, Ken.	你好，肯。
+S	Hi, George.	嗨，乔治。
+S	Have you just been to the cinema?	你刚去电影院了吗？
+S	Yes, I have.	是的，我去了。
+S	What's on?	正在放映什么？
+S	'Paris in the Spring'.	“春天的巴黎”。
+S	Oh, I've already seen it.	哦，我已经看过了。
+S	I saw it on television last year.	我去年在电视上看过。
+S	It's an old film, but it's very good.	那是一部老电影，但非常好。
+S	Paris is a beautiful city.	巴黎是一座美丽的城市。
+S	I've never been there.	我从未去过那里。
+S	Have you ever been there, Ken?	你去过那里吗，肯？
+S	Yes, I have.	是的，我去过。
+S	I was there in April.	我是四月份去的。
+S	Paris in the spring, eh?	春天的巴黎，是吗？
+S	It was spring, but the weather was awful.	那是春天，但天气很糟糕。
+S	It rained all the time.	一直在下雨。
+S	Just like London!	就像伦敦一样！
+U	44	Lesson 87–88	A Car Crash
+W	attendant	[ə'tendənt]	n. 接待员
+W	bring	[briŋ]	v. 带来，送来
+W	garage	['gærɑ:ʒ]	n. 车库，汽车修理厂
+W	crash	[kræʃ]	n. 碰撞
+W	lamp-post	[læmp pəust]	n. 灯杆
+W	repair	[ri'peə]	v. 修理
+W	try	[trai]	v. 努力，设法
+S	Can the mechanics repair Mr. Wood's car?	机械师能修好伍德先生的车吗？
+S	Is my car ready yet?	我的车修好了吗？
+S	I don't know, sir.	我不知道，先生。
+S	What's the number of your car?	您的车牌号是多少？
+S	It's LFZ 312 G.	是 LFZ 312 G。
+S	When did you bring it to us?	您什么时候把它送来的？
+S	I brought it here three days ago.	我三天前把它送来的。
+S	Ah yes, I remember now.	啊，是的，我现在想起来了。
+S	Have your mechanics finished yet?	您的机械师修好了吗？
+S	No, they're still working on it.	没有，他们还在修。
+S	Let's go into the garage and have a look at it.	我们去车库看看吧。
+S	Isn't that your car?	那不是你的车吗？
+S	Well, it was my car.	嗯，那是我的车。
+S	Didn't you have a crash?	你没有出车祸吗？
+S	That's right.	是的。
+S	I drove it into a lamp-post.	我把它撞到了路灯柱上。
+S	Can your mechanics repair it?	你的机械师能修好它吗？
+S	Well, they're trying to repair it, sir.	嗯，先生，他们正在努力修。
+S	But to tell you the truth, you need a new car!	但说实话，你需要一辆新车了！
+U	45	Lesson 89–90	For Sale
+W	believe	[bi'li:v]	v. 相信，认为
+W	how long		phr. 多长
+W	since	[sins]	prep. 自从
+W	why	[wai]	adv. 为什么
+W	sell	[sel]	v. 卖，出售
+W	because	[bi'kɔz]	conj. 因为
+W	retire	[ri'taiə]	v. 退休
+W	cost	[kɔst]	v. 花费
+W	pound	[paund]	n. 英镑
+W	worth	[wə:θ]	prep. 值…钱
+W	penny	['peni]	n. 便士
+S	Why couldn't Nigel decide?	为什么奈杰尔不能决定？
+S	Good afternoon.	下午好。
+S	I believe that this house is for sale.	我想这栋房子是待售的。
+S	That's right.	没错。
+S	May I have a look at it, please?	我能进去看看吗？
+S	Yes, of course.	当然可以。
+S	Come in.	请进。
+S	How long have you lived here?	你在这里住了多久了？
+S	I've lived here for twenty years.	我在这里住了二十年了。
+S	Twenty years!	二十年了！
+S	That's a long time.	那可真久啊。
+S	Yes, I've been here since 1976.	是的，我从1976年就住在这里了。
+S	Then why do you want to sell it?	那你为什么要卖掉它呢？
+S	Because I've just retired.	因为我刚退休。
+S	I want to buy a small house in the country.	我想在乡下买一栋小房子。
+S	How much does this house cost?	这栋房子多少钱？
+S	￡68, 500.	68,500英镑。
+S	That's a lot of money!	那可真是一大笔钱！
+S	It's worth every penny of it.	它值这个价。
+S	Well, I like the house, but I can't decide yet.	嗯，我喜欢这栋房子，但我还不能决定。
+S	My wife must see it first.	我妻子必须先看看。
+S	Women always have the last word.	女人总是说了算。
+U	46	Lesson 91–92	Poor Ian
+W	still	[stil]	adv. 还，仍旧
+W	move	[mu:v]	v. 搬家
+W	neighbour	['neibə]	n. 邻居
+W	person	['pə:sn]	n. 人
+W	people	['pi:pl]	n. 人们
+W	poor	[puə]	adj. 可怜的
+S	Poor Ian!	可怜的伊恩！
+S	Who wanted to sell the house?	谁想卖掉房子？
+S	Has Ian sold his house yet?	伊恩把他的房子卖了吗？
+S	Yes, he has.	是的，他卖了。
+S	He sold it last week.	他上周卖的。
+S	Has he moved to his new house yet?	他搬到新家了吗？
+S	No, not yet.	不，还没有。
+S	He's still here.	他还在这儿。
+S	He's going to move tomorrow.	他明天就要搬家了。
+S	When? Tomorrow morning?	什么时候？明天早上吗？
+S	No. Tomorrow afternoon.	不，明天下午。
+S	I'll miss him.	我会想念他的。
+S	He has always been a good neighbour.	他一直是个好邻居。
+S	He's a very nice person.	他是个很好的人。
+S	We'll all miss him.	我们都会想念他的。
+S	When will the new people move into this house?	新住户什么时候搬进这所房子？
+S	I think that they'll move in the day after tomorrow.	我想他们会在后天搬进来。
+S	Will you see Ian today, Jenny?	珍妮，你今天会见到伊恩吗？
+S	Yes, I will.	是的，我会的。
+S	Please give him my regards.	请代我向他问好。
+S	Poor Ian! He didn't want to leave this house.	可怜的伊恩！他不想离开这所房子。
+S	No, he didn't want to leave, but his wife did!	不，他不想走，但是他妻子想！
+U	47	Lesson 93–94	Our New Neighbour
+W	pilot	['pailət]	n. 飞行员
+W	return	[ri'tə:n]	v. 返回
+W	New York	['nju: 'jɔ:k]	n. 纽约
+W	Tokyo	['təukjəu]	n. 东京
+W	Madrid	[mə'drid]	n. 马德里
+W	Athens	['æθinz]	n. 雅典
+W	Berlin	[bə:'lin]	n. 柏林
+W	Bombay	[bɔm'bei]	n. 孟买
+W	Geneva	[dʒi'ni:və]	n. 日内瓦
+W	Moscow	['mɔskəu]	n. 莫斯科
+W	Rome	[rəum]	n. 罗马
+W	Seoul	[səul]	n. 汉城
+W	Stockholm	['stɔkhoum]	n. 斯德哥尔摩
+W	Sydney	['sidni]	n. 悉尼
+S	Why is Nigel a lucky man?	为什么奈杰尔是个幸运的人？
+S	Nigel is our new next-door neighbour.	奈杰尔是我们的新邻居。
+S	He's a pilot.	他是一名飞行员。
+S	He was in the R.A.F.	他曾服役于皇家空军。
+S	He will fly to New York next month.	下个月他将飞往纽约。
+S	The month after next he'll fly to Tokyo.	下下个月他将飞往东京。
+S	At the moment, he's in Madrid.	此刻，他在马德里。
+S	He flew to Spain a week ago.	一周前他飞往西班牙。
+S	He'll return to London the week after next.	下下周他将返回伦敦。
+S	He's only forty-one years old,	他只有四十一岁，
+S	and he has already been to nearly every country in the world.	而且他已经去过世界上几乎每一个国家。
+S	Nigel is a very lucky man.	奈杰尔是一个非常幸运的人。
+S	But his wife isn't very lucky.	但是他的妻子却不那么幸运。
+S	She usually stays at home!	她通常待在家里！
+U	48	Lesson 95–96	Tickets, Please
+W	train	[trein]	n. 火车
+W	platform	['plætfɔ:m]	n. 站台
+W	plenty	['plenti]	n. 大量
+W	bar	[bɑ:]	n. 酒吧
+W	station	['steiʃən]	n. 车站，火车站
+S	Tickets, please.	请出示车票。
+S	Why did George and Ken miss the train?	乔治和肯为什么误了火车？
+S	Two return tickets to London, please.	请给我两张到伦敦的往返票。
+S	What time will the next train leave?	下一班火车什么时候开？
+S	At nineteen minutes past eight.	八点十九分。
+S	Which platform?	哪个站台？
+S	Platform Two.	二号站台。
+S	Over the bridge.	从天桥过去。
+S	What time will the next train leave?	下一班火车什么时候开？
+S	At eight nineteen.	八点十九分。
+S	We've got plenty of time.	我们时间很充裕。
+S	It's only three minutes to eight.	现在才差三分钟八点。
+S	Let's go and have a drink.	我们去喝一杯吧。
+S	There's a bar next door to the station.	车站旁边有个酒吧。
+S	We had better go back to the station now, Ken.	肯，我们现在最好回车站了。
+S	Tickets, please.	请出示车票。
+S	We want to catch the eight nineteen to London.	我们想乘八点十九分去伦敦的火车。
+S	You've just missed it!	你们刚错过了！
+S	What!	什么！
+S	It's only eight fifteen.	现在才八点十五分。
+S	I'm sorry, sir.	对不起，先生。
+S	That clock's ten minutes slow.	那个钟慢了十分钟。
+S	When's the next train?	下一班火车什么时候开？
+S	In five hours' time!	五个小时以后！
+U	49	Lesson 97–98	A Small Blue Case
+W	describe	[di'skraib]	v. 描述
+W	zip	[zip]	n. 拉链
+W	label	['leibəl]	n. 标签
+W	handle	['hændl]	n. 提手，把手
+W	address	[ə'dres]	n. 地址
+W	pence	[pens]	n. penny的复数形式
+W	belong	[bi'lɔŋ]	v. 属于
+S	Does Mr. Hall get his case back?	霍尔先生拿回他的箱子了吗？
+S	I left a suitcase on the train to London the other day.	前几天我把一个手提箱忘在去伦敦的火车上了。
+S	Can you describe it, sir?	先生，您能描述一下它吗？
+S	It's a small blue case and it's got a zip.	那是一个蓝色小箱子，有拉链。
+S	There's a label on the handle with my name and address on it.	把手上有一个标签，上面有我的姓名和地址。
+S	Is this case yours?	这个箱子是您的吗？
+S	No, that's not mine.	不，那不是我的。
+S	What about this one?	这个呢？
+S	This one's got a label.	这个上面有标签。
+S	Let me see it.	让我看看。
+S	What's your name and address?	您的姓名和地址是什么？
+S	David Hall, 83, Bridge Street.	大卫·霍尔，桥街83号。
+S	That's right.	对。
+S	D. N. Hall, 83, Bridge Street.	D. N. 霍尔，桥街83号。
+S	Three pounds fifty pence, please.	请付三英镑五十便士。
+S	Here you are.	给你。
+S	Thank you.	谢谢。
+S	Hey!	嘿！
+S	What's the matter?	怎么了？
+S	This case doesn't belong to me!	这个箱子不是我的！
+S	You've given me the wrong case!	你把箱子给我弄错了！
+U	50	Lesson 99–100	Ow
+W	ow	[au]	int. 哎哟
+W	slip	[slip]	v. 滑倒，滑了一脚
+W	fall	[fɔ:l]	v. 落下，跌倒
+W	downstairs	[ˌdaun'steəz]	adv. 下楼
+W	hurt	[hə:t]	v. 伤，伤害，疼痛
+W	back	[bæk]	n. 背
+W	stand up		phr. 起立，站起来
+W	help	[help]	v. 帮助
+W	at once	[ət 'wʌns]	phr. 立即
+W	sure	[ʃuə]	adj. 一定的，确信的
+W	X-ray	['eksrei]	n. X光透视
+S	Ow!	哎哟！
+S	Must Andy go to see the doctor?	安迪必须去看医生吗？
+S	Ow!	哎哟！
+S	What's the matter, Andy?	怎么了，安迪？
+S	I slipped and fell downstairs.	我滑了一下，从楼上摔下来了。
+S	Have you hurt yourself?	你摔伤了吗？
+S	Yes, I have.	是的，我摔伤了。
+S	I think that I've hurt my back.	我想我伤了背。
+S	Try and stand up.	试试站起来。
+S	Can you stand up?	你能站起来吗？
+S	Here.	来。
+S	Let me help you.	我来帮你。
+S	I'm sorry, Lucy.	对不起，露西。
+S	I'm afraid that I can't get up.	恐怕我站不起来。
+S	I think that the doctor had better see you.	我认为你最好去看医生。
+S	I'll phone Dr. Carter.	我给卡特医生打电话。
+S	The doctor says that he will come at once.	医生说他马上就来。
+S	I'm sure that you need an X-ray, Andy.	安迪，我肯定你需要拍X光片。
+U	51	Lesson 101–102	A Card From Jimmy
+W	Scotland	['skɔtlənd]	n. 苏格兰(英国)
+W	card	[kɑ:d]	n. 明信片
+W	youth	[ju:θ]	n. 青年
+W	hostel	['hɔstəl]	n. 招待所，旅馆
+W	association	[əˌsəusi'eiʃən]	n. 协会
+W	soon	[su:n]	adv. 不久
+W	write	[rait]	v. 写
+S	Does grandmother seem pleased to get a card from Jimmy? Why/Why not?	奶奶收到吉米的明信片似乎很高兴吗？为什么/为什么不？
+S	Read Jimmy's card to me please, Penny.	请把吉米的明信片读给我听，潘妮。
+S	'I have just arrived in Scotland and I'm staying at a Youth Hostel.'	“我刚到苏格兰，住在青年旅社。”
+S	Eh?	嗯？
+S	He says he's just arrived in Scotland.	他说他刚到苏格兰。
+S	He says he's staying at a Youth Hostel.	他说他住在青年旅社。
+S	You know he's a member of the Y.H.A.	你知道他是青年旅社协会的成员。
+S	The what?	什么？
+S	The Y.H.A., Mum.	青年旅社协会，妈妈。
+S	The Youth Hostels Association.	青年旅社协会。
+S	What else does he say?	他还说了些什么？
+S	'I'll write a letter soon.	“我很快会写信的。
+S	I hope you are all well.'	希望你们都好。”
+S	What? Speak up, Penny.	什么？大声点，潘妮。
+S	I'm afraid I can't hear you.	我恐怕听不清你说什么。
+S	He says he'll write a letter soon.	他说他很快会写信。
+S	He hopes we are all well.	他希望我们都好。
+S	'Love, Jimmy.'	“爱你的，吉米。”
+S	Is that all?	就这些吗？
+S	He doesn't say very much, does he?	他没说多少，是吧？
+S	He can't write very much on a card, Mum.	他在明信片上写不了很多，妈妈。
+U	52	Lesson 103–104	The French Test
+W	exam	[ig'zæm]	n. 考试
+W	pass	[pɑ:s]	v. 及格，通过
+W	mathematics	[ˌmæθə'mætiks]	n. 数学
+W	question	['kwestʃən]	n. 问题
+W	easy	['i:zi]	adj. 容易的
+W	enough	[i'nʌf]	adv. 足够地
+W	paper	['peipə]	n. 考卷
+W	fail	[feil]	v. 未及格，失败
+W	mark	[mɑ:k]	n. 分数
+W	rest	[rest]	n. 其他的东西
+W	difficult	['difikəlt]	adj. 困难的
+W	hate	[heit]	v. 讨厌
+W	low	[ləu]	adj. 低的
+W	cheer	[tʃiə]	v. 振作，振奋
+W	guy	[gai]	n. 家伙，人
+W	top	[tɔp]	n. 上方，顶部
+W	clever	['klevə]	adj. 聪明的
+W	stupid	['stju:pid]	adj. 笨的
+W	cheap	[tʃi:p]	adj. 便宜的
+W	expensive	[ik'spensiv]	adj. 贵的
+W	stale	[steil]	adj. 变馊的
+W	loud	[laud]	adj. 大声的
+W	high	[hai]	adj. 高的
+W	soft	[sɔft]	adj. 软的
+W	sour	[sauə]	adj. 酸的
+S	How long did the exam last?	考试持续了多长时间？
+S	How was the exam, Richard?	考试怎么样，理查德？
+S	Not too bad.	不太糟。
+S	I think I passed in English and Mathematics.	我想我英语和数学都及格了。
+S	The questions were very easy.	题目很简单。
+S	How about you, Gary?	你怎么样，加里？
+S	The English and Maths papers weren't easy enough for me.	英语和数学试卷对我来说都不够简单。
+S	I hope I haven't failed.	我希望我没考砸。
+S	I think I failed the French paper.	我想我法语没及格。
+S	I could answer sixteen of the questions.	我能回答十六道题。
+S	They were very easy.	它们很简单。
+S	But I couldn't answer the rest.	但我回答不了剩下的题。
+S	They were too difficult for me.	它们对我来说太难了。
+S	French tests are awful, aren't they?	法语考试糟透了，不是吗？
+S	I hate them.	我讨厌它们。
+S	I'm sure I've got a low mark.	我肯定我得了低分。
+S	Oh, cheer up!	哦，振作起来！
+S	Perhaps we didn't do too badly.	也许我们考得没那么糟。
+S	The guy next to me wrote his name at the top of the paper.	我旁边那个家伙在试卷顶部写了他的名字。
+S	Yes?	然后呢？
+S	Then he sat there and looked at it for three hours!	然后他坐在那里看了三个小时！
+S	He didn't write a word!	他一个字也没写！
+U	53	Lesson 105–106	Full of Mistakes
+W	spell	[spel]	v. 拼写
+W	intelligent	[in'telidʒənt]	adj. 聪明的，有智慧的
+W	mistake	[mis'teik]	n. 错误
+W	present	[pri'zent, 'prezənt]	n. 礼物
+W	dictionary	['dikʃənəri]	n. 词典
+W	carry	['kæri]	v. 携带
+W	correct	[kə'rekt]	v. 改正，纠正
+S	What was Sandra's present?	桑德拉的礼物是什么？
+S	Where's Sandra, Bob?	桑德拉在哪里，鲍勃？
+S	I want her.	我找她。
+S	Do you want to speak to her?	你想和她说话吗？
+S	Yes, I do.	是的，我想。
+S	I want her to come to my office.	我要她到我办公室来。
+S	Tell her to come at once.	告诉她马上过来。
+S	Did you want to see me?	你想见我吗？
+S	Ah, yes, Sandra.	啊，是的，桑德拉。
+S	How do you spell 'intelligent'?	'intelligent'怎么拼写？
+S	Can you tell me?	你能告诉我吗？
+S	I-N-T-E-L-L-I-G-E-N-T.	I-N-T-E-L-L-I-G-E-N-T。
+S	That's right.	对了。
+S	You've typed it with only one 'L'.	你只打了一个'L'。
+S	This letter's full of mistakes.	这封信错误百出。
+S	I want you to type it again.	我要你再打一遍。
+S	Yes, I'll do that.	好的，我会的。
+S	I'm sorry about that.	对此我很抱歉。
+S	And here's a little present for you.	这是给你的一份小礼物。
+S	What is it?	这是什么？
+S	It's a dictionary.	是本词典。
+S	I hope it'll help you.	我希望它能帮到你。
+U	54	Lesson 107–108	It's Too Small
+W	madam	['mædəm]	n. 夫人，女士(对妇女的尊称)
+W	as well		phr. 同样
+W	pretty	['priti]	adj. 漂亮的
+S	It's too small.	太小了。
+S	What kind of dress does the Lady want?	这位女士想要什么样的连衣裙？
+S	Do you like this dress, madam?	您喜欢这件连衣裙吗，夫人？
+S	I like the colour very much.	我非常喜欢这个颜色。
+S	It's a lovely dress, but it's too small for me.	这是一件很漂亮的连衣裙，但它对我来说太小了。
+S	What about this one?	这件怎么样？
+S	It's a lovely dress.	这是一件漂亮的连衣裙。
+S	It's very smart.	它很时髦。
+S	Short skirts are in fashion now.	短裙现在很流行。
+S	Would you like to try it?	您想试试吗？
+S	All right.	好的。
+S	I'm afraid this green dress is too small for me as well.	恐怕这件绿色的连衣裙也对我来说太小了。
+S	It's smaller than the blue one.	它比那件蓝色的还要小。
+S	I don't like the colour either.	我也不喜欢这个颜色。
+S	It doesn't suit me at all.	它一点都不适合我。
+S	I think the blue dress is prettier.	我觉得那件蓝色的连衣裙更漂亮。
+S	Could you show me another blue dress?	您能给我看看另一件蓝色的连衣裙吗？
+S	I want a dress like that one, but it must be my size.	我想要一件像那件一样的连衣裙，但它必须是我的尺码。
+S	I'm afraid I haven't got a larger dress.	恐怕我没有更大尺码的连衣裙了。
+S	This is the largest dress in the shop.	这是店里最大尺码的连衣裙了。
+U	55	Lesson 109–110	A Good Idea
+W	idea	[ai'diə]	n. 主意
+W	a little		phr. 少许(用于不可数名词之前)
+W	teaspoonful	['ti:spu:nful]	n. 一满茶匙
+W	less	[les]	adj. (little的比较级)校少的，更小的
+W	a few		phr. 几个(用于可数名词之前)
+W	pity	['piti]	n. 遗憾
+W	instead	[in'sted]	adv. 代替
+W	advice	[əd'vais]	n. 建议，忠告
+W	most	[məust]	adj. (many,much的最高级)最多的
+W	least	[li:st]	adj. (little的最高级)最小的，最少的
+W	worse	[wə:s]	adj. (bad的比较级)更坏的
+W	worst	[wə:st]	adj. (bad的最高级)最坏的
+S	What does Jane have with her coffee?	简喝咖啡时会吃什么？
+S	Shall I make some coffee, Jane?	简，我来煮些咖啡好吗？
+S	That's a good idea, Charlotte.	好主意，夏洛特。
+S	It's ready.	咖啡煮好了。
+S	Do you want any milk?	你要加奶吗？
+S	Just a little, please.	请加一点点。
+S	What about some sugar?	加糖吗？
+S	Two teaspoonfuls?	两小勺？
+S	No, less than that.	不，少一点。
+S	One and a half teaspoonfuls, please.	请加一勺半。
+S	That's enough for me.	对我来说够了。
+S	That was very nice.	真是太好了。
+S	Would you like some more?	你还要再来点吗？
+S	Yes, please.	是的，请。
+S	I'd like a cigarette, too.	我也想抽支烟。
+S	May I have one?	我可以来一支吗？
+S	Of course.	当然。
+S	I think there are a few in that box.	我想那个盒子里有几支。
+S	I'm afraid it's empty.	恐怕是空的。
+S	What a pity!	真可惜！
+S	It doesn't matter.	没关系。
+S	Have a biscuit instead.	那就吃块饼干吧。
+S	Eat more and smoke less!	多吃少抽！
+S	That's very good advice!	这是非常好的建议！
+U	56	Lesson 111–112	The Most Expensive Model
+W	model	['mɔdl]	n. 型号，式样
+W	afford	[ə'fɔ:d]	v. 付得起(钱)
+W	deposit	[di'pɔzit]	n. 预付定金
+W	instalment	[in'stɔ:lmənt]	n. 分期付款
+W	price	[prais]	n. 价格
+W	millionaire	[ˌmiljə'neə]	n. 百万富翁
+S	Can Mr. Frith buy the television on instalments? How does it work?	弗里斯先生能分期付款买电视吗？具体怎么操作？
+S	I like this television very much.	我非常喜欢这台电视机。
+S	How much does it cost?	它多少钱？
+S	It's the most expensive model in the shop.	这是店里最贵的型号。
+S	It costs five hundred pounds.	它要五百英镑。
+S	That's too expensive for us.	那对我们来说太贵了。
+S	We can't afford all that money.	我们付不起那么多钱。
+S	This model's less expensive than that one.	这款型号比那款便宜。
+S	It's only three hundred pounds.	它只要三百英镑。
+S	But, of course, it's not as good as the expensive one.	但是，当然，它不如那款贵的。
+S	I don't like this model.	我不喜欢这款型号。
+S	The other model's more expensive, but it's worth the money.	另一款型号更贵，但物有所值。
+S	Can we buy it on instalments?	我们可以分期付款买吗？
+S	Of course.	当然可以。
+S	You can pay a deposit of thirty pounds,	你可以先付三十英镑定金，
+S	and then fourteen pounds a month for three years.	然后每月十四英镑，分三年付清。
+S	Do you like it, dear?	亲爱的，你喜欢吗？
+S	I certainly do, but I don't like the price.	我当然喜欢，但我不喜欢这个价格。
+S	You always want the best, but we can't afford it.	你总是想要最好的，但我们负担不起。
+S	Sometimes you think you're a millionaire!	有时候你以为自己是百万富翁！
+S	Millionaires don't buy things on instalments!	百万富翁可不会分期付款买东西！
+U	57	Lesson 113–114	Small Change
+W	conductor	[kən'dʌktə]	n. 售票员
+W	fare	[feə]	n. 车费，车票
+W	note	[nəut]	n. 纸币
+W	passenger	['pæsindʒə]	n. 乘客
+W	none	[nʌn]	pron. 没有任何东西
+W	neither	['naiðə, 'ni:ðə]	adv. 也不
+W	get off		phr. 下车
+W	tramp	[træmp]	n. 流浪汉
+W	except	[ik'sept]	prep. 除…外
+S	Who has got some small change?	谁有零钱？
+S	Fares, please!	请买票！
+S	Trafalgar Square, please.	请到特拉法尔加广场。
+S	I'm sorry, sir.	对不起，先生。
+S	I can't change a ten-pound note.	我没法找开这张十英镑的钞票。
+S	Haven't you got any small change?	你没有零钱吗？
+S	I've got no small change,	我没有零钱，
+S	I am afraid.	恐怕是这样。
+S	I'll ask some of the passengers.	我去问问其他乘客。
+S	Have you any small change, sir?	先生，您有零钱吗？
+S	I'm sorry.	对不起。
+S	I've got none.	我没有。
+S	I haven't got any either.	我也没有。
+S	Can you change this ten-pound note, madam?	女士，您能找开这张十英镑的钞票吗？
+S	I'm afraid I can't.	恐怕我不能。
+S	Neither can I.	我也不能。
+S	I'm very sorry, sir.	我非常抱歉，先生。
+S	You must get off the bus.	您必须下车。
+S	None of our passengers can change this note.	我们没有一个乘客能找开这张钞票。
+S	They're all millionaires!	他们都是百万富翁！
+S	Except us.	除了我们。
+S	I've got some small change.	我有一些零钱。
+S	So have I.	我也有。
+U	58	Lesson 115–116	Knock, Knock
+W	anyone	['eniwʌn]	pron. (用于疑问句，否定式)任何人
+W	knock	[nɔk]	v. 敲，打
+W	everything	['evriθiŋ]	pron. 一切事物
+W	quiet	['kwaiət]	adj. 宁静的，安静的
+W	impossible	[im'pɔsəbəl]	adj. 不可能的
+W	invite	[in'vait]	v. 邀请
+W	anything	['eniθiŋ]	pron. 任何东西
+W	nothing	['nʌθiŋ]	pron. 什么也没有
+W	lemonade	[ˌlemə'neid]	n. 柠檬水
+W	joke	[dʒəuk]	v. 开玩笑
+W	asleep	[ə'sli:p]	adj. 睡觉，睡着(用作表语)
+W	glasses	['gla:siz]	n. 眼镜
+S	Knock, knock!	敲敲门！
+S	What does Jim have to drink?	吉姆喝什么？
+S	Isn't there anyone at home?	家里没人吗？
+S	I'll knock again, Helen.	海伦，我再敲一次。
+S	Everything's very quiet.	一切都很安静。
+S	I'm sure there's no one at home.	我确信家里没人。
+S	But that's impossible.	但那不可能。
+S	Carol and Tom invited us to lunch.	卡罗尔和汤姆邀请我们吃午饭。
+S	Look through the window.	看看窗户。
+S	Can you see anything?	你能看到什么吗？
+S	Nothing at all.	什么都没有。
+S	Let's try the back door.	我们试试后门吧。
+S	Look! Everyone's in the garden.	看！大家都在花园里。
+S	Everybody wants to have lunch in the garden.	大家都想在花园里吃午饭。
+S	It's nice and warm out here.	这里又好又暖和。
+S	Come and have something to drink.	来喝点什么吧。
+S	Thanks, Carol.	谢谢，卡罗尔。
+S	May I have a glass of beer please?	请给我一杯啤酒好吗？
+S	Beer?	啤酒？
+S	There's none left.	没剩下了。
+S	You can have some lemonade.	你可以喝些柠檬水。
+S	Lemonade!	柠檬水！
+S	Don't believe her, Jim.	别信她，吉姆。
+S	She's only joking.	她只是开玩笑。
+S	Have some beer!	喝点啤酒！
+U	59	Lesson 117–118	Tommy's Breakfast
+W	dining room		n. 饭厅
+W	coin	[kɔin]	n. 硬币
+W	swallow	[swɔləu]	v. 吞下
+W	later	['leitə]	adv. 后来
+W	toilet	['tɔilit]	n. 厕所，盥洗室
+W	ring	[riŋ]	v. 响
+S	What does she mean by 'change' in the last sentence?	在最后一句话中，她说的“零钱”是什么意思？
+S	When my husband was going into the dining room this morning,	今天早上我丈夫走进饭厅时，
+S	he dropped some coins on the floor.	他把一些硬币掉在地板上了。
+S	There were coins everywhere.	到处都是硬币。
+S	We looked for them, but we could not find them all.	我们找了找，但没有把它们全都找到。
+S	While we were having breakfast,	我们吃早饭的时候，
+S	our little boy, Tommy, found two small coins on the floor.	我们的小儿子汤米在地板上找到了两枚小硬币。
+S	He put them both into his mouth.	他把两枚硬币都放进了嘴里。
+S	We both tried to get the coins, but it was too late.	我们俩都想把硬币拿出来，但是太晚了。
+S	Tommy had already swallowed them!	汤米已经把它们吞下去了！
+S	Late that morning, when I was doing the housework,	早上晚些时候，我正在做家务时，
+S	My husband phoned me from the office.	我丈夫从办公室给我打了个电话。
+S	'How's Tommy?' he asked.	“汤米怎么样了？”他问。
+S	'I don't know,' I answered,	“我不知道，”我回答说，
+S	'Tommy's been to the toilet three times this morning, but I haven't had any change yet!'	“今天上午汤米已经上过三次厕所了，但我还没见到有任何‘零钱’呢！”
+U	60	Lesson 119–120	A True Story
+W	story	['stɔ:ri]	n. 故事
+W	happen	['hæpən]	v. 发生
+W	thief	[θi:f]	n. 贼
+W	enter	['entə]	v. 进入
+W	dark	[dɑ:k]	adj. 黑暗的
+W	torch	[tɔ:tʃ]	n. 手电筒
+W	voice	[vɔis]	n. (说话的)声音
+W	parrot	['pærət]	n. 鹦鹉
+W	exercise book		n. 练习本
+S	Who called out to the thieves in the dark?	谁在黑暗中对窃贼叫喊？
+S	Do you like stories?	你喜欢故事吗？
+S	I want to tell you a true story.	我想给你讲一个真实的故事。
+S	It happened to a friend of mine a year ago.	一年前，它发生在我的一位朋友身上。
+S	While my friend, George, was reading in bed,	我的朋友乔治正在床上看书时，
+S	two thieves climbed into his kitchen.	两个窃贼爬进了他的厨房。
+S	After they had entered the house,	他们进入房子后，
+S	they went into the dining room.	他们去了饭厅。
+S	It was very dark, so they turned on a torch.	天很黑，所以他们打开了一个手电筒。
+S	Suddenly, they heard a voice behind them.	突然，他们听到身后有个声音。
+S	'What's up? What's up?' someone called.	“怎么了？怎么了？”有人叫道。
+S	The thieves dropped the torch and ran away as quickly as they could.	窃贼们扔下手电筒，尽可能快地跑走了。
+S	George heard the noise and came downstairs quickly.	乔治听到响声，迅速下了楼。
+S	He turned on the light, but he couldn't see anyone.	他打开灯，但没看到任何人。
+S	The thieves had already gone.	窃贼们已经走了。
+S	But George's parrot, Henry, was still there.	但乔治的鹦鹉亨利还在那儿。
+S	What's up, George? he called.	“怎么了，乔治？”它叫道。
+S	'Nothing, Henry,' George said and smiled.	“没什么，亨利，”乔治说着笑了。
+S	'Go back to sleep.'	“回去睡觉吧。”
+U	61	Lesson 121–122	The Man in a Hat
+W	customer	['kʌstəmə]	n. 顾客
+W	forget	[fə'get]	v. 忘记
+W	manager	['mænidʒə]	n. 经理
+W	serve	[sə:v]	v. 照应，服务，接待
+W	counter	['kauntə]	n. 柜台
+W	recognize	['rekəgnaiz]	v. 认识
+S	Why didn't Caroline recognize the customer straight away?	为什么卡罗琳没有立刻认出这位顾客？
+S	I bought two expensive dictionaries here half an hour ago, but I forgot to take them with me.	半小时前我在这儿买了词典，可是我忘记把它们带走了。
+S	Who served you, sir?	是谁为您服务的，先生？
+S	The lady who is standing behind the counter.	是那位站在柜台后面的女士。
+S	Which books did you buy?	您买的是哪些书？
+S	The books which are on the counter.	是柜台上的那些书。
+S	Did you serve this gentleman half an hour ago, Caroline?	半小时前你为这位先生服务过吗，卡罗琳？
+S	He says he's the man who bought these books.	他说他就是买这些书的人。
+S	I can't remember.	我记不起来了。
+S	The man who I served was wearing a hat.	我为之服务的那个人戴着一顶帽子。
+S	Have you got a hat, sir?	您有帽子吗，先生？
+S	Yes, I have.	是的，我有。
+S	Would you put it on, please?	请您戴上好吗？
+S	All right.	好的。
+S	Is this the man that you served, Caroline?	卡罗琳，这就是您为之服务过的那个人吗？
+S	Yes.	是的。
+S	I recognize him now.	我现在认出他了。
+U	62	Lesson 123–124	A Trip to Australia
+W	during	['djuəriŋ]	prep. 在…期间
+W	trip	[trip]	n. 旅行
+W	travel	['trævəl]	v. 旅行
+W	offer	['ɔfə]	v. 提供
+W	guess	[ges]	v. 猜
+W	grow	[grəu]	v. 长，让…生长
+W	beard	[biəd]	n. (下巴上的)胡子，络腮胡子
+W	kitten	['kitn]	n. 小猫
+S	Who is the man with the beard?	留胡子的男人是谁？
+S	Look, Scott.	瞧，斯科特。
+S	This is a photograph I took during my trip to Australia.	这是我澳大利亚之行时拍的照片。
+S	Let me see it, Mike.	让我看看，迈克。
+S	This is a good photograph.	这张照片拍得不错。
+S	Who are these people?	这些人是谁？
+S	They're people I met during the trip.	他们是我旅行中遇到的人。
+S	That's the ship we travelled on.	那是我们乘坐的船。
+S	What a beautiful ship!	多么漂亮的船啊！
+S	Who's this?	这是谁？
+S	That's the man I told you about.	这就是我告诉过你的那个人。
+S	Remember?	记得吗？
+S	Ah yes.	哦，是的。
+S	The one who offered you a job in Australia.	就是那个在澳大利亚给你提供工作的人。
+S	That's right.	对了。
+S	Who's this?	这是谁？
+S	Guess!	猜猜看！
+S	It's not you, is it?	不是你吧？
+S	That's right.	对了。
+S	I grew a beard during the trip, but I shaved it off when I came home.	旅行期间我留了胡子，但回家后就刮掉了。
+S	Why did you shave it off?	你为什么要刮掉它？
+S	My wife didn't like it!	我妻子不喜欢！
+U	63	Lesson 125–126	Tea for Two
+W	terribly	['terəbli]	adv. 非常
+W	dry	[drai]	adj. 干燥的，干的
+W	nuisance	['nju:səns]	n. 讨厌的东西或人
+W	mean	[mi:n]	v. 意味着，意思是
+W	surprise	[sə'praiz]	n. 惊奇，意外的事
+W	immediately	[i'mi:diətli]	adv. 立即地
+S	Does Susan have tea by herself?	苏珊独自一人喝茶吗？
+S	Can't you come in and have tea now, Peter?	彼得，你现在不能进来喝茶吗？
+S	Not yet.	还不能。
+S	I must water the garden first.	我必须先浇花园。
+S	Do you have to water it now?	你现在非浇不可吗？
+S	I'm afraid I must.	恐怕非浇不可。
+S	Look at it!	你瞧！
+S	It's terribly dry.	干得厉害。
+S	What a nuisance!	真讨厌！
+S	Last summer it was very dry, too.	去年夏天也是很干。
+S	Don't you remember?	你不记得了吗？
+S	I had to water it every day.	我不得不每天浇水。
+S	Well, I'll have tea by myself.	哎，我一个人喝茶了。
+S	That was quick!	真快！
+S	Have you finished already?	你已经浇完了吗？
+S	Yes.	是的。
+S	Look out of the window.	你往窗外看。
+S	It's raining!	下雨了！
+S	That means you don't need to water the garden.	这意味着你不用浇花园了。
+S	That was a pleasant surprise.	这真是个意外的惊喜。
+S	It means I can have tea, instead.	这意味着我可以去喝茶了。
+U	64	Lesson 127–128	A Famous Actress
+W	famous	['feiməs]	adj. 著名的
+W	actress	['æktris]	n. 女演员
+W	at least		phr. 至少
+W	actor	['æktə]	n. 男演员
+S	Who is only twenty-nine, and why is it so unclear?	谁才29岁？为什么这点不清楚？
+S	Can you recognize that woman, Liz?	莉兹，你认得出那个女人吗？
+S	I think I can, Kate.	我想我认得，凯特。
+S	It must be Karen Marsh, the actress.	她肯定是女演员卡伦·马什。
+S	I thought so.	我也这么想。
+S	Who's that beside her?	她旁边的那个人是谁？
+S	That must be Conrad Reeves.	那肯定是康拉德·里夫斯。
+S	Conrad Reeves, the actor?	演员康拉德·里夫斯？
+S	It can't be.	不可能。
+S	Let me have another look.	我再看看。
+S	I think you're right!	我想你是对的！
+S	Isn't he her third husband?	他不是她的第三任丈夫吗？
+S	No.	不。
+S	He must be her fourth or fifth.	他肯定是她的第四任或第五任丈夫。
+S	Doesn't Karen Marsh look old!	卡伦·马什看起来真老啊！
+S	She does, doesn't she!	是啊，她看起来确实老！
+S	I read she's twenty-nine, but she must be at least forty.	我读到她29岁，但她至少有40岁了。
+S	I'm sure she is.	我敢肯定她是。
+S	She was a famous actress when I was still at school.	我还在上学的时候，她就是一位著名的女演员了。
+S	That was a long time ago, wasn't it?	那是很久以前的事了，不是吗？
+S	Not that long ago!	没那么久！
+S	I'm not more than twenty-nine myself.	我自己也不超过29岁。
+U	65	Lesson 129–130	Seventy Miles an Hour
+W	wave	[weiv]	v. 招手
+W	track	[træk]	n. 跑道
+W	mile	[mail]	n. 英里
+W	overtake	[ˌəuvə'teik]	v. 从后面超越，超车
+W	speed	[spi:d]	n. 限速
+W	dream	[dri:m]	v. 做梦，思想不集中
+W	sign	[sain]	n. 标记，牌子
+W	driving licence	['draiviŋ 'laisəns]	n. 驾驶执照
+W	charge	[tʃɑ:dʒ]	v. 罚款
+W	darling	['dɑ:liŋ]	n. 亲爱的(用作表示称呼)
+S	What does Ann advise her husband to do next time?	安建议她丈夫下次做什么？
+S	Look, Gary!	瞧，加里！
+S	That policeman's waving to you.	那个警察在向你招手。
+S	He wants you to stop.	他要你停车。
+S	Where do you think you are?	你以为你在哪里？
+S	On a race track?	在赛车场上吗？
+S	You must have been driving at seventy miles an hour.	你刚才一定是以每小时七十英里的速度行驶。
+S	I can't have been.	我不可能开那么快。
+S	I was doing eighty when I overtook you.	我超过你的时候，我开的是八十。
+S	Didn't you see the speed limit?	你没看到限速标志吗？
+S	I'm afraid I didn't, officer.	恐怕我没有，警官。
+S	I must have been dreaming.	我当时一定是在做梦。
+S	He wasn't dreaming, officer.	他没在做梦，警官。
+S	I was telling him to drive slowly.	我当时正在叫他慢点开。
+S	That's why I didn't see the sign.	那就是我没看到标志的原因。
+S	Let me see your driving licence.	让我看看你的驾照。
+S	I won't charge you this time.	这次我不罚你。
+S	But you'd better not do it again!	但你最好别再犯了！
+S	Thank you.	谢谢你。
+S	I'll certainly be more careful.	我一定会更小心的。
+S	I told you to drive slowly, Gary.	我叫你慢点开的，加里。
+S	You always tell me to drive slowly, darling.	你总是叫我慢点开，亲爱的。
+S	Well, next time you'd better take my advice!	嗯，下次你最好听我的劝告！
+U	66	Lesson 131–132	Don't be So Sure
+W	Egypt	['i:dʒipt]	n. 埃及
+W	abroad	[ə'brɔ:d]	adv. 国外
+W	worry	['wʌri]	v. 担忧
+S	Don't be so sure!	别那么肯定！
+S	What's the problem about deciding on a holiday?	决定度假有什么问题？
+S	Where are you going to spend your holidays this year, Gary?	盖瑞，今年你打算去哪儿度假？
+S	We may go abroad.	我们可能会出国。
+S	I'm not sure.	我不确定。
+S	My wife wants to go to Egypt.	我妻子想去埃及。
+S	I'd like to go there, too.	我也想去那儿。
+S	We can't make up our minds.	我们拿不定主意。
+S	Will you travel by sea or by air?	你们是坐船去还是坐飞机去？
+S	We may travel by sea.	我们可能会坐船去。
+S	It's cheaper, isn't it?	坐船便宜些，不是吗？
+S	It may be cheaper, but it takes a long time.	也许便宜些，但要花很多时间。
+S	I'm sure you'll enjoy yourselves.	我相信你们会玩得开心的。
+S	Don't be so sure.	别那么肯定。
+S	We might not go anywhere.	我们可能哪儿都去不了。
+S	My wife always worries too much.	我妻子总是忧虑太多。
+S	Who's going to look after the dog?	谁来照看狗呢？
+S	Who's going to look after the house?	谁来照看房子呢？
+S	Who's going to look after the garden?	谁来照看花园呢？
+S	We have this problem every year.	我们每年都有这个问题。
+S	In the end, we stay at home and look after everything!	结果，我们待在家里照看一切！
+U	67	Lesson 133–134	Sensational News
+W	reporter	[ri'pɔ:tə]	n. 记者
+W	sensational	[sen'seiʃənəl]	adj. 爆炸性的，耸人听闻的
+W	mink coat	['miŋk-kəut]	n. 貂皮大衣
+S	Sensational news!	轰动新闻！
+S	What reasons did Karen Marsh give for wanting to retire?	凯伦·马什给出哪些理由想要退休？
+S	Have you just made a new film, Miss Marsh?	马什小姐，您刚拍了一部新电影吗？
+S	Yes, I have.	是的，我拍了。
+S	Are you going to make another?	您还要再拍一部吗？
+S	No, I'm not.	不，我不拍了。
+S	I'm going to retire.	我要退休了。
+S	I feel very tired.	我觉得很累。
+S	I don't want to make another film for a long time.	我很长时间都不想再拍电影了。
+S	Let's buy a newspaper, Liz.	丽兹，我们买份报纸吧。
+S	Listen to this!	听听这个！
+S	'Karen Marsh: Sensational News!	“凯伦·马什：轰动新闻！
+S	By our reporter, Alan Jones.	记者：艾伦·琼斯。
+S	Karen Marsh arrived at London Airport today.	凯伦·马什今天抵达伦敦机场。
+S	She was wearing a blue dress and a mink coat.	她穿着一件蓝色连衣裙和一件貂皮大衣。
+S	She told me she had just made a new film.	她告诉我她刚拍了一部新电影。
+S	she said she was not going to make another.	她说她不会再拍了。
+S	She said she was going to retire.	她说她要退休了。
+S	She told reporters she felt very tired and didn't want to make another film for a long time.'	她告诉记者她感到非常疲倦，并且很长时间都不想再拍电影了。”
+S	I wonder why!	我想知道为什么！
+U	68	Lesson 135–136	The Latest Report
+W	future	['fju:tʃə]	n. 未来的
+W	get married		phr. 结婚
+W	hotel	[həu'tel]	n. 饭店
+W	latest	['leitist]	adj. 最新的
+W	introduce	['intrə'dju:s]	v. 介绍
+S	Is Karen Marsh going to retire, do you think?	你认为卡伦·马什会退休吗？
+S	Are you really going to retire, Miss Marsh?	马什小姐，您真的要退休了吗？
+S	I may.	我可能会。
+S	I can't make up my mind.	我还没下定决心。
+S	I will have to ask my future husband.	我得问问我未来的丈夫。
+S	He won't let me make another film.	他不会让我再拍电影了。
+S	Your future husband, Miss Marsh?	您未来的丈夫？马什小姐？
+S	Yes.	是的。
+S	Let me introduce him to you.	让我把他介绍给你们。
+S	His name is Carlos.	他叫卡洛斯。
+S	We're going to get married next week.	我们下周结婚。
+S	Look, Liz!	看，莉兹！
+S	Here's another report about Karen Marsh.	这是关于卡伦·马什的另一篇报道。
+S	Listen: 'Karen Marsh: The latest.	听着：“卡伦·马什：最新报道。
+S	At her London Hotel today Miss Marsh told reporters she might retire.	今天，马什小姐在伦敦的饭店告诉记者，她可能会退休。
+S	She said she couldn't make up her mind.	她说她还没下定决心。
+S	She said she would have to ask her future husband.	她说她得问问她未来的丈夫。
+S	She said her future husband would not let her make another film.	她说她未来的丈夫不会让她再拍电影了。
+S	Then she introduced us to Carlos and told us they would get married next week.'	然后她把卡洛斯介绍给我们，并告诉我们他们下周结婚。”
+S	That's sensational news, isn't it, Kate?	这真是个爆炸性新闻，不是吗，凯特？
+S	It certainly is.	当然是。
+S	He'll be her sixth husband!	他将是她的第六任丈夫！
+U	69	Lesson 137–138	A Pleasant Dream
+W	football	['futbɔ:l]	n. 足球
+W	pool	[pu:l]	n. 赌注
+W	win	[win]	v. 赢
+W	world	[wə:ld]	n. 世界
+W	depend	[di'pend]	v. 依靠(on)
+S	What would Julie like to do, if she had the money?	如果有钱，朱莉想做什么？
+S	Are you doing the football pools, Brain?	布莱恩，你在填写足球彩票吗？
+S	Yes, I've nearly finished, Julie.	是的，我快填完了，朱莉。
+S	I'm sure we'll win something this week.	我相信这星期我们一定会中奖。
+S	You always say that, but we never win anything!	你总是那么说，可我们从来没中过奖！
+S	What will you do if you win a lot of money?	如果你赢了许多钱，你准备做什么？
+S	If I win a lot of money I'll buy you a mink coat.	如果我赢了许多钱，我给你买件貂皮大衣。
+S	I don't want a mink coat!	我不想要貂皮大衣！
+S	I want to see the world.	我想去周游世界。
+S	All right.	好吧。
+S	If we win a lot of money we'll travel round the world and we'll stay at the best hotels.	如果我们赢了许多钱，我们就周游世界，住最好的宾馆。
+S	Then we'll return home and buy a big house in the country.	然后我们回家，在乡下买幢大房子。
+S	We'll have a beautiful garden and...	我们要有一个漂亮的花园，还有……
+S	But if we spend all that money we'll be poor again.	可是，如果我们把钱都花光了，我们不又会变穷吗？
+S	What'll we do then?	那时我们怎么办呢？
+S	If we spend all the money we'll try and win the football pools again.	如果我们把钱都花光了，我们再争取赢一次足球彩票。
+S	It's a pleasant dream but everything depends on 'if' !	这是个美梦，但一切都取决于“如果”！
+U	70	Lesson 139–140	Is That You, John
+W	extra	['ekstrə]	adj. 额外的
+W	overseas	[ˌəuvə'si:z]	adj. 海外的，国外的
+W	engineering	[ˌendʒi'niəriŋ]	n. 工程
+W	company	['kʌmpəni]	n. 公司
+W	line	[lain]	n. 线路
+S	Is that you, John?	是你吗，约翰？
+S	Which John Smith does Graham Turner think he is talking to?	格雷厄姆·特纳认为他正在和哪位约翰·史密斯通话？
+S	Is that you, John?	是你吗，约翰？
+S	Yes, speaking.	是的，我就是。
+S	Tell Mary we'll be late for dinner this evening.	告诉玛丽，我们今晚晚饭会迟到。
+S	I'm afraid I don't understand.	恐怕我不明白。
+S	Hasn't Mary told you?	玛丽没告诉你吗？
+S	She invited Charlotte and me to dinner this evening.	她邀请夏洛特和我今晚吃饭。
+S	I said I would be at your house at six o'clock, but the boss wants me to do some extra work.	我说我六点钟会到你家，但老板要我加班。
+S	I'll have to stay at the office.	我得留在办公室。
+S	I don't know when I'll finish.	我不知道什么时候能完。
+S	Oh, and by the way, my wife wants to know if Mary needs any help.	哦，顺便说一下，我妻子想知道玛丽是否需要帮忙。
+S	I don't know what you're talking about.	我不知道你在说什么。
+S	That is John Smith, isn't it?	你是约翰·史密斯，对吗？
+S	Yes, I'm John Smith.	是的，我就是约翰·史密斯。
+S	You are John Smith, the engineer, aren't you?	你是工程师约翰·史密斯，对吗？
+S	That's right.	没错。
+S	You work for the Overseas Engineering Company, don't you?	你在海外工程公司工作，对吗？
+S	No, I don't.	不，我不是。
+S	I'm John Smith the telephone engineer and I'm repairing your telephone line.	我是电话工程师约翰·史密斯，我正在修理你的电话线。
+U	71	Lesson 141–142	Sally's First Train Ride
+W	excited	[ik'saitid]	adj. 兴奋的
+W	get on		phr. 登上
+W	middle-aged	['midl'eidʒid]	adj. 中年的
+W	opposite	['ɔpəzit]	prep. 在…对面
+W	curiously	['kjuəriəsli]	adv. 好奇地
+W	funny	['fʌni]	adj. 可笑的，滑稽的
+W	powder	['paudə]	n. 香粉
+W	compact	['kɔmpækt]	n. 带镜的化妆盒
+W	kindly	['kaindli]	adv. 和蔼地
+W	ugly	['ʌgli]	adj. 丑陋的
+W	amused	[ə'mju:zd]	adj. 有趣的
+W	embarrassed	[im'bærəst]	adj. 尴尬的，窘迫的
+W	worried	['wʌrid]	adj. 担心，担忧
+W	regularly	['regjuləli]	adv. 经常地，定期地
+S	Why was the mother embarrassed?	妈妈为什么感到难为情？
+S	Last week, my four-year-old daughter, Sally, was invited to a children's party.	上周，我四岁的女儿萨莉应邀参加了一个儿童聚会。
+S	I decided to take her by train.	我决定带她坐火车去。
+S	Sally was very excited because she had never travelled on a train before.	萨莉非常兴奋，因为她以前从未坐过火车。
+S	She sat near the window and asked questions about everything she saw.	她坐在窗边，对看到的一切都问个不停。
+S	Suddenly, a middle-age lady got on the train and sat opposite Sally.	突然，一位中年妇女上了火车，坐在萨莉对面。
+S	'Hello, little girl,' she said.	“你好，小姑娘。”她说。
+S	Sally did not answer, but looked at her curiously.	萨莉没有回答，只是好奇地看着她。
+S	The lady was dressed in a blue coat and a large, funny hat.	那位女士穿着一件蓝色外套，戴着一顶又大又滑稽的帽子。
+S	After the train had left the station, the lady opened her handbag and took out her powder compact.	火车离开车站后，那位女士打开手提包，拿出她的粉饼盒。
+S	She then began to make up her face.	然后她开始化妆。
+S	'Why are you doing that?' Sally asked.	“你为什么要那样做？”萨莉问道。
+S	'To make myself beautiful,' the lady answered.	“为了让自己变漂亮。”那位女士回答。
+S	She put away her compact and smiled kindly.	她收起粉饼盒，和蔼地笑了笑。
+S	'But you are still ugly,' Sally said.	“但你还是很难看。”萨莉说。
+S	Sally was amused, but I was very embarrassed!	萨莉觉得很有趣，但我却感到非常难为情！
+U	72	Lesson 143–144	A Walk Through the Woods
+W	surround	[sə'raund]	v. 包围
+W	wood	[wud]	n. 树林
+W	beauty spot		n. 风景点
+W	hundred	['hʌndrid]	n. 百
+W	through	[θru:]	prep. 穿过
+W	visitor	['vizitə]	n. 参观者，游客，来访者
+W	tidy	['taidi]	adj. 整齐的
+W	litter	['litə]	n. 杂乱的东西
+W	litter basket		n. 废物筐
+W	place	[pleis]	v. 放
+W	throw	[θrəu]	v. 扔，抛
+W	rubbish	['rʌbiʃ]	n. 垃圾
+W	count	[kaunt]	v. 数，点
+W	cover	['kʌvə]	v. 覆盖
+W	piece	[pi:s]	n. 碎片
+W	tyre	['taiə]	n. 轮胎
+W	rusty	['rʌsti]	adj. 生锈的
+W	among	[ə'mʌŋ]	prep. 在…之间
+W	prosecute	['prɔsikju:t]	v. 依法处置
+S	What was so funny about the words on the sign?	牌子上的字有什么好笑的？
+S	I live in a very old town which is surrounded by beautiful woods.	我住在一个非常古老的小镇，它被美丽的树林环绕着。
+S	It is a famous beauty spot.	这是一个著名的风景区。
+S	On Sundays, hundreds of people come from the city to see our town and to walk through the woods.	每到星期天，成百上千的人从城里赶来参观我们的小镇，并在树林中散步。
+S	Visitors have been asked to keep the woods clean and tidy.	游客们被要求保持树林的清洁整齐。
+S	Litter baskets have been placed under the trees, but people still throw their rubbish everywhere.	树下放置了垃圾筐，但人们仍然随处乱扔垃圾。
+S	Last Wednesday, I went for a walk in the woods.	上个星期三，我到树林里散步。
+S	What I saw made me very sad.	我看到的一切让我很难过。
+S	I counted seven old cars and three old refrigerators.	我数出了七辆旧汽车和三台旧冰箱。
+S	The little baskets were empty,	那些垃圾筐都是空的，
+S	and the ground was covered with pieces of paper, cigarette ends, old tyres, empty bottles and rusty tins.	地上却铺满了碎纸片、烟头、旧轮胎、空瓶子和生锈的罐头盒。
+S	Among the rubbish, I found a sign which said, 'Anyone who leaves litter in these woods will be prosecuted!'	在这些垃圾中，我发现了一个牌子，上面写着：“凡在此树林中乱扔垃圾者，将受到起诉！”

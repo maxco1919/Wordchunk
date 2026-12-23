@@ -27,7 +27,6 @@ import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Refresh
-import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -61,6 +60,8 @@ import com.wordchunk.data.repo.BuiltInLibrarySeeder
 import com.wordchunk.data.repo.StudyRepository
 import com.wordchunk.data.repo.WordBookRepository
 import com.wordchunk.ui.components.EmptyState
+import com.wordchunk.ui.components.ModuleSwitcher
+import com.wordchunk.ui.components.SettingsPill
 import com.wordchunk.ui.components.SimpleTopBar
 import com.wordchunk.ui.components.StatPill
 import com.wordchunk.ui.components.ThinProgressBar
@@ -155,7 +156,8 @@ fun HomeScreen(
     onOpenStudy: (Long) -> Unit,
     onOpenDictation: (Long) -> Unit,
     onOpenReview: (Long) -> Unit,
-    onOpenStats: () -> Unit
+    onOpenStats: () -> Unit,
+    onOpenNce: () -> Unit
 ) {
     val viewModel = rememberViewModel<HomeViewModel> {
         HomeViewModel(it.bookRepository, it.settingsRepository, it.builtInSeeder, it.studyRepository)
@@ -181,6 +183,14 @@ fun HomeScreen(
             subtitle = dateLabel,
             trailing = { SettingsPill(onClick = onOpenSettings) }
         )
+
+        ModuleSwitcher(
+            selectedNce = false,
+            onSelectWordChunk = {},
+            onSelectNce = onOpenNce
+        )
+
+        Spacer(Modifier.size(12.dp))
 
         Column(
             modifier = Modifier
@@ -262,32 +272,6 @@ fun HomeScreen(
 
             Spacer(Modifier.size(24.dp))
         }
-    }
-}
-
-@Composable
-private fun SettingsPill(onClick: () -> Unit) {
-    Row(
-        modifier = Modifier
-            .clip(RoundedCornerShape(50))
-            .background(MaterialTheme.colorScheme.surface)
-            .border(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.10f), RoundedCornerShape(50))
-            .clickable(onClick = onClick)
-            .padding(horizontal = 12.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(4.dp)
-    ) {
-        Icon(
-            imageVector = Icons.Filled.Settings,
-            contentDescription = null,
-            tint = SemanticColors.muted,
-            modifier = Modifier.size(16.dp)
-        )
-        Text(
-            text = "设置",
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurface
-        )
     }
 }
 

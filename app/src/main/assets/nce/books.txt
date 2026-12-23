@@ -1,0 +1,4 @@
+BOOK	nce1	新概念英语第一册	First Things First	英语初阶	72
+BOOK	nce2	新概念英语第二册	Practice and Progress	实践与进步	96
+BOOK	nce3	新概念英语第三册	Developing Skills	培养技能	60
+BOOK	nce4	新概念英语第四册	Fluency in English	流利英语	48
