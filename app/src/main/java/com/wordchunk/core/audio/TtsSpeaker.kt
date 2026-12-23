@@ -10,6 +10,9 @@ import android.speech.tts.UtteranceProgressListener
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
@@ -364,6 +367,37 @@ class TtsSpeaker(context: Context) {
         speakWithSystem(text, rate, done)
     }
 
+    /**
+     * 朗读并等待播放结束，供逐句连续播放使用。
+     * 英语优先内置神经语音（按音频采样数等待真实时长）；回退系统 TTS 时按词数估算等待，避免下一句重叠。
+     */
+    suspend fun speakBlocking(text: String, rate: Float = 1.0f): Boolean {
+        val current = _neuralStatus.value
+        val ready = when (current) {
+            NeuralStatus.READY -> true
+            NeuralStatus.INITIALIZING -> withTimeoutOrNull(NEURAL_WAIT_MS) {
+                neural.status.first { it != NeuralStatus.INITIALIZING } == NeuralStatus.READY
+            } ?: false
+            NeuralStatus.FAILED -> false
+        }
+        currentCoroutineContext().ensureActive()
+        if (ready && neural.speakBlocking(text, rate)) return true
+        currentCoroutineContext().ensureActive()
+        if (_status.value == TtsStatus.READY) {
+            onDone = null
+            speakWithSystem(text, rate)
+            delay(systemSpeechEstimateMs(text, rate))
+            return true
+        }
+        return false
+    }
+
+    private fun systemSpeechEstimateMs(text: String, rate: Float): Long {
+        val words = text.trim().split(WHITESPACE).count { it.isNotBlank() }
+        val base = words * 330L + 480L
+        return (base / rate.coerceIn(0.5f, 2.0f)).toLong().coerceIn(600L, 20000L)
+    }
+
     private fun speakWithSystem(text: String, rate: Float, done: (() -> Unit)? = null) {
         if (_status.value != TtsStatus.READY) return
         val target = engine ?: return
@@ -432,6 +466,7 @@ class TtsSpeaker(context: Context) {
         private const val DEFAULT_ENGINE = "__default__"
         private const val INIT_TIMEOUT_MS = 5000L
         private const val NEURAL_WAIT_MS = 8000L
+        private val WHITESPACE = Regex("\\s+")
         private val PREFERRED_ENGINES = listOf(
             "com.google.android.tts",
             "com.iflytek.speechcloud",

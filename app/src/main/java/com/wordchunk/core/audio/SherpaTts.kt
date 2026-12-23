@@ -10,8 +10,11 @@ import com.k2fsa.sherpa.onnx.OfflineTts
 import com.k2fsa.sherpa.onnx.OfflineTtsConfig
 import com.k2fsa.sherpa.onnx.OfflineTtsModelConfig
 import com.k2fsa.sherpa.onnx.OfflineTtsVitsModelConfig
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.withContext
@@ -141,6 +144,35 @@ class SherpaTts(
             true
         } catch (t: Throwable) {
             Log.e(TAG, "neural tts speak failed", t)
+            false
+        }
+    }
+
+    /**
+     * 合成语音并等待播放结束（按音频采样数换算时长），用于逐句连续播放。
+     * 取消协程时只结束等待，由调用方决定是否调用 [stop] 停掉音频，避免旧任务取消时误停新音频。
+     */
+    suspend fun speakBlocking(text: String, rate: Float): Boolean = withContext(dispatcher) {
+        val engine = tts ?: return@withContext false
+        stop()
+        try {
+            val speed = rate.coerceIn(0.5f, 2.0f)
+            val audio = engine.generateWithConfig(
+                text,
+                GenerationConfig(speed = speed, silenceScale = 0.2f)
+            )
+            val samples = audio.samples
+            if (samples.isEmpty()) return@withContext false
+            // 合成期间任务可能已被取消（暂停/切回单句），此时不再播放，避免旧音频盖住新语音。
+            ensureActive()
+            play(samples, audio.sampleRate)
+            val durationMs = samples.size * 1000L / audio.sampleRate
+            delay(durationMs + 90L)
+            true
+        } catch (c: CancellationException) {
+            throw c
+        } catch (t: Throwable) {
+            Log.e(TAG, "neural tts speakBlocking failed", t)
             false
         }
     }

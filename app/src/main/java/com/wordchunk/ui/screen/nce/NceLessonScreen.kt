@@ -1,8 +1,10 @@
 package com.wordchunk.ui.screen.nce
 
+import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.scrollBy
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -16,6 +18,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -31,7 +34,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -59,6 +66,9 @@ import com.wordchunk.ui.components.ThinProgressBar
 import com.wordchunk.ui.rememberViewModel
 import com.wordchunk.ui.theme.SemanticColors
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -79,6 +89,7 @@ data class NceLessonState(
     val tab: NceTab = NceTab.WORDS,
     val showTranslation: Boolean = true,
     val slow: Boolean = false,
+    val playingAll: Boolean = false,
     val activeSentence: Int? = null,
     val questions: List<NceQuestion> = emptyList(),
     val questionIndex: Int = 0,
@@ -107,6 +118,8 @@ class NceLessonViewModel(
 
     private var ttsRate = 1.0f
     private var bookWordPool: List<NceWord> = emptyList()
+    private var playAllJob: Job? = null
+    private var resumeIndex: Int = 0
 
     init {
         viewModelScope.launch {
@@ -139,6 +152,7 @@ class NceLessonViewModel(
     }
 
     fun selectTab(tab: NceTab) {
+        if (tab != NceTab.TEXT) stopPlayAll()
         if (tab == NceTab.EXERCISE) ensureQuestions()
         _state.update { it.copy(tab = tab) }
     }
@@ -170,12 +184,66 @@ class NceLessonViewModel(
     fun speakSentence(index: Int) {
         val unit = _state.value.unit ?: return
         val sentence = unit.sentences.getOrNull(index) ?: return
+        stopPlayAll()
         _state.update { it.copy(activeSentence = index) }
         ttsSpeaker.speak(sentence.en, rate = currentRate())
     }
 
     fun speakWord(term: String) {
+        stopPlayAll()
         ttsSpeaker.speak(term, rate = currentRate())
+    }
+
+    /** 课文页「播放 / 暂停」：顺序播放整课；暂停后再按从当前句继续。 */
+    fun togglePlayAll() {
+        if (_state.value.playingAll) {
+            pausePlayAll()
+        } else {
+            startPlayAll(resumeIndex)
+        }
+    }
+
+    private fun startPlayAll(fromIndex: Int) {
+        val unit = _state.value.unit ?: return
+        if (unit.sentences.isEmpty()) return
+        val start = fromIndex.coerceIn(0, unit.sentences.lastIndex)
+        playAllJob?.cancel()
+        ttsSpeaker.stop()
+        resumeIndex = start
+        _state.update { it.copy(playingAll = true, activeSentence = start) }
+        playAllJob = viewModelScope.launch {
+            for (index in start until unit.sentences.size) {
+                if (!isActive) break
+                resumeIndex = index
+                _state.update { it.copy(activeSentence = index) }
+                val spoken = ttsSpeaker.speakBlocking(unit.sentences[index].en, rate = currentRate())
+                if (!isActive) break
+                delay(if (spoken) SENTENCE_GAP_MS else NO_AUDIO_GAP_MS)
+            }
+            if (isActive) {
+                resumeIndex = 0
+                _state.update { it.copy(playingAll = false) }
+            }
+        }
+    }
+
+    private fun pausePlayAll() {
+        val lastIndex = (_state.value.unit?.sentences?.size ?: 1) - 1
+        resumeIndex = (_state.value.activeSentence ?: 0).coerceIn(0, maxOf(lastIndex, 0))
+        playAllJob?.cancel()
+        playAllJob = null
+        ttsSpeaker.stop()
+        _state.update { it.copy(playingAll = false) }
+    }
+
+    private fun stopPlayAll() {
+        playAllJob?.cancel()
+        playAllJob = null
+        resumeIndex = 0
+        if (_state.value.playingAll) {
+            _state.update { it.copy(playingAll = false) }
+        }
+        ttsSpeaker.stop()
     }
 
     fun selectOption(optionIndex: Int) {
@@ -222,8 +290,14 @@ class NceLessonViewModel(
         if (_state.value.slow) (ttsRate * 0.6f).coerceAtLeast(0.5f) else ttsRate
 
     override fun onCleared() {
+        playAllJob?.cancel()
         ttsSpeaker.stop()
         super.onCleared()
+    }
+
+    private companion object {
+        const val SENTENCE_GAP_MS = 260L
+        const val NO_AUDIO_GAP_MS = 600L
     }
 }
 
@@ -296,9 +370,11 @@ fun NceLessonScreen(
                         unit = unit,
                         showTranslation = state.showTranslation,
                         slow = state.slow,
+                        playingAll = state.playingAll,
                         activeSentence = state.activeSentence,
                         onToggleTranslation = viewModel::toggleTranslation,
                         onToggleSlow = viewModel::toggleSlow,
+                        onTogglePlayAll = viewModel::togglePlayAll,
                         onSpeakSentence = viewModel::speakSentence
                     )
 
@@ -420,11 +496,55 @@ private fun TextTab(
     unit: NceUnit,
     showTranslation: Boolean,
     slow: Boolean,
+    playingAll: Boolean,
     activeSentence: Int?,
     onToggleTranslation: () -> Unit,
     onToggleSlow: () -> Unit,
+    onTogglePlayAll: () -> Unit,
     onSpeakSentence: (Int) -> Unit
 ) {
+    val listState = rememberLazyListState()
+    val latestActive by rememberUpdatedState(activeSentence)
+
+    // 连续播放时，当前句落到视口下半区后，用匀速缓动把该句缓慢移到上方约 1/4 处；
+    // 用 collect 串行处理，滚动动画不会因下一句开始而被中途打断，避免画面抖动。
+    LaunchedEffect(playingAll) {
+        if (!playingAll) return@LaunchedEffect
+        snapshotFlow { latestActive }.collect { index ->
+            if (index == null) return@collect
+            val layout = listState.layoutInfo
+            val viewport = layout.viewportSize.height
+            if (viewport <= 0) return@collect
+            val item = layout.visibleItemsInfo.firstOrNull { it.index == index }
+            if (item == null) {
+                listState.animateScrollToItem(index)
+                return@collect
+            }
+            val lowerBound = viewport * FOLLOW_TRIGGER_RATIO
+            val anchor = viewport * FOLLOW_ANCHOR_RATIO
+            if (item.offset + item.size > lowerBound) {
+                val delta = item.offset - anchor
+                if (delta > 12f) {
+                    val durationMs = (delta / FOLLOW_SPEED_PX_PER_MS).toInt()
+                        .coerceIn(FOLLOW_MIN_MS, FOLLOW_MAX_MS)
+                    val durationNs = durationMs * 1_000_000f
+                    val startNanos = withFrameNanos { it }
+                    var moved = 0f
+                    while (moved < delta) {
+                        val step = withFrameNanos { now ->
+                            val progress = ((now - startNanos) / durationNs).coerceIn(0f, 1f)
+                            val target = delta * FastOutSlowInEasing.transform(progress)
+                            val diff = target - moved
+                            moved = target
+                            diff
+                        }
+                        if (step > 0f) listState.scrollBy(step)
+                    }
+                }
+            }
+        }
+    }
+
     Column(modifier = Modifier.fillMaxSize()) {
         Row(
             modifier = Modifier
@@ -436,14 +556,11 @@ private fun TextTab(
             SelectChip(text = "显示中文", selected = showTranslation, onClick = onToggleTranslation)
             SelectChip(text = "慢速 0.6x", selected = slow, onClick = onToggleSlow)
             Spacer(Modifier.weight(1f))
-            Text(
-                text = "点击句子点读",
-                style = MaterialTheme.typography.labelSmall,
-                color = SemanticColors.muted
-            )
+            PlayAllButton(playing = playingAll, onClick = onTogglePlayAll)
         }
         Spacer(Modifier.size(8.dp))
         LazyColumn(
+            state = listState,
             modifier = Modifier.fillMaxSize(),
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(8.dp)
@@ -459,6 +576,56 @@ private fun TextTab(
         }
     }
 }
+
+@Composable
+private fun PlayAllButton(playing: Boolean, onClick: () -> Unit) {
+    val onPrimary = MaterialTheme.colorScheme.onPrimary
+    Row(
+        modifier = Modifier
+            .clip(RoundedCornerShape(12.dp))
+            .background(MaterialTheme.colorScheme.primary)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp)
+    ) {
+        if (playing) {
+            // 两条暂停竖线，避免依赖可能缺失的扩展图标
+            Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
+                Box(
+                    modifier = Modifier
+                        .size(width = 3.dp, height = 12.dp)
+                        .background(onPrimary, RoundedCornerShape(1.dp))
+                )
+                Box(
+                    modifier = Modifier
+                        .size(width = 3.dp, height = 12.dp)
+                        .background(onPrimary, RoundedCornerShape(1.dp))
+                )
+            }
+        } else {
+            Icon(
+                imageVector = Icons.Filled.PlayArrow,
+                contentDescription = null,
+                tint = onPrimary,
+                modifier = Modifier.size(16.dp)
+            )
+        }
+        Text(
+            text = if (playing) "暂停" else "播放",
+            style = MaterialTheme.typography.labelLarge,
+            color = onPrimary
+        )
+    }
+}
+
+private const val FOLLOW_TRIGGER_RATIO = 0.62f
+private const val FOLLOW_ANCHOR_RATIO = 0.26f
+
+/** 自动上滑速度：约 520 像素/秒，配合 0.5~1.6 秒的缓动时长，跟随朗读缓慢移动。 */
+private const val FOLLOW_SPEED_PX_PER_MS = 0.52f
+private const val FOLLOW_MIN_MS = 500
+private const val FOLLOW_MAX_MS = 1600
 
 @Composable
 private fun SentenceCard(
